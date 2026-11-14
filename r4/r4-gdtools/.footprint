@@ -3,6 +3,7 @@ drwxr-xr-x	root/root	usr/lib/
 drwxr-xr-x	root/root	usr/lib/R/
 drwxr-xr-x	root/root	usr/lib/R/library/
 drwxr-xr-x	root/root	usr/lib/R/library/gdtools/
+-rw-r--r--	root/root	usr/lib/R/library/gdtools/COPYRIGHTS
 -rw-r--r--	root/root	usr/lib/R/library/gdtools/DESCRIPTION
 -rw-r--r--	root/root	usr/lib/R/library/gdtools/INDEX
 -rw-r--r--	root/root	usr/lib/R/library/gdtools/LICENSE
@@ -26,6 +27,10 @@ drwxr-xr-x	root/root	usr/lib/R/library/gdtools/css/
 -rw-r--r--	root/root	usr/lib/R/library/gdtools/css/liberation-mono.css
 -rw-r--r--	root/root	usr/lib/R/library/gdtools/css/liberation-sans.css
 -rw-r--r--	root/root	usr/lib/R/library/gdtools/css/liberation-serif.css
+drwxr-xr-x	root/root	usr/lib/R/library/gdtools/fonts/
+drwxr-xr-x	root/root	usr/lib/R/library/gdtools/fonts/stix/
+-rw-r--r--	root/root	usr/lib/R/library/gdtools/fonts/stix/OFL.txt
+-rw-r--r--	root/root	usr/lib/R/library/gdtools/fonts/stix/STIXTwoMath-Regular.otf
 drwxr-xr-x	root/root	usr/lib/R/library/gdtools/help/
 -rw-r--r--	root/root	usr/lib/R/library/gdtools/help/AnIndex
 -rw-r--r--	root/root	usr/lib/R/library/gdtools/help/aliases.rds

@@ -1,0 +1,5 @@
+untrusted comment: verify with /etc/ports/r4.pub
+RWQFYeZQgQH/YnTIbcTyo0MFECsLF0sNmXW7T1lmtxf3zatslyMsD1yp8Eik7P2bQo5Qloiy+ouGnHgOxT+TEhhEY7R9Pj9edws=
+SHA256 (Pkgfile) = 0ef83361524f68a40c50151ca891532dafae5ddc0a880649d8b5496886e69156
+SHA256 (.footprint) = 671892ce87c3938a6aa69c539dbf9ae81047ec940c551007b4dc2c683d9ba2d6
+SHA256 (roundwork_0.2.0.tar.gz) = 3f05491eed198be5c599cdec31b6b9dfad7d7faae32cd4095a0d323ef574afd3

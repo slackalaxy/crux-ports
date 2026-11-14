@@ -22,16 +22,14 @@ drwxr-xr-x	root/root	usr/lib/R/library/TSP/R/
 -rw-r--r--	root/root	usr/lib/R/library/TSP/R/TSP.rdb
 -rw-r--r--	root/root	usr/lib/R/library/TSP/R/TSP.rdx
 -rw-r--r--	root/root	usr/lib/R/library/TSP/README.md
-drwxr-xr-x	root/root	usr/lib/R/library/TSP/README_files/
--rw-r--r--	root/root	usr/lib/R/library/TSP/README_files/unnamed-chunk-6-1.png
 drwxr-xr-x	root/root	usr/lib/R/library/TSP/data/
 -rw-r--r--	root/root	usr/lib/R/library/TSP/data/USCA312.rda
 -rw-r--r--	root/root	usr/lib/R/library/TSP/data/USCA312_GPS.rda
 -rw-r--r--	root/root	usr/lib/R/library/TSP/data/USCA50.rda
 drwxr-xr-x	root/root	usr/lib/R/library/TSP/doc/
--rw-r--r--	root/root	usr/lib/R/library/TSP/doc/TSP.R
--rw-r--r--	root/root	usr/lib/R/library/TSP/doc/TSP.Rnw
--rw-r--r--	root/root	usr/lib/R/library/TSP/doc/TSP.pdf
+-rw-r--r--	root/root	usr/lib/R/library/TSP/doc/TSP_vignette.R
+-rw-r--r--	root/root	usr/lib/R/library/TSP/doc/TSP_vignette.Rnw
+-rw-r--r--	root/root	usr/lib/R/library/TSP/doc/TSP_vignette.pdf
 -rw-r--r--	root/root	usr/lib/R/library/TSP/doc/index.html
 drwxr-xr-x	root/root	usr/lib/R/library/TSP/examples/
 -rw-r--r--	root/root	usr/lib/R/library/TSP/examples/d493.tsp
@@ -41,6 +39,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/TSP/help/
 -rw-r--r--	root/root	usr/lib/R/library/TSP/help/TSP.rdx
 -rw-r--r--	root/root	usr/lib/R/library/TSP/help/aliases.rds
 drwxr-xr-x	root/root	usr/lib/R/library/TSP/help/figures/
+-rw-r--r--	root/root	usr/lib/R/library/TSP/help/figures/README-TSP_map-1.png
 -rw-r--r--	root/root	usr/lib/R/library/TSP/help/figures/logo.svg
 -rw-r--r--	root/root	usr/lib/R/library/TSP/help/paths.rds
 drwxr-xr-x	root/root	usr/lib/R/library/TSP/html/

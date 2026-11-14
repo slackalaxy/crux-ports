@@ -8,6 +8,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/biomaRt/
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/INDEX
 drwxr-xr-x	root/root	usr/lib/R/library/biomaRt/Meta/
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/Meta/Rd.rds
+-rw-r--r--	root/root	usr/lib/R/library/biomaRt/Meta/data.rds
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/Meta/features.rds
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/Meta/hsearch.rds
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/Meta/links.rds
@@ -20,7 +21,11 @@ drwxr-xr-x	root/root	usr/lib/R/library/biomaRt/R/
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/R/biomaRt
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/R/biomaRt.rdb
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/R/biomaRt.rdx
+-rw-r--r--	root/root	usr/lib/R/library/biomaRt/R/sysdata.rdb
+-rw-r--r--	root/root	usr/lib/R/library/biomaRt/R/sysdata.rdx
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/README.md
+drwxr-xr-x	root/root	usr/lib/R/library/biomaRt/data/
+-rw-r--r--	root/root	usr/lib/R/library/biomaRt/data/ensembl_versions.rda
 drwxr-xr-x	root/root	usr/lib/R/library/biomaRt/doc/
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/doc/accessing_ensembl.R
 -rw-r--r--	root/root	usr/lib/R/library/biomaRt/doc/accessing_ensembl.Rmd

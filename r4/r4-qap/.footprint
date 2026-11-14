@@ -13,6 +13,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/qap/Meta/
 -rw-r--r--	root/root	usr/lib/R/library/qap/Meta/links.rds
 -rw-r--r--	root/root	usr/lib/R/library/qap/Meta/nsInfo.rds
 -rw-r--r--	root/root	usr/lib/R/library/qap/Meta/package.rds
+-rw-r--r--	root/root	usr/lib/R/library/qap/Meta/vignette.rds
 -rw-r--r--	root/root	usr/lib/R/library/qap/NAMESPACE
 -rw-r--r--	root/root	usr/lib/R/library/qap/NEWS.md
 drwxr-xr-x	root/root	usr/lib/R/library/qap/R/
@@ -20,6 +21,11 @@ drwxr-xr-x	root/root	usr/lib/R/library/qap/R/
 -rw-r--r--	root/root	usr/lib/R/library/qap/R/qap.rdb
 -rw-r--r--	root/root	usr/lib/R/library/qap/R/qap.rdx
 -rw-r--r--	root/root	usr/lib/R/library/qap/README.md
+drwxr-xr-x	root/root	usr/lib/R/library/qap/doc/
+-rw-r--r--	root/root	usr/lib/R/library/qap/doc/comparing_methods.R
+-rw-r--r--	root/root	usr/lib/R/library/qap/doc/comparing_methods.Rmd
+-rw-r--r--	root/root	usr/lib/R/library/qap/doc/comparing_methods.html
+-rw-r--r--	root/root	usr/lib/R/library/qap/doc/index.html
 drwxr-xr-x	root/root	usr/lib/R/library/qap/help/
 -rw-r--r--	root/root	usr/lib/R/library/qap/help/AnIndex
 -rw-r--r--	root/root	usr/lib/R/library/qap/help/aliases.rds
