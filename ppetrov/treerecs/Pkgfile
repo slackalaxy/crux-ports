@@ -1,19 +1,14 @@
 # Description: Treerecs: a tree reconciliation tool
-# URL: https://project.inria.fr/treerecs/
+# URL: https://gitlab.inria.fr/Phylophile/Treerecs/-/releases
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 
 name=treerecs
-version=1.2
+version=1.3.1
 release=1
 source=(https://gitlab.inria.fr/Phylophile/Treerecs/-/archive/v${version}/Treerecs-v${version}.tar.gz)
 
 build() {
 
-  # GCC 12 explicitly requires these
-  # https://stackoverflow.com/a/68149587
-  sed -i "45i #include <limits>" Treerecs-v${version}/ext/bpp/bpp-core/src/Bpp/Graph/GlobalGraph.cpp
-  sed -i "26i #include <utility>" Treerecs-v${version}/src/treerecs/containers/AbstractGrid.h
-	
   cmake -S Treerecs-v${version} -B build            \
         -DCMAKE_BUILD_TYPE=Release            \
         -DCMAKE_INSTALL_PREFIX=/usr           \
@@ -25,7 +20,7 @@ build() {
   cmake --build build
 
   # This is the program executable. Using "make install DESTDIR=$PKG"
-  # works, but it simply puts treerecs in /usr/local/bin and that's it
+  # works, but it simply puts treerecs in /usr/local/bin and that's it.
   install -D -m755 build/bin/$name $PKG/usr/bin/$name
 
   # Include the extra binaries

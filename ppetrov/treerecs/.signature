@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZcuIBqxDt0Vt4mbpvQE29qfhSKm7NeJQTX+CpkFD1DXHz5gwQ8LGaISgH0EyAsHbwVd2y7jpxwK+U+h8AtadGQY=
-SHA256 (Pkgfile) = d598dbbc2820d2e028838632c385345485ca31c853abed91fb40b66d585c09cb
+RWToVVsIkzFIZQM73QDzKTvF7ZA5t5aWs/ENVunjqhULMEC9SkjmPPU48egdQxXux/8wl9MZcMjrmOCwHE8x99j+rUqu5EyJBQU=
+SHA256 (Pkgfile) = aeceb5e33a59777ef9ec8344a2f364d11edc75e94a6278cb0f758af3c6dfbaae
 SHA256 (.footprint) = 30f1b25630891d27eac7b44d0fd56850fdb584967340a543e60125f77f4e4ecb
-SHA256 (Treerecs-v1.2.tar.gz) = 833f1abe5b4b89d8941dff8077db003ffc31d0cec1ef0df4e5cbc546e66946f4
+SHA256 (Treerecs-v1.3.1.tar.gz) = b9fa9e87e6552bd4f61dc418e53154c14f7fc7b5e3096e5078b5a12430557045
