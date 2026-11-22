@@ -1,6 +1,6 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZbSKJpraWTLqktzyji3JZHQWWUTBBBoMldM+68EFXpo8OKGnQzpepZxu39CFTqyMCbeL5bNIL2sINgsUTLfpGgs=
-SHA256 (Pkgfile) = caa8eb1f73a0bdacbebeae48e0e22949a9503eb863820bf80d8a30e6923ebe3b
-SHA256 (.footprint) = bf1fab1a5874f7f767312cdb61e8a4601ed9ab067b992f473dd1e25280b8074a
-SHA256 (calibre-9.18.0-x86_64.txz) = da638166fb3dd204be77cf0f871a40d803536b3e5948969c5233b8e4f1e1dbe6
+RWToVVsIkzFIZRfMTbpHPyBEpiafEnGMgF5aAi41Qpqh+jlocTqBBXehH1YGLS5fkDuK6vpjXDv2I0k/nYn2je99XV6Sdik+UQU=
+SHA256 (Pkgfile) = 88db544ba9387aff404f394fe2ad61d609b616d9435985904ca9d6cee25c504f
+SHA256 (.footprint) = c74407a1514052bfcf670bb2582985cdfc738309315c06d598379ae9a3f7c06f
+SHA256 (calibre-9.19.0-x86_64.txz) = 35c1cbda1a2548aceeb89cb0a4be47a36025b5dc102ac046f7eaf98ba46a452d
 SHA256 (calibre.desktop) = 2dd2b4076a1a4793b5d71f382cc44df1fdf9edc229178fcc76cdabf1070af50c

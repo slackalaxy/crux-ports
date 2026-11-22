@@ -118,6 +118,7 @@ drwxr-xr-x	root/root	usr/lib/calibre/lib/calibre-extensions/
 -rw-r--r--	root/root	usr/lib/calibre/lib/calibre-extensions/PyQt6.QtPrintSupport.so
 -rw-r--r--	root/root	usr/lib/calibre/lib/calibre-extensions/PyQt6.QtQml.so
 -rw-r--r--	root/root	usr/lib/calibre/lib/calibre-extensions/PyQt6.QtQuick.so
+-rw-r--r--	root/root	usr/lib/calibre/lib/calibre-extensions/PyQt6.QtQuickControls2.so
 -rw-r--r--	root/root	usr/lib/calibre/lib/calibre-extensions/PyQt6.QtQuickWidgets.so
 -rw-r--r--	root/root	usr/lib/calibre/lib/calibre-extensions/PyQt6.QtSensors.so
 -rw-r--r--	root/root	usr/lib/calibre/lib/calibre-extensions/PyQt6.QtSpatialAudio.so
@@ -622,6 +623,7 @@ drwxr-xr-x	root/root	usr/lib/calibre/resources/images/devices/
 -rw-r--r--	root/root	usr/lib/calibre/resources/images/gear.png
 -rw-r--r--	root/root	usr/lib/calibre/resources/images/generic-library.png
 -rw-r--r--	root/root	usr/lib/calibre/resources/images/gmail_logo.png
+-rw-r--r--	root/root	usr/lib/calibre/resources/images/grammar-check.png
 -rw-r--r--	root/root	usr/lib/calibre/resources/images/grid.png
 -rw-r--r--	root/root	usr/lib/calibre/resources/images/h-ellipsis.png
 -rw-r--r--	root/root	usr/lib/calibre/resources/images/help.png
