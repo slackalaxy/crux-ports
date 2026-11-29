@@ -625,9 +625,9 @@ f:f5eb97c789a28b21a2c6ef4414d0871f:caps-coev/01_caps_verbose.patch
 f:7ee5c51b4bfeaa6f816ccd76c9393741:caps-coev/02_caps_sort_input.patch
 f:aebc62a951d83f1f3c36c39d672a8464:caps-coev/Pkgfile
 f:0365318e6c1a1da609ac68137ebd1365:caps-coev/Makefile.static
-f:275bc96cef425540e09a10dbdb29448d:gnome-colors-icons/Pkgfile
+f:2b8243e6d2230028f278909546d001af:gnome-colors-icons/Pkgfile
 f:98a56c470e5cc9b46fea39ac5b943f6f:gnome-colors-icons/.footprint
-f:9a2e965fdf60a3a603631b1287eea57a:gnome-colors-icons/.signature
+f:f33f600eb706e22bdb87ebef4425a1f6:gnome-colors-icons/.signature
 f:d8d0a63ec4c521fb449f6f2a052176a2:kalign/.footprint
 f:e201674001baa56831debbbe49ca821d:kalign/.signature
 f:06181e4f5bed78490aeaab3a6224a0c2:kalign/Pkgfile
@@ -641,8 +641,8 @@ f:4815793093ce4931033e56df6517f98f:gtk-classic-themes/.footprint
 f:02709bfe52a2044e8b1a6cb5204254c2:gtk-classic-themes/.signature
 f:dce034c7a7cd329ade83de75dd9cd107:gtk-classic-themes/README
 f:1dde4830e2eb083dc84a869a479e5c00:mumsa/.footprint
-f:1c6dfacdc3643e6b14f6e3f52c450083:mumsa/.signature
-f:103cd63624e0898771eb450dc7bcb410:mumsa/Pkgfile
+f:8ee659f80cac7787d661e289413c60af:mumsa/.signature
+f:509c65c05cb5402ca1b4b24e242e0c45:mumsa/Pkgfile
 f:7497c8584748d6aa3ea98af35d23358a:t_coffee/.footprint
 f:c27d19237473dc13a812a2bca0921f7a:t_coffee/.signature
 f:3c59a5a1a7a0b6c21cf4db98a351ca7d:t_coffee/Pkgfile
