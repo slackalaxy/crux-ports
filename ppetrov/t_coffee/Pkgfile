@@ -1,5 +1,5 @@
 # Description: A multiple sequence alignment program
-# URL: https://s3.eu-central-1.amazonaws.com/tcoffee-packages/Binaries/tcoffee/linux/
+# URL: http://tcoffee-packages.s3-website.eu-central-1.amazonaws.com/#Binaries/tcoffee/linux/
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 
 name=t_coffee
