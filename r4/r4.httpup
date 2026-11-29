@@ -1,5 +1,5 @@
 #
-# /etc/ports/r4-modules.httpup: r4 ports collection
+# /etc/ports/r4.httpup: r4 ports collection
 #
  
 ROOT_DIR=/usr/ports/r4
