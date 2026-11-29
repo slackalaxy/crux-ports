@@ -4,9 +4,9 @@
 # Depends on: gtk-engines
 
 name=gtk-classic-themes
-version=381bcd2
+version=97bbd19
 release=1
-source=(https://github.com/slackalaxy/gtk-classic-themes/archive/$version/$name-381bcd23bcd48954e91ffade34b6779c58f54e5a.tar.gz)
+source=(https://github.com/slackalaxy/gtk-classic-themes/archive/$version/$name-97bbd194990a593b3698dc2c35520f29a32597de.tar.gz)
 
 build() {
 	cd $name-${version}*
