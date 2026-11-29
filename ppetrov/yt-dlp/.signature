@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZamAHogm/QVDo2YaqtbAhLMDM9f9xcM38t11ibzSd8EI4AXM6RcL9O5CeTykrNpKGcZ+cU0XKDH8I+xX/zWqLwI=
-SHA256 (Pkgfile) = 67634c250fd616c439f94e79042b292a3fff782c1df7f80e00358301f99faa3c
+RWToVVsIkzFIZRk3Ghm+uK6+KGyQG2dfEg/NqBju072OicHubTWaA5Fc4/PMa9ehC5/qiDl+xJa28gveGqLD7no9apMIanz6Zwc=
+SHA256 (Pkgfile) = db37b767f65efdad1f31ea67ba5e869aaa68774b069bc4d28d1ae19c85a9ac97
 SHA256 (.footprint) = b13330c79f44e19de64e7dc4026d3d5ab368dcfaded6e2d25ce4813c47f0a796
-SHA256 (yt-dlp-2026.10.26.tar.gz) = 21f942d258d25cc4e60b4982a25c423460f0bebb835f38e6dfd1fcb140087f95
+SHA256 (yt-dlp-2026.11.23.tar.gz) = 8f757547e94c723415fd82bb5da857d8e1b24be2e34218890dfaac134907723e
