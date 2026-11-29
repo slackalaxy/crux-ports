@@ -1,7 +1,7 @@
 # Description: GNOME-Colors icon theme unofficial update
 # URL: https://github.com/slackalaxy/gnome-colors
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: gnome-icon-theme
+# Depends on: gnome-icon-theme gtk3
 
 name=gnome-colors-icons
 version=578c167
