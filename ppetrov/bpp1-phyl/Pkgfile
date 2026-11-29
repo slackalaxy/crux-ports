@@ -5,7 +5,7 @@
 
 name=bpp1-phyl
 version=1.9.0
-release=2
+release=3
 source=(https://raw.githubusercontent.com/slackalaxy/sources/main/bpp-phyl-$version.tar.gz
 	caps_TreeTemplateTools.patch)
 
