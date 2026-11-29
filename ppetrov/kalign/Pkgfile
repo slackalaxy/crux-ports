@@ -1,10 +1,10 @@
 # Description: Kalign is a fast MSA program for biological sequences
-# URL: https://github.com/TimoLassmann/kalign
+# URL: https://github.com/TimoLassmann/kalign/releases
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on:
 
 name=kalign
-version=3.5.1
+version=4.0.0
 release=1
 source=(https://github.com/TimoLassmann/kalign/archive/refs/tags/v${version}.tar.gz)
 renames=($name-$version.tar.gz)
