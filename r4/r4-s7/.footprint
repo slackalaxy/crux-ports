@@ -31,6 +31,9 @@ drwxr-xr-x	root/root	usr/lib/R/library/S7/doc/
 -rw-r--r--	root/root	usr/lib/R/library/S7/doc/compatibility.R
 -rw-r--r--	root/root	usr/lib/R/library/S7/doc/compatibility.Rmd
 -rw-r--r--	root/root	usr/lib/R/library/S7/doc/compatibility.html
+-rw-r--r--	root/root	usr/lib/R/library/S7/doc/evolution.R
+-rw-r--r--	root/root	usr/lib/R/library/S7/doc/evolution.Rmd
+-rw-r--r--	root/root	usr/lib/R/library/S7/doc/evolution.html
 -rw-r--r--	root/root	usr/lib/R/library/S7/doc/generics-methods.R
 -rw-r--r--	root/root	usr/lib/R/library/S7/doc/generics-methods.Rmd
 -rw-r--r--	root/root	usr/lib/R/library/S7/doc/generics-methods.html
@@ -49,9 +52,14 @@ drwxr-xr-x	root/root	usr/lib/R/library/S7/help/
 -rw-r--r--	root/root	usr/lib/R/library/S7/help/S7.rdb
 -rw-r--r--	root/root	usr/lib/R/library/S7/help/S7.rdx
 -rw-r--r--	root/root	usr/lib/R/library/S7/help/aliases.rds
+drwxr-xr-x	root/root	usr/lib/R/library/S7/help/figures/
+-rw-r--r--	root/root	usr/lib/R/library/S7/help/figures/lifecycle-experimental.svg
 -rw-r--r--	root/root	usr/lib/R/library/S7/help/paths.rds
 drwxr-xr-x	root/root	usr/lib/R/library/S7/html/
 -rw-r--r--	root/root	usr/lib/R/library/S7/html/00Index.html
 -rw-r--r--	root/root	usr/lib/R/library/S7/html/R.css
+drwxr-xr-x	root/root	usr/lib/R/library/S7/include/
+-rw-r--r--	root/root	usr/lib/R/library/S7/include/S7-init.h
+-rw-r--r--	root/root	usr/lib/R/library/S7/include/S7.h
 drwxr-xr-x	root/root	usr/lib/R/library/S7/libs/
 -rwxr-xr-x	root/root	usr/lib/R/library/S7/libs/S7.so

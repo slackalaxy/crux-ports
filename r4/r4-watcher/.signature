@@ -1,0 +1,5 @@
+untrusted comment: verify with /etc/ports/r4.pub
+RWQFYeZQgQH/Yv/TD0fbwreLvY9ib1R7uheA2izjgIqSfCtApx/2neIJ7j58UuuZzb1GI559dxKgSqqo/WZCZ56wv35iY4YwWg4=
+SHA256 (Pkgfile) = 9fa2e1d754a6888a9599605284a93ee06dd5ffde4835cd6de8c768a611c72704
+SHA256 (.footprint) = c97d14a77d46c62d146e385a049c7608302f3ace1ce643032b7a9c7be77ca21a
+SHA256 (watcher_0.2.2.tar.gz) = 4080b9aabbb3902cc39bf830fc9748239eafe54ddcded6c12f0bf0c237d8aa08

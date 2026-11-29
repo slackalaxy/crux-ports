@@ -5,7 +5,7 @@
 # Optional: r4-knitr r4-rmarkdown r4-testthat
 
 name=r4-tweedie
-version=3.2.1
+version=3.2.2
 release=1
 source=(https://cloud.r-project.org/src/contrib/tweedie_${version}.tar.gz)
 

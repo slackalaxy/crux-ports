@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YqgmnOH6wM7Neu5eDoY4ECWeBTO9DUOYa5WXwrd4Z1I26x0nks0r3+6v9SnU7I9FXllTmFtDmwMZz6eKphmniQY=
-SHA256 (Pkgfile) = 94a1d58519ce3b63af04aa0cf647824bc4e05faf143d9de988c480e2c11e5069
+RWQFYeZQgQH/YmzDhNxxzt/pxhyETRHnJrY/BQyJPUh2AaGpVSXbN8mkQLL+iWl44dKd7HdUDTmysZpbXj/HvqzvibRMJxNhQw8=
+SHA256 (Pkgfile) = e71665fb62eeb5e67f8cebb9b621b5c38296a9140dec0e5fd053eefa02d585e9
 SHA256 (.footprint) = c7434e43662bd3afeff0ed31cecd2864d23cd8aee8b0f48d7abdeed7732cbea4
-SHA256 (Seurat_6.0.0.tar.gz) = a2273d1828059ae1ec19e84c25838facbec4b6e97c17a6ca4e6cb6b5d5a8387a
+SHA256 (Seurat_6.0.1.tar.gz) = f6b6d1256310bab2fbaae08284b6dac40caf89d237f7ddce22e99be3ae50d8fd

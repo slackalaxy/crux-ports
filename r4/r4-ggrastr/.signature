@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yk3Fr/K0PXL09FsrHWTD/rlR2DH5hYuSEoHchtvBrtg2vCYPV4DrQFOxUkkaUQQ2tdTLkP+xSjj6uesUSnW/MQs=
-SHA256 (Pkgfile) = e69830388f675244aba1a7be44918e29081a9d069b1002e40aee5be7c6e03d36
+RWQFYeZQgQH/YgXtNneEkUgezGut8mahmBFNZJQOATQNRUdaWrD4cQ+P4ZleE8joF2JShXRX/AESwWCuL99TagGQiUZYOzlX+wU=
+SHA256 (Pkgfile) = 335dbf5cbe2c4b8cabf4b7931e96d058f5c349fe6b946b2d2fb7195a5801fae1
 SHA256 (.footprint) = ada485dc31ce2acaf3bdda5056c78701454c2096859f1a6a0809cac9c773e642
-SHA256 (ggrastr_1.0.2.tar.gz) = cb27406dca99cea6440adf6edb7eb53141b60322452f5a5d4409e36516ad20d1
+SHA256 (ggrastr_1.0.3.tar.gz) = abec7e12b228eaa8999a3728b6cadf48a93d3a1cf81e5df804d64751408610bb

@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yn91d0paYAxIqGO1iVknCWj/uD1Xag31N19tjUgcRaOsulEnsang7Mm1AWn3eDTCRjyhU6HUOPVdPINg+0CGJQc=
-SHA256 (Pkgfile) = 862194b637de2c89cd7be87bdd1ac1ab1608187541cff00bb41e90f36fbf97fb
+RWQFYeZQgQH/YhI9TnfqPw73z5BHAwNb+bRBAqQjMGzwcAKDM/9IgMi3KJ2HA6SzA3EMOrBSyp7/nGy1zzQD2umpZtwowOPQqQ0=
+SHA256 (Pkgfile) = 07251ba2a0891614d22d700768c840f6ae52094ef7f56b0da9b79ed403167b8a
 SHA256 (.footprint) = fdf15e03415c1b874f39b6f7ecbe5c0ffc583edbbb0fa981ebcb207dc5dfbc29
-SHA256 (dbscan_1.2.7.tar.gz) = 4abbe59ffcf3cbec3de9b875b8394b19f4d3a458c5550fcec1cea3642e344025
+SHA256 (dbscan_1.3.0.tar.gz) = aa6d949390fecb6aea231683c50318d7e48f15306888ad2afb156d25f0775808

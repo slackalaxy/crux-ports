@@ -16,11 +16,12 @@ drwxr-xr-x	root/root	usr/lib/R/library/caret/Meta/
 -rw-r--r--	root/root	usr/lib/R/library/caret/Meta/package.rds
 -rw-r--r--	root/root	usr/lib/R/library/caret/Meta/vignette.rds
 -rw-r--r--	root/root	usr/lib/R/library/caret/NAMESPACE
--rw-r--r--	root/root	usr/lib/R/library/caret/NEWS.Rd
+-rw-r--r--	root/root	usr/lib/R/library/caret/NEWS.md
 drwxr-xr-x	root/root	usr/lib/R/library/caret/R/
 -rw-r--r--	root/root	usr/lib/R/library/caret/R/caret
 -rw-r--r--	root/root	usr/lib/R/library/caret/R/caret.rdb
 -rw-r--r--	root/root	usr/lib/R/library/caret/R/caret.rdx
+-rw-r--r--	root/root	usr/lib/R/library/caret/README.md
 drwxr-xr-x	root/root	usr/lib/R/library/caret/data/
 -rw-r--r--	root/root	usr/lib/R/library/caret/data/BloodBrain.RData
 -rw-r--r--	root/root	usr/lib/R/library/caret/data/GermanCredit.RData

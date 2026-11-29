@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YqvjyBpgvB7uTL7dL1AnO6E178Pq8eBGpPuQO7PjSrYIbYDy44pgFfpHv/FatbfsjUSw9We+t+JO9OLkRps1gwU=
-SHA256 (Pkgfile) = c08f21e3fd987668b8f36bce17d4513d1f3029d6c1720548d26727e37b3e1a4a
+RWQFYeZQgQH/YrRZmc9OqvCW8n3rhaj0Noc4d6p6+jt6a3eVXMHPBfmSXwVdUPHUe38/BEjn7hX5ReyfEjw3ZVE8NQgxajJ+Sws=
+SHA256 (Pkgfile) = b7a7cfd638e5d31eb17bc92fafd4d29dc38ef674fd8ca725e47f8c6cf22c615f
 SHA256 (.footprint) = cc033ea9cd21f06a73c66483ae3ce7356ea49a2f3b807c8c82b81d90ddd5f789
-SHA256 (RSQLite_3.53.3.tar.gz) = 82946aac5e2869da5fdaf57d0e4afeee3d4deac21d9eaeffb5f743273a93736c
+SHA256 (RSQLite_3.54.1.tar.gz) = f5a57e93d45f7e741ca1d64334235d0f783ffb94bce3678649ac50e88eeec28d

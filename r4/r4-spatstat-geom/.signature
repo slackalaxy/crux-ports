@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YstQU1slgPJXywiAX6G2H1a28DWKR3n4oCXHIMRwTiIrilzBgFPkL1poebdFjexpDgYuLhLBATjqWBDWUcvuegA=
-SHA256 (Pkgfile) = f5d0289b468fc69d2af01e4839fdbcba876fcf477923bab587aac96b75c2061e
+RWQFYeZQgQH/YqysDOLSlEPL+XxldMxfVRpTzUltGSwC8FHyWh/epmYA8VQgdsY4DzYF/zsYEnm2Vb7Z79TACqED/H/LJ7bi7Ao=
+SHA256 (Pkgfile) = 3dead627b267456ea6c202690c664112bade620dcdc57f12752f6eb2a40637f5
 SHA256 (.footprint) = 3ffbdbc95d17f048cb528c63809d89c00f929dc3bd2c6df856ce70500a90f1db
-SHA256 (spatstat.geom_3.8-3.tar.gz) = feee763cda331268f1864e72ead95bcfdad5bb4ac61599c5b5424b4f9a9fd609
+SHA256 (spatstat.geom_3.8-4.tar.gz) = f06f7504efb81165c21553fcfffec217795930abe3915c9abd8985b58499c3f3

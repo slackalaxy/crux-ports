@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Ymn1t34WNKL0k8OPlosw4Hvn6ZXyZ8QxwW6DsjjXnxcZJYk33rv38gbAFDGl3J75xLzVxOzmfUkRwFRj9jFvsAA=
-SHA256 (Pkgfile) = ec7f2b17fc52cbf0c77fe78fe256bf61ca5ad6125dfb3ab477422b3c71a764aa
+RWQFYeZQgQH/YtprXUNZ975udit8pfkhE+337iyGvHOEY3x1K3VPAE4ajZ+r8acBApB7F1ZY6cOPT2WBN15VxJ7vkBwScHVMBQw=
+SHA256 (Pkgfile) = 93e7d03b6cc03178104c8417622b0326fe848fabeaace607e6280a53ccaca08f
 SHA256 (.footprint) = 6bf241e5e16be64fdbb8f888272ed5802cb570e40ad3c52518fc6356ad7a3789
-SHA256 (tinytex_0.61.tar.gz) = 78300dc6163911c7de3efbe225c3bf455287c67886ed0e5a04fd347c6eaf2680
+SHA256 (tinytex_0.62.tar.gz) = c524363656ee4ebbc37242aa51f2f0efc8f3f14aeb976142a58f6774eecc89ce

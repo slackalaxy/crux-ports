@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YvdK7ePN4ZDfyLSAzuRb3dFxtMbxbEZ6I3rIU8pTzO7b+DOSQQyZKwFPaRVCknaMWCm6j4gGMBRfPGIKBV27qA0=
-SHA256 (Pkgfile) = 3b58426de748e37bffd5aed35535233319eaee84c28bf6ae9eb42204dbe8d888
+RWQFYeZQgQH/YhkrUDlkxWCDwdcFnixlnDU/7YeMVDBLu+g5S7QAKEMDIGK/e0RKWLm0TSIg/c0HlTE7c1jcxOK0cj0Ny8Rn4AM=
+SHA256 (Pkgfile) = 9848169c63e54106e075fc1a5bd63b0dae57e41875a4b855a350301f899cd48a
 SHA256 (.footprint) = 4100624bb0b5bc461b63cb88b35c8dd9c3669423d23b2a6e2b148a59ef9ec17d
-SHA256 (spatstat.explore_3.8-3.tar.gz) = b116b5d6146ec60099ca906e2243e2d44bd68dea591e3adb534f73fa6adca5e1
+SHA256 (spatstat.explore_3.8-5.tar.gz) = 2ac0fc8968cfd9f67649181302e83f698a61bb689cf1220b229ddb23e9e6ba8e

@@ -23,6 +23,9 @@ drwxr-xr-x	root/root	usr/lib/R/library/jose/R/
 -rw-r--r--	root/root	usr/lib/R/library/jose/WORDLIST
 drwxr-xr-x	root/root	usr/lib/R/library/jose/doc/
 -rw-r--r--	root/root	usr/lib/R/library/jose/doc/index.html
+-rw-r--r--	root/root	usr/lib/R/library/jose/doc/jwe.R
+-rw-r--r--	root/root	usr/lib/R/library/jose/doc/jwe.Rmd
+-rw-r--r--	root/root	usr/lib/R/library/jose/doc/jwe.html
 -rw-r--r--	root/root	usr/lib/R/library/jose/doc/jwk.R
 -rw-r--r--	root/root	usr/lib/R/library/jose/doc/jwk.Rmd
 -rw-r--r--	root/root	usr/lib/R/library/jose/doc/jwk.html

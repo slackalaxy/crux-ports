@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YsaJXoPl2V0EYDvvex94E/X1VrozNb21BtXd5am0vYVIAmJc4F+KBSLUm8IUTAYfFEXqyfRsZvxoLFvg8PETrAc=
-SHA256 (Pkgfile) = 261d804c508908ebe65d2b6dd8625dd9bc2b9a57f68dae1d77c194d29ccd24c4
+RWQFYeZQgQH/Ygm/gV4BvQN+ba4KevZAULYRUwOSTiiBnhi0WyHF036DQCWcUqXfPT5Nxmjj+y3Nii73OEat6rYS0pDiqp1SOAo=
+SHA256 (Pkgfile) = e29140883734f0cfc78fe1d0289fc9e65406818570feca84bb3af03bc32b06cd
 SHA256 (.footprint) = 00ecf0fd5d399b0b9e4f2fb753690bd9853374c6547dfeb19e87fca2f0e8f6fe
-SHA256 (flextable_0.10.4.tar.gz) = 861e372c432bda4683358048aef27f04fdc3cf7da29c566acbfdf10b5f583b4e
+SHA256 (flextable_0.10.5.tar.gz) = f9a754438041fe9e95e77b323b2789c0606cc156694e1c072ac282c2e6c0572e

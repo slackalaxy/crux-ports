@@ -5,7 +5,7 @@
 # Optional: r4-ape r4-arrow r4-base64enc r4-biobase r4-blosc r4-circlize r4-complexheatmap r4-data-table r4-delayedarray r4-deseq2 r4-destiny r4-enrichr r4-fitdistrplus r4-genomicranges r4-ggrastr r4-glmgampoi r4-harmony r4-hdf5r r4-iranges r4-leidenbase r4-limma r4-lmtest r4-mast r4-metap r4-miniui r4-mixtools r4-monocle r4-plotly r4-presto r4-r-utils r4-rbioformats r4-reticulate r4-rfast2 r4-rocr r4-rsvd r4-s4vectors r4-sf r4-shiny r4-singlecellexperiment r4-sp r4-spatstat-explore r4-spatstat-geom r4-spls r4-summarizedexperiment r4-testthat r4-vgam
 
 name=r4-seurat
-version=6.0.0
+version=6.0.1
 release=1
 source=(https://cloud.r-project.org/src/contrib/Seurat_${version}.tar.gz)
 

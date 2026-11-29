@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yu6vNRoV4jX2sBCjDfJ7O0Xkt6kHdNC5hNWDcUquRgIkr9swAd2fzJu21NR+348sSXPvb4yagNruREMrYr5DgQc=
-SHA256 (Pkgfile) = 076b4d78a55b5638609d8f66697f27f6921be4123bbb1cf45e4bf0452e192690
+RWQFYeZQgQH/YvPVKco3mK1O+JxtsOssZw9e+dlVPxpn35AU2hvsQWo366rqi9mfPoVgvExg/ieC1SfRhfRhhWiIb6kFiTJx/gU=
+SHA256 (Pkgfile) = 8db4b6b6c64c534df3917940c03e40b520bd950e77d2aaa927dd2656d920672a
 SHA256 (.footprint) = 982115b2ddfe315fbea11f120c209aca8873c0cd9edb680628b7ef1d9900ea9d
-SHA256 (systemfonts_1.3.2.tar.gz) = 828a1780e540bd05107cd0a1ddfac6727de8aef1d6d82b43591dabaf753dd135
+SHA256 (systemfonts_1.3.4.tar.gz) = 37ab91209edbfe2273c5a8e0928183ce4b6177382189493aaef99b04ef1661de

@@ -306,6 +306,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/fn_shuffle.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/fn_size.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/fn_solve.hpp
+-rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/fn_solve_lse.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/fn_sort.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/fn_sort_index.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/fn_speye.hpp
@@ -642,6 +643,8 @@ drwxr-xr-x	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/running_stat_meat.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/running_stat_vec_bones.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/running_stat_vec_meat.hpp
+-rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/solve_factoriser_bones.hpp
+-rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/solve_factoriser_meat.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/sp_auxlib_bones.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/sp_auxlib_meat.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/span.hpp
@@ -689,6 +692,8 @@ drwxr-xr-x	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/spop_repmat_meat.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/spop_reverse_bones.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/spop_reverse_meat.hpp
+-rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/spop_spones_bones.hpp
+-rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/spop_spones_meat.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/spop_strans_bones.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/spop_strans_meat.hpp
 -rw-r--r--	root/root	usr/lib/R/library/RcppArmadillo/include/armadillo_bits/spop_symmat_bones.hpp

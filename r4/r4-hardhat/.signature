@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YoceE8nSZVYOnkdlEcoPoPq3hQVx8DrimPk3i95YXnKecJ1cpwcM6LhLiIuGofHimuwMSbIsagJfDtM6wLN6yA0=
-SHA256 (Pkgfile) = 2fcb69ffc359219cd5b39f020a11890465cf229bcc15774e776706ee099d767b
-SHA256 (.footprint) = 8ca81fdd104bc846e27408a8278b877c71e0d46824a8beab086983acfd041022
-SHA256 (hardhat_1.4.3.tar.gz) = 59fb0b932286bca7293dbb47169262a7f53890f6d77ca4aada6b247e979936fe
+RWQFYeZQgQH/YqNDgui5tzbsIohVJRxXHkVBbOAOa5Lbf3O9tPfgWnBzI7vWr7rXfRgjuicGLc3qLNbkGglhcuptCawG+O2JBgU=
+SHA256 (Pkgfile) = 4c83d179408495ac14fd07819130c40b5eba44785c07cc2de00df69721e064b2
+SHA256 (.footprint) = 09cc78f675b60433dc2c164e3660617670acd3c62ca242488c2ae8d9bd6d61dc
+SHA256 (hardhat_1.4.4.tar.gz) = cf9a30328c6df8938525cba93f97962a4be67376493ddc90f27a6d3b36a1b6ec

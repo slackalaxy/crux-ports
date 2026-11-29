@@ -5,9 +5,9 @@
 # Optional: r4-knitr r4-markdown
 
 name=r4-vegan
-version=2.7.6
+version=2.7.8
 release=1
-source=(https://cloud.r-project.org/src/contrib/vegan_2.7-6.tar.gz)
+source=(https://cloud.r-project.org/src/contrib/vegan_2.7-8.tar.gz)
 
 build() {
 	cd vegan

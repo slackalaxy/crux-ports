@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yin64urLhzutzOj6hZuYAMFvKvNW15rdeN0vdpvfaK0kV/UYrziQ5Z4aWNrfj/mZxRZKMhaCfU+LVky4FF4gWQc=
-SHA256 (Pkgfile) = ead4734844dfa0e764db6f66baf2e067a15105e0206ec36079e6fe3801019174
-SHA256 (.footprint) = 2afa5bfabaf789b67d16e96d2ec096e6813a137a9fb4cfb1cfb68cde34e8a1ff
-SHA256 (shiny_1.14.0.tar.gz) = 4a6945ed450effdb90b44ca0439e241f13488af59508be1c2fdab3f4de9dad11
+RWQFYeZQgQH/YkR7FWbbxNPU0XdNr49wo9AXKdGWIfb5s9NqA8Z2jM5WUyVnBMezcFX2k1cpf0vrPNPdcGUxEXRxUoHIllvtUQQ=
+SHA256 (Pkgfile) = 8b3930a6e68b5eacd76e1d4e44ca22a05da177a9841dfcddd70e4a410a5864ce
+SHA256 (.footprint) = 15fa38949aeefbfd627e99e35e43d84d3f5a5c7ea7e5e437fc0046898ff7c6fb
+SHA256 (shiny_1.15.0.tar.gz) = 64e4916562bede60a1420369dc1b83156b56e57077b0f13518850449f1edb54b
