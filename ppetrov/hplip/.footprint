@@ -74,6 +74,8 @@ drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/
 -rwxr-xr-x	root/root	usr/lib/python3.12/site-packages/cupsext.so
 -rwxr-xr-x	root/root	usr/lib/python3.12/site-packages/hpmudext.la
 -rwxr-xr-x	root/root	usr/lib/python3.12/site-packages/hpmudext.so
+-rwxr-xr-x	root/root	usr/lib/python3.12/site-packages/pcardext.la
+-rwxr-xr-x	root/root	usr/lib/python3.12/site-packages/pcardext.so
 -rwxr-xr-x	root/root	usr/lib/python3.12/site-packages/scanext.la
 -rwxr-xr-x	root/root	usr/lib/python3.12/site-packages/scanext.so
 drwxr-xr-x	root/root	usr/lib/sane/
@@ -746,6 +748,7 @@ drwxr-xr-x	root/root	usr/share/ppd/HP/
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_4650-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_4700-pcl3.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_4700-ps.ppd.gz
+-rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_4701-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_4730mfp-pcl3.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_4730mfp-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_5.ppd.gz
@@ -873,6 +876,7 @@ drwxr-xr-x	root/root	usr/share/ppd/HP/
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_m751-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_m855-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_m856-ps.ppd.gz
+-rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_4801-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_5800-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_6800-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_6801-ps.ppd.gz
@@ -905,6 +909,7 @@ drwxr-xr-x	root/root	usr/share/ppd/HP/
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_m680-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_m681_m682-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_m776-ps.ppd.gz
+-rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_x476-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_x677-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_x67755-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_mfp_x67765-ps.ppd.gz
@@ -922,6 +927,7 @@ drwxr-xr-x	root/root	usr/share/ppd/HP/
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_pro_mfp_m476-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_pro_mfp_m477-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_pro_mfp_m477d-ps.ppd.gz
+-rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_x451-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_x654-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_x65455-ps.ppd.gz
 -rw-r--r--	root/root	usr/share/ppd/HP/hp-color_laserjet_x65465-ps.ppd.gz

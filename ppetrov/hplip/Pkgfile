@@ -6,8 +6,8 @@
 # Conflicts: hpcups
 
 name=hplip
-version=3.26.6
-release=2
+version=3.26.10
+release=1
 source=(https://downloads.sourceforge.net/project/hplip/hplip/$version/hplip-$version.tar.gz
 	0003-models.dat-Re-add-drivers-missing-from-3.19.1.patch
 	0018-Allow-non-JPEG-scanning-on-the-HP-DeskJet-3520-All-i.patch
@@ -18,14 +18,6 @@ source=(https://downloads.sourceforge.net/project/hplip/hplip/$version/hplip-$ve
 	fix-desktop-file.patch
 	hplip.colord.segfault.fix.patch
 	hplip.no.upgrade.diff
-	hplip.python3.shebang.diff
-	hplip-covscan.patch
-	hplip-gcc15-stdc23.patch
-	hplip-hpaio-gcc14.patch
-	hplip-pserror-c99.patch
-	hplip-scan-hpaio-include.patch
-	hplip-scan-orblite-c99.patch
-	no.pcardext.patch
 	setup.py.lc_all.c.diff)
 
 build() {
@@ -38,16 +30,9 @@ build() {
 
 	patch -p1 -i $SRC/hplip.no.upgrade.diff
 	patch -p1 -i $SRC/setup.py.lc_all.c.diff
-	patch -p1 -i $SRC/hplip.python3.shebang.diff
+	grep -r -l '#!/usr/bin/python$' | xargs sed -i "s|#!/usr/bin/python|#!/usr/bin/python3|g"
 	patch -p1 -i $SRC/fix-desktop-file.patch
-	patch -p1 -i $SRC/hplip-pserror-c99.patch
-	patch -p1 -i $SRC/hplip-hpaio-gcc14.patch
-	patch -p1 -i $SRC/hplip-covscan.patch
-	patch -p1 -i $SRC/hplip-scan-orblite-c99.patch
-	patch -p1 -i $SRC/hplip-scan-hpaio-include.patch
-	patch -p1 -i $SRC/no.pcardext.patch
 	patch -p1 -i $SRC/hplip.colord.segfault.fix.patch
-	patch -p1 -i $SRC/hplip-gcc15-stdc23.patch
 
 	find -name '*.py' -print0 | xargs -0 \
 		sed -i.env-python -e 's,^#!/usr/bin/env python,#!/usr/bin/python3,'
@@ -55,8 +40,8 @@ build() {
 		prnt/filters/hpps \
 		fax/filters/pstotiff
 
-	patch -p1 -i $SRC/0025-Remove-all-ImageProcessor-functionality-which-is-clo.patch
-	patch -p1 -i $SRC/0021-Add-include-cups-ppd.h-in-various-places-as-CUPS-2.2.patch
+	patch -p1 -l -i $SRC/0025-Remove-all-ImageProcessor-functionality-which-is-clo.patch
+	patch -p1 -l -i $SRC/0021-Add-include-cups-ppd.h-in-various-places-as-CUPS-2.2.patch
 	patch -p1 -i $SRC/0023-Fix-handling-of-unicode-filenames-in-sixext.py.patch
 	patch -p1 -i $SRC/0003-models.dat-Re-add-drivers-missing-from-3.19.1.patch
 	patch -p1 -i $SRC/0018-Allow-non-JPEG-scanning-on-the-HP-DeskJet-3520-All-i.patch
