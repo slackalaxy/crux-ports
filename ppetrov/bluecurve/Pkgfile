@@ -1,11 +1,11 @@
 # Description: Bluecurve GTK 2/3/4 theme
 # URL: https://github.com/neeeeow/Bluecurve/tags
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: gnome-icon-theme gtk gtk4 python3-lxml
+# Depends on: gnome-icon-theme gtk gtk4 python3-lxml python3-pillow
 
 name=bluecurve
-version=3.1.0
-release=2
+version=3.1.1
+release=1
 source=(https://github.com/neeeeow/Bluecurve/archive/v$version/Bluecurve-$version.tar.gz)
 
 build() {
