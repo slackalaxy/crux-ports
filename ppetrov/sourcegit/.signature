@@ -1,8 +1,8 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZWToECMMXslrp0SGr0735kSeRfL2+0yVonfLsBafPvKCajB+y6Za5nL7garkWlFuV28Toi5FEwQoGlBZ8yhlDAw=
-SHA256 (Pkgfile) = afc7d19fbaa7951779945fbee546ca00a838edd04b77ddb311e312844d3d132b
+RWToVVsIkzFIZTAxmU5gZBfV84bNTFV/+ZyJhIhfBqRlSjB5RW6JvLDIb795dX/ZlQ9gXL5zp3RDpQbGhj2bv9NxHspmUat+1Qo=
+SHA256 (Pkgfile) = 144ab28bbac5280c2525b26d65e2316a0984cf49032039dfc71283ebd38bcad5
 SHA256 (.footprint) = 52c5a9a7c3912595dbba978c0745375a1f4a214407d5e6efe9a409dfbecee134
-SHA256 (sourcegit-2026.24.linux.amd64.AppImage) = 879d66ea9a3503ae47971065a8d5dc0b9d6b61b2031467f4cc0459fe6128f012
+SHA256 (sourcegit-2026.26.linux.amd64.AppImage) = 816ce874520f373ac2695927cb83d6f7e23d60295184e309ad57b9c1edd2e1df
 SHA256 (sourcegit.desktop) = 43a3d9a893c4cb2a75b1f6839d7358d41f1e2b02c35f2ee14f79d11196c8b882
 SHA256 (sourcegit.sh) = 937302b1c4d649af396c572ceb1be5bbc033554e702df960c11cb851a4b59ed0
 SHA256 (sourcegit.png) = 9b1e8f3c89f2a6f26df3e261da2b9feb2e3a8682c9f900dc69b953e11cd380c7
