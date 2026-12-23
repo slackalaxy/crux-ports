@@ -1,6 +1,6 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZdX5qYeIGoHn+CLaou7SZRV6XFPygmniaq0woaeHVj6N8vyhj3fdeKGN7cs5dbvy1gOFd3RpDa4ruqITLFvZbw8=
-SHA256 (Pkgfile) = 9b424a8d47c4db81653250581d7bfa9d93cccb9df5638a88b22e6372dd5ef57b
-SHA256 (.footprint) = 39c7bf2b9cb986bddff9a91b6617d77bd4bae2bfb635524d09901d50914fe30a
-SHA256 (Zotero-10.0.8_linux-x86_64.tar.xz) = a704cfd49f5de65507910e0cada4acf72097572201b3576583f0a92a32c1032b
+RWToVVsIkzFIZRjCxpe3m+zqHEABgkzgef52ISgClW4x9OjIZTcZ1dcJvRm+IMgP+sCO/PNnr2EcSDDEfWfb+vuC0IDKdHAcAQk=
+SHA256 (Pkgfile) = bad727d1de05fc6ccbc4d5ad7ece54c1e5adbb57a7464bf4e32992a2ca136c5a
+SHA256 (.footprint) = 78fa88b0c7e5b02ebc1f498134b5de51e3664a85e73dad7f971b05c9204a7f2e
+SHA256 (Zotero-11.0_linux-x86_64.tar.xz) = b701b3a1c2350098211724a87dc39dcb15e37046ae818b5ff7010d7b545407ba
 SHA256 (zotero.desktop) = e9dfdfb795886758c44f6bd6710ef9b423cac0ef55c340cdb101b60986cd63a3

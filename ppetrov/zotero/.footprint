@@ -7,7 +7,7 @@ lrwxrwxrwx	root/root	usr/bin/zotero -> ../lib/zotero/zotero
 drwxr-xr-x	root/root	usr/lib/
 drwxr-xr-x	root/root	usr/lib/zotero/
 drwxrwxr-x	root/root	usr/lib/zotero/app/
--rw-rw-r--	root/root	usr/lib/zotero/app/application.ini
+-rw-r--r--	root/root	usr/lib/zotero/app/application.ini
 drwxrwxr-x	root/root	usr/lib/zotero/app/hyphenation/
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_af.hyf
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_bg.hyf
@@ -34,8 +34,8 @@ drwxrwxr-x	root/root	usr/lib/zotero/app/hyphenation/
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_ia.hyf
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_is.hyf
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_it.hyf
--rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_kmr.hyf
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_kn.hyf
+-rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_ku.hyf
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_la.hyf
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_lt.hyf
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_ml.hyf
@@ -56,8 +56,9 @@ drwxrwxr-x	root/root	usr/lib/zotero/app/hyphenation/
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_tr.hyf
 -rw-r--r--	root/root	usr/lib/zotero/app/hyphenation/hyph_uk.hyf
 -rw-rw-r--	root/root	usr/lib/zotero/app/omni.ja
--rwxr-xr-x	root/root	usr/lib/zotero/crashhelper
 -rw-r--r--	root/root	usr/lib/zotero/dependentlibs.list
+drwxrwxr-x	root/root	usr/lib/zotero/distribution/
+-rw-r--r--	root/root	usr/lib/zotero/distribution/distribution.ini
 -rw-r--r--	root/root	usr/lib/zotero/firefox-bin.sig
 -rw-r--r--	root/root	usr/lib/zotero/firefox.sig
 drwxrwxr-x	root/root	usr/lib/zotero/fonts/
@@ -83,12 +84,14 @@ drwxr-xr-x	root/root	usr/lib/zotero/integration/libreoffice/
 -rwxr-xr-x	root/root	usr/lib/zotero/libmozavcodec.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libmozavutil.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libmozgtk.so
+-rwxr-xr-x	root/root	usr/lib/zotero/libmozinference.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libmozsandbox.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libmozsqlite3.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libmozwayland.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libnspr4.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libnss3.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libnssutil3.so
+-rwxr-xr-x	root/root	usr/lib/zotero/libonnxruntime.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libplc4.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libplds4.so
 -rwxr-xr-x	root/root	usr/lib/zotero/libsmime3.so
@@ -104,6 +107,7 @@ drwxr-xr-x	root/root	usr/lib/zotero/integration/libreoffice/
 -rwxr-xr-x	root/root	usr/lib/zotero/updater
 -rw-r--r--	root/root	usr/lib/zotero/updater.ini
 -rwxr-xr-x	root/root	usr/lib/zotero/vaapitest
+-rwxr-xr-x	root/root	usr/lib/zotero/vulkantest
 -rwxr-xr-x	root/root	usr/lib/zotero/zotero
 -rwxr-xr-x	root/root	usr/lib/zotero/zotero-bin
 -rwxr-xr-x	root/root	usr/lib/zotero/zotero.desktop
