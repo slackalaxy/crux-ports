@@ -1,8 +1,8 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZdR78fZLeEg3WHhhRY4e05/BH9gn8PexiFBP9eZDE+7XbHWCqUhJbUcObY7ctXiijypiLxfn6xk4z/k26EIs2Ac=
-SHA256 (Pkgfile) = 40f60489176d0ad15454ae7eec133f00b6299a702e701bdda56df0b32d1e29eb
-SHA256 (.footprint) = effbd503aa45eb0b8e5a89ae38f3b2390aa1df80d9bdaccc8d29ee03029540f4
-SHA256 (wps-office_12.1.2.29183.AK.preread.sw.Personal_806791_amd64.deb) = 77ffbdc1be76c834e1853c27ff9063e49d5d3b1f30b206d785761b5bf560c83b
+RWToVVsIkzFIZZzPsT1RAJUYT6QWat28RcagwAqnS9Ee29ANENVKP18wXF2k48bY+U4yitXuMRVRC+KTCcjfRRUoiJRCW6cTiA0=
+SHA256 (Pkgfile) = f2cfb5f5270631c694441fe765441f58efc95fe60d1178f60382afdfbd634da8
+SHA256 (.footprint) = d82378fd5e5af7877c3a708d3d9738ede24dba46110adee942a13c5d2b1b3f74
+SHA256 (wps-office_12.1.2.30327.AK.preread.sw.Personal_873350_amd64.deb) = 7b3b25acb55f66471981e2884990c235013feb097214e833815eb6cc19e988be
 SHA256 (v255.5.tar.gz) = ef83beb381064516c29290f0fedcbbe36de052f313d72d120eade69ab26b82fe
 SHA256 (wps-office-dicts-24.8.7.1.tar.gz) = 2e5c49b7b42d1bb21d3935e3a9eadb1974f366d8c7fe1be01562af621ab488ff
 SHA256 (wps-office.sh) = 165a004e18d7c8c617103d89307eba8451aaab2926606f3f84f5d22bb028f045
