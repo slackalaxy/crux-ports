@@ -1,6 +1,6 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZbuA1BDy7S3KhYugdpFPkJAhevNEb6t8WBcy4KMwT2HnyRFjlYwq9AsfTsTsNvFyvPz1zLBDaakv4VsJMhKWzAQ=
-SHA256 (Pkgfile) = de982a26fad8b06b3db68a238b5f27277f67f9cdcc6a52b9fe99995aadc82b43
-SHA256 (.footprint) = 08a677d489fdc5030249e3c54ccf99f71164a2dcd269ef798ff9e48896651ca3
-SHA256 (ucsf-chimerax_1.12ubuntu24.04_amd64.deb) = 851d6f8933b9587a26e70cc95937acc750e07250a0227ba4af1bfbe972db30ab
+RWToVVsIkzFIZSOuWYa/Cg+803npoQpD3hjaYgGh933iOj/povySm+mu7StBqRlOiY/E0/VKTvCNF5if0FTe8OI4nA9Fj8IYxwU=
+SHA256 (Pkgfile) = 8cdce0c6dc107efae68ba4b9b133de2884b676f193d6ef79d4467177a16c8813
+SHA256 (.footprint) = 1995857e7635940a7ec8df8fb9298cdc0b889b9bea90f744969bd87e69ecf299
+SHA256 (ucsf-chimerax_1.13ubuntu24.04_amd64.deb) = 90218e9092f8c2abc67140b6c930397d23ddb208638c2502edb5c2b76f6c4a14
 SHA256 (ucsf-chimerax.desktop) = 3e7e9940bce4deacca8a9c075b801129981564447cdeae7cf38453cc67694e24

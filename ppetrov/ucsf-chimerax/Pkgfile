@@ -4,18 +4,18 @@
 # Depends on: avahi brotli cups double-conversion gcc-fortran gnutls graphite2 gtk3 icu keyutils krb5 libdeflate libidn2 libinput lua nss patchelf pcsclite pulseaudio qt6-3d qt6-multimedia qt6-scxml qt6-tools wayland xorg-libxcomposite xorg-libxcursor xorg-libxinerama xorg-libxkbfile xorg-libxres
 
 name=ucsf-chimerax
-version=1.12
+version=1.13
 _ubuntu=24.04
-_python=3.11
-release=2
+_python=3.14
+release=1
 source=(https://www.cgl.ucsf.edu/chimerax/cgi-bin/secure/chimerax-get.py?file=${version}/ubuntu-${_ubuntu}/ucsf-chimerax_${version}ubuntu${_ubuntu}_amd64.deb
 	$name.desktop)
 
 build() {
 	cd $PKG
 	bsdtar -xf $SRC/ucsf-chimerax_${version}ubuntu${_ubuntu}_amd64.deb
-	tar --use-compress-program=unzstd -xvf data.tar.zst
-	rm -rf control.tar.zst data.tar.zst debian-binary
+	tar --use-compress-program=unzstd -xvf data.tar.xz
+	rm -rf control.tar.xz data.tar.xz debian-binary
 	rm -rf usr/share/doc
 	
 	mkdir -p $PKG/usr/share/{applications,pixmaps}
@@ -50,7 +50,7 @@ build() {
 	ln -s /usr/lib/libtiff.so libtiff.so.5
 	
 	# other plugins
-	rm -r $PKG/usr/lib/ucsf-chimerax/lib/python${_python}/site-packages/PyQt6/Qt6/plugins/texttospeech
+	#rm -r $PKG/usr/lib/ucsf-chimerax/lib/python${_python}/site-packages/PyQt6/Qt6/plugins/texttospeech
 	
 	# libmimerapi.so was forgotten by QT6 during deployment, however, we delete the whole folder below
 	#rm -r $PKG/usr/lib/ucsf-chimerax/lib/python${_python}/site-packages/PyQt6/Qt6/plugins/sqldrivers/libqsqlmimer.so
