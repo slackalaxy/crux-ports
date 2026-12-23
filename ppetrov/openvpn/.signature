@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZRbwCpYCm6VZgCrL6GZfHFlhPWSsM+Q5sdNWkSx1IXwzSPx91IaobZcfeoAC+yJRhLOsox41C1b8d7AVSwQQKg8=
-SHA256 (Pkgfile) = 2c5a5df2f50d8f0e8f551a446db1c1b00e051f8b3ef662e00a10a2c4d6e914d9
+RWToVVsIkzFIZYF8YtZNNRo18P1FBOpCQNo6b9DCAePnHEAD+yRHUELho4joY/CMrRtYH6aoUMCuMmku4xzUvoq0SfsXVYnoUgA=
+SHA256 (Pkgfile) = 7cbcb689d86ffcf80cea5912c99678f7d50907e2d978fba71d82fe2acee9270d
 SHA256 (.footprint) = b924b735deb6eed09db707c92226dc74db11e845b6b07a54f902c2e9878b6d8a
-SHA256 (openvpn-2.7.9.tar.gz) = 727d574df8d2628d7363751e326f32ae5b798353f17040c1642f2a5c7f131ae2
+SHA256 (openvpn-2.7.10.tar.gz) = 27c9fd1a8cadbd39de8e0922f804955fe077c272eb86b06ebf2df45f5cb4afb0
