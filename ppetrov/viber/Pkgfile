@@ -4,7 +4,7 @@
 # Depends on: fuse3 xorg
 
 name=viber
-version=29.4.0.7
+version=29.7.0.15
 release=1
 source=(https://download.cdn.viber.com/desktop/Linux/viber.AppImage
 	$name.sh $name.desktop $name.png)
