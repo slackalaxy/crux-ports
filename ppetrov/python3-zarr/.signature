@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZdpux/t7tLU0qcuVC4O6OUHSTPTHqPXiflQmYMVKma0YoxcWBa2pSV6dK565GUaJYPLhXdmMWcCY3U0R9X6aUQ8=
-SHA256 (Pkgfile) = 35120028fa11ad75f6e87ab47ef7be301ba7dbcb31e6fffb77f6e862cbfe3575
-SHA256 (.footprint) = ba863b05ac088ec3d32d020de89dc99dba6e822fe51fdcdb61e42be6584a9925
-SHA256 (zarr-3.4.2.tar.gz) = 645d64f292f457120fc0ca18dbe38f665b4c21aaea38a2a88b5eead8f06f3d28
+RWToVVsIkzFIZfRz0OnURSomMIcXvAVW7G3aN1FFpHx/SxukXrgt2iJvrT8qcuNpyLGukYpWdul3Fc1fpEy1VVlWNlFAfG4Rdwk=
+SHA256 (Pkgfile) = fd6f75a618b69f6781ce34a1f1eeb4eb4903258e4d37e683b594b2b00bbc12fe
+SHA256 (.footprint) = 9128b35661f3443847eb6534114b87ebd58031d5641bc995e9057e5ebd5dfcc8
+SHA256 (zarr-3.5.0.tar.gz) = 253a8f901a9447c48a33108bdd82159c33b5ec0fba398f1e693f387653076477
