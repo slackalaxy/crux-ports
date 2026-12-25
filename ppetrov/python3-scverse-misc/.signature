@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZVXd16vXbj6AsBhx4PWTA+DFxQylUYY4fPRcmyZTix4xdqg1Zjc7iDznuvRKsc9Enjf6eEXGCFsKshLuz659wAI=
-SHA256 (Pkgfile) = 6cf34367fe0301812bf4b7621d7fbcb02b59be728137707ad3e4b94e8e8d3036
-SHA256 (.footprint) = 0743cf95a07ee75a8a29e0371ac98f5d06126b57dc0cb956ae70d884d248e786
-SHA256 (scverse_misc-0.1.9.tar.gz) = ee4432204ac8995ac6ce2dcf091f5a21eb5fb344a40abbb354c7407e7e8c0d1b
+RWToVVsIkzFIZS3rQCy4ba7Faj3IrGBHOmcfr/QrViDb/8QthIRv1hqAeffliVmvvBJl7wEFk0PKX+Dq+zM44GHImi5ZSXNGHgU=
+SHA256 (Pkgfile) = 262c3d4aa6b464de7381bdcbef26ee354d8706953eaeab5125febe0ba9665674
+SHA256 (.footprint) = 0148e9f6eabda22659f3c28133077ed840cb6b50a0cfe143227bf27cb9f0ad30
+SHA256 (scverse_misc-0.1.10.tar.gz) = 9e3cea4e8745087cf27dacf068fc7e6ceb13be17d65a42557d7ea65a255f7e6d
