@@ -2,10 +2,10 @@ drwxr-xr-x	root/root	usr/
 drwxr-xr-x	root/root	usr/lib/
 drwxr-xr-x	root/root	usr/lib/python3.12/
 drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/
-drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/numcodecs-0.17.1.dist-info/
--rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs-0.17.1.dist-info/METADATA
--rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs-0.17.1.dist-info/RECORD
--rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs-0.17.1.dist-info/WHEEL
+drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/numcodecs-0.18.0.dist-info/
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs-0.18.0.dist-info/METADATA
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs-0.18.0.dist-info/RECORD
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs-0.18.0.dist-info/WHEEL
 drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/numcodecs/
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/__init__.py
 drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/
@@ -37,6 +37,8 @@ drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/gzip.cpython-312.pyc
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/json.cpython-312.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/json.cpython-312.pyc
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/limits.cpython-312.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/limits.cpython-312.pyc
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/lzma.cpython-312.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/lzma.cpython-312.pyc
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/msgpacks.cpython-312.opt-1.pyc
@@ -81,6 +83,7 @@ drwxr-xr-x	root/root	usr/lib/python3.12/site-packages/numcodecs/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/gzip.py
 -rwxr-xr-x	root/root	usr/lib/python3.12/site-packages/numcodecs/jenkins.cpython-312-x86_64-linux-gnu.so
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/json.py
+-rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/limits.py
 -rwxr-xr-x	root/root	usr/lib/python3.12/site-packages/numcodecs/lz4.cpython-312-x86_64-linux-gnu.so
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/lzma.py
 -rw-r--r--	root/root	usr/lib/python3.12/site-packages/numcodecs/msgpacks.py

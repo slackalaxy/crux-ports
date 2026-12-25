@@ -4,7 +4,7 @@
 # Depends on: python3-numpy python3-py-cpuinfo python3-setuptools-scm python3-typing_extensions
 
 name=python3-numcodecs
-version=0.17.1
+version=0.18.0
 release=1
 source=(https://files.pythonhosted.org/packages/source/n/numcodecs/numcodecs-$version.tar.gz)
 

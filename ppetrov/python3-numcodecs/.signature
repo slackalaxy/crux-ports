@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/ppetrov.pub
-RWToVVsIkzFIZff+bbNnHae+009H0b0rtj1i0t99fX1WUFRjIUvKbEaSDf8XSdn6DvV6R6SjID8t+0sfkwwMExrZ83mQongbzQc=
-SHA256 (Pkgfile) = 90d0c355f5631e114f8bf3692e33870d2b750a0cca15637d4ceda84edf01c753
-SHA256 (.footprint) = 0ebdf76561b1d29fe9bf75e3527a6039b065641295f3983308bfedf532be37e6
-SHA256 (numcodecs-0.17.1.tar.gz) = 5069dc01b0087c6135cbb3b043707aaf927c992fcd325248d15d907c51dd3747
+RWToVVsIkzFIZcMt6fpfpYYVs6yi2I3wc5FIlNrD+LSp4If7sPm1F8vxEYGoaU9XbBsL/NborCVpRqyUlUp6YsrL8QeLIT9ahAo=
+SHA256 (Pkgfile) = b2b8db381b113f6b7d98e5ae1863b921f6232d163e48cc99b094350d7cee7007
+SHA256 (.footprint) = 18ecc9b1995e0da68b51d385665631e507f4ae4a60bd8fdf47cbe158b39ab240
+SHA256 (numcodecs-0.18.0.tar.gz) = bcb219b6adf54bfe01040bdcd80005c002070cc250e851e0e5e5a8640c468ab5
