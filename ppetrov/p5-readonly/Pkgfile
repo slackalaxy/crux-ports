@@ -4,7 +4,7 @@
 # Depends on:	p5-module-build-tiny
 
 name=p5-readonly
-version=2.05
+version=2.06
 release=1
 source=(https://cpan.metacpan.org/authors/id/S/SA/SANKO/Readonly-${version}.tar.gz)
 
