@@ -681,7 +681,7 @@ d:r4-multiplealignment
 f:18ceb6a7ace3d8e6a2671969990cde4d:cran2crux/.footprint
 f:c1403b02e98b5a96367b6cd60e8460b0:cran2crux/.signature
 f:6b9c291623f7f2d4ba5f9b4715e9fc46:cran2crux/Pkgfile
-f:984eb299d8a94392b7aac938c099aa0b:index.html
+f:e76441cac9d5f5127ac1127e7731c90f:index.html
 f:fa274ab1da02ce0b55db4770e3934cc5:r4-abind/.footprint
 f:6f5e227e235b676f40aae158ed94bb0b:r4-abind/.signature
 f:ae436a83878c1178959134c68e6f3e8a:r4-abind/Pkgfile
@@ -2595,8 +2595,8 @@ f:b721ee394fe20ca0d9d803f362444b04:r4-ttr/.footprint
 f:0cb5f58b0824a90bd518413e0ad3f9c8:r4-ttr/.signature
 f:22d6d1ab075fba1a00093b6cd0aea217:r4-ttr/Pkgfile
 f:4924527c13cedd5b783319d2cde9ae36:r4-tweedie/.footprint
-f:2e75cfaa761bffcf88852387c698c6af:r4-tweedie/.signature
-f:c4c129ff9941fa094db13b32e8443c0d:r4-tweedie/Pkgfile
+f:84a70b185341daf3b1c8f9bacd99b87c:r4-tweedie/.signature
+f:aaefdca606823f090e86307bd0dabe45:r4-tweedie/Pkgfile
 f:8b09dd25ebd16cba3fd2d1928d605a4c:r4-tweenr/.footprint
 f:530fad128a6fe425cd75fefe8b3a8a92:r4-tweenr/.signature
 f:8b29acfda11f27f89781da540dfcca14:r4-tweenr/Pkgfile
