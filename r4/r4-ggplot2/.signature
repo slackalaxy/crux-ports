@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YtmGa9ZjeCIGbSP078dHsgYs1W4dO2M/3DKYzAMyF7MCZHeMJVImnGxouBIs1kFPl3UcWwW2dW2T7o0Ehx4lgAc=
-SHA256 (Pkgfile) = 9fd30b130352f20f1e35dce2a36645259dc7687a64dc82ba91e0495d5379ac7c
+RWQFYeZQgQH/YtMabffG6dcoWnkqvBKZNCWj3MWJJCH0oNpCW1Vti6Xgn8WqbWViHAGePuookV2NxicEypszDgMhRSucaxxvVgA=
+SHA256 (Pkgfile) = ba395a7e9214b718989c9ee7ba91857c7e7c36d371b6a205c60840e93704b7d6
 SHA256 (.footprint) = eec53bee9ce146cc44b0126d4afcdea1525999615e8c6c74ee8b7088fe71e0cd
-SHA256 (ggplot2_4.0.4.tar.gz) = d3d25e95e2b0c5f777d6cef41ace54ffd7c26ebe707f278bde7c916c76d328c9
+SHA256 (ggplot2_4.0.5.tar.gz) = 2a851eb9cf3828a499dd9b4ed17691ace36b7cc6c1a06392398bd8e0aecb4da8

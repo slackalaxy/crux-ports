@@ -1,13 +1,13 @@
-# Description: R module Rhdf5lib
+# Description: R-package Rhdf5lib
 # URL: https://bioconductor.org/packages/Rhdf5lib
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: hdf5 r r4-biocmake
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Depends on: r r4-biocmake
 # Optional: r4-biocstyle r4-knitr r4-mockery r4-rmarkdown r4-tinytest
 
 name=r4-rhdf5lib
-version=2.0.0
+version=2.2.0
 release=1
-source=(https://bioconductor.org/packages/3.23/bioc/src/contrib/Rhdf5lib_${version}.tar.gz)
+source=(https://bioconductor.org/packages/3.24/bioc/src/contrib/Rhdf5lib_${version}.tar.gz)
 
 build() {
 	cd Rhdf5lib

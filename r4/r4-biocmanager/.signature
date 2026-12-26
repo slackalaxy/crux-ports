@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YqU1HQDw1xPnGoSEOf95IIlvryDlGA8GQQozNxcHPVaZPsABcqkHG/K5m9TOnyzWkSenRq4/U8GtBnzpy8YOtg0=
-SHA256 (Pkgfile) = 0ce7a4dac5e85f549afde957c64b20e850d9b9e58efc99b819c9d73593c2d71e
+RWQFYeZQgQH/Yuv7i4blrNQB3CD+uE3fWDVwzXQHrJjC575UTy2hzGy8NeEmYzymAgqgwjUy+Syxf1MBNYrBsMLoynZTQVP6YwU=
+SHA256 (Pkgfile) = afa0d1cf98ff1213a26410b7fa9b9e63c28c152bd8a7f6e0f17dd0d87a760afa
 SHA256 (.footprint) = ea9457c28c530a752b52dc7403a326c58ccb43d718a720a2e8d50d109e1a06fb
-SHA256 (BiocManager_1.30.27.tar.gz) = acbfdcf09602c8279085556ca54531c2ada0ac3c1775d54ce2c3b9a3dc03fbb5
+SHA256 (BiocManager_1.30.28.tar.gz) = 5f86838f93a1508a9a2beb00e0fa2b78e36318222463ecf421cdce744789e795

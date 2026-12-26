@@ -28,6 +28,8 @@ drwxr-xr-x	root/root	usr/lib/R/library/dbscan/data/
 -rw-r--r--	root/root	usr/lib/R/library/dbscan/data/Dataset_2.rda
 -rw-r--r--	root/root	usr/lib/R/library/dbscan/data/Dataset_3.rda
 -rw-r--r--	root/root	usr/lib/R/library/dbscan/data/Dataset_4.rda
+-rw-r--r--	root/root	usr/lib/R/library/dbscan/data/clusterable_data.rda
+-rw-r--r--	root/root	usr/lib/R/library/dbscan/data/epsilon_data.rda
 -rw-r--r--	root/root	usr/lib/R/library/dbscan/data/moons.rdata
 drwxr-xr-x	root/root	usr/lib/R/library/dbscan/doc/
 -rw-r--r--	root/root	usr/lib/R/library/dbscan/doc/dbscan.R

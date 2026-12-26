@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YqB/vsSSAQJgIsc6lnMRIa7b/Uy/lx41WABWLFjut+oGmYH4oEcAJ4tN9U/8iWJTwtVTjoOYFZdPN1cAnH0prAE=
-SHA256 (Pkgfile) = 7259a8a6c8dd3574218487036dcd05c9781844fa954fcfc80660f3a35cd633bd
+RWQFYeZQgQH/Ym+XuvGpiW1qV92nhn9Jt5a+EuXq/x90MqZwry0N72aDVTx/DlMzouEJY2F9ulWLsDosqzBpFM8ADNxUriKyug4=
+SHA256 (Pkgfile) = 9a5a0d3dcfd29a21d3f09971b18fba07236f3b9e4ba149a4a30ef3cfeb1834fb
 SHA256 (.footprint) = 706c84d3f250df281dbed85db4a0c7b3dc5eaf8a4d8a67022ef6a71568562ce7
-SHA256 (UniProt.ws_2.52.1.tar.gz) = c77794d199cb420280f80902bc161dff635c9cdbc343c62b001df4a46ead6119
+SHA256 (UniProt.ws_2.54.0.tar.gz) = 2a7768d33a1d84113ed1d514143689f098eb8a1180dd8f262bac5ef20e09d003

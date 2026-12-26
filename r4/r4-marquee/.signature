@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yj+KWbfSf2XrdlGOb3WYwBXIA8dfSEz8zRi2ndeoh7HkzJL0ZacphTQ2Gwb5DY8v/TMCPp9Ce21colqHKx0Oiw8=
-SHA256 (Pkgfile) = c2c4240cc3b20d389e5292db5374466e6d79f590d221a61526260ab4eab5c632
+RWQFYeZQgQH/YhBlLTjmh8d6uye3xqvgiR2q69R4OpQ4s75t8D19lEdx2uItDdJF0p5DpBJdG6ctiSqQT01/Hprl7UWruvVnHQ4=
+SHA256 (Pkgfile) = b2f27eb26d74fbabebc807798ab06c3e31a66fd99fc906822f46f7b465b91dcf
 SHA256 (.footprint) = 438c3a705544b957a89c8f35edf7dc5cd2ee574b0f1db93240bc234349c84f4e
-SHA256 (marquee_1.3.0.tar.gz) = 1052a60f950a9e8f642fc95cf33c9effbf275a72e54a8d037efe8839b0900aff
+SHA256 (marquee_1.4.1.tar.gz) = 12148d0ee96458b97dc4fab6adec1976699ed10b18d8d62c5e41da6091968f31

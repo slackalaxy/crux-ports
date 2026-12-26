@@ -22,8 +22,8 @@ drwxr-xr-x	root/root	usr/lib/R/library/shadowtext/R/
 drwxr-xr-x	root/root	usr/lib/R/library/shadowtext/doc/
 -rw-r--r--	root/root	usr/lib/R/library/shadowtext/doc/index.html
 -rw-r--r--	root/root	usr/lib/R/library/shadowtext/doc/shadowtext.R
--rw-r--r--	root/root	usr/lib/R/library/shadowtext/doc/shadowtext.Rmd
 -rw-r--r--	root/root	usr/lib/R/library/shadowtext/doc/shadowtext.html
+-rw-r--r--	root/root	usr/lib/R/library/shadowtext/doc/shadowtext.qmd
 drwxr-xr-x	root/root	usr/lib/R/library/shadowtext/help/
 -rw-r--r--	root/root	usr/lib/R/library/shadowtext/help/AnIndex
 -rw-r--r--	root/root	usr/lib/R/library/shadowtext/help/aliases.rds

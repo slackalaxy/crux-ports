@@ -34,6 +34,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/Hmisc/html/
 drwxr-xr-x	root/root	usr/lib/R/library/Hmisc/libs/
 -rwxr-xr-x	root/root	usr/lib/R/library/Hmisc/libs/Hmisc.so
 drwxr-xr-x	root/root	usr/lib/R/library/Hmisc/tests/
+-rw-r--r--	root/root	usr/lib/R/library/Hmisc/tests/2026-11-25.out
 -rw-r--r--	root/root	usr/lib/R/library/Hmisc/tests/Ecdf.r
 -rw-r--r--	root/root	usr/lib/R/library/Hmisc/tests/ace.s
 -rw-r--r--	root/root	usr/lib/R/library/Hmisc/tests/american-medical-association.csl

@@ -1,13 +1,13 @@
 # Description: R-package assorthead
 # URL: https://bioconductor.org/packages/assorthead
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r 
 # Optional: r4-biocstyle r4-knitr r4-rmarkdown
 
 name=r4-assorthead
-version=1.6.4
+version=1.8.0
 release=1
-source=(https://bioconductor.org/packages/3.23/bioc/src/contrib/assorthead_${version}.tar.gz)
+source=(https://bioconductor.org/packages/3.24/bioc/src/contrib/assorthead_${version}.tar.gz)
 
 build() {
 	cd assorthead

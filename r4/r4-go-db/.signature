@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YiyQIJNCJi0HbWnhlOwMvGpnKeDDl4eA4OzRJ2S7LVtAFn7Z4IvNmTqf51d7pM0ml4/1FUwK6lhHGITapz9AEA8=
-SHA256 (Pkgfile) = f467ff6552ec0db54fbfe354deac9566988c37ca4dc5d6ade920bd4c674bb77e
+RWQFYeZQgQH/Yp49H4LndSFLjlbdGsVKXYfT20GX+S+RaCPsRD9ub5mF/DUle1zayKREGlr1OFI4ljhgEJbJkiVnSl1f/JMbswk=
+SHA256 (Pkgfile) = ccbeae04abd4b76819ed36d1872df5cea3d44c0a6a3fc6c177f0fd6ee17af248
 SHA256 (.footprint) = b7f0d025b245f25aaaa8b479e278815f5c9a7cc50487d2e085f936679e255ffa
-SHA256 (GO.db_3.23.1.tar.gz) = 1f015449fd1f7cc0f9bd54b78ec73b197bf9905a79f8514fbe2fee288715da2b
+SHA256 (GO.db_3.24.0.tar.gz) = ef235f7cc8f29295ab85d137eef47c01dc51eefd07a5dc428d887fe55b9a53bf

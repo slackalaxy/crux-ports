@@ -1,11 +1,11 @@
-# Description: R module ragg
+# Description: R-package ragg
 # URL: https://cran.r-project.org/web/packages/ragg
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: freetype libpng libtiff r r4-systemfonts r4-textshaping
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Depends on: r freetype libjpeg-turbo libpng libtiff libwebp r4-systemfonts r4-textshaping
 # Optional: r4-covr r4-testthat
 
 name=r4-ragg
-version=1.5.2
+version=1.6.0
 release=1
 source=(https://cloud.r-project.org/src/contrib/ragg_${version}.tar.gz)
 

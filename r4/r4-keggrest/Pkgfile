@@ -1,13 +1,13 @@
 # Description: R-package KEGGREST
 # URL: https://bioconductor.org/packages/KEGGREST
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r r4-biostrings r4-httr r4-png
 # Optional: r4-biocgenerics r4-biocstyle r4-knitr r4-markdown r4-runit
 
 name=r4-keggrest
-version=1.52.2
+version=1.54.0
 release=1
-source=(https://bioconductor.org/packages/3.23/bioc/src/contrib/KEGGREST_${version}.tar.gz)
+source=(https://bioconductor.org/packages/3.24/bioc/src/contrib/KEGGREST_${version}.tar.gz)
 
 build() {
 	cd KEGGREST

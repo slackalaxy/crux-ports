@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yl+C8IUIDochXMlUi/ww63rhqlSWXRdMK9CwGU5VOthTqzjvhKDiWt7ajSKmTWkBdLgbYaVvxjZSle4mXRHWQQo=
-SHA256 (Pkgfile) = 0ff8c912a111c8f934ae9d785aa813822e5529d8fa677178878d8e8810d52ee3
+RWQFYeZQgQH/Yt6G/iY0fVY4msMhHS+KrGwz9QUb6WHtgxa66SwOVnaMowzJenQ1+rZU4dIJVwEdvW9dvAekGoXX5uLEbTDhcgk=
+SHA256 (Pkgfile) = 6388f36c1cde47f3bf69bca4b17eecc49645a181b2f5840a2415f27a23f318bc
 SHA256 (.footprint) = 05f3387ca6f102579b55e20186241bd3c3a3b4801e07be37e9507a155647b97d
-SHA256 (rprojroot_2.1.1.tar.gz) = 473989bbef45fd9cd68f68dc317b14c9f42de5cea4b55fd6ba9011f25e0517e9
+SHA256 (rprojroot_2.1.2.tar.gz) = 253c58e06b04ea97c5fe0aae57a9c4dc47020b6a1f950325925e86967fc7c1b2

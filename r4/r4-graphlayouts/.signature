@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Ys2jpY/V1e4KtpSkEfkv5km7ewz9nssAiGMgoQzfuLBhCXuXx453+9HcR9Tcfs5ko0edzlLWzqhPll0dnnkoLgY=
-SHA256 (Pkgfile) = b950841c4a88797183fe48418466f89b4a8e358cbeb9c2b45c22f0c068d16d90
+RWQFYeZQgQH/YoLO5MOU1IUtqHXATK8nOLy292mIi57uAojB5GuMVw5INYBmZKTzu5csW313b2ZaBHBOQePxNg28kd1E/pw7XQM=
+SHA256 (Pkgfile) = 6ed8d7f57f001f5b38a6b2c9acf15acf69f775a49fee574177c2c35a0afa0c1c
 SHA256 (.footprint) = 1af05f7eb0e6ef26195fb01a8b425cee8b7e00ac2712b93104f86846bfaa613a
-SHA256 (graphlayouts_1.2.5.tar.gz) = 1ad4bfea62128656940d28ce06473c1fbcc03b3651c98e85cc99b2119a8a2724
+SHA256 (graphlayouts_1.3.1.tar.gz) = 03fdd3d8d93a976472b12d3b6e6ea1da8a599a1db20dcdd47b273884aa94ae85

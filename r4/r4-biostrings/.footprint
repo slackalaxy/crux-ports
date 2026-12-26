@@ -45,12 +45,14 @@ drwxr-xr-x	root/root	usr/lib/R/library/Biostrings/doc/
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/doc/MultipleAlignments.html
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/doc/PairwiseAlignments.Rnw
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/doc/PairwiseAlignments.pdf
+-rw-r--r--	root/root	usr/lib/R/library/Biostrings/doc/SequenceMatching.R
+-rw-r--r--	root/root	usr/lib/R/library/Biostrings/doc/SequenceMatching.Rmd
+-rw-r--r--	root/root	usr/lib/R/library/Biostrings/doc/SequenceMatching.pdf
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/doc/index.html
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/doc/matchprobes.R
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/doc/matchprobes.Rmd
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/doc/matchprobes.html
 drwxr-xr-x	root/root	usr/lib/R/library/Biostrings/extdata/
--rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/Phylip.txt
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/README
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/Sc.fa
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/Sp.fa
@@ -58,7 +60,6 @@ drwxr-xr-x	root/root	usr/lib/R/library/Biostrings/extdata/
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/fastaEx.fa
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/hg18chr8_gap.txt
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/hg18chrY_gap.txt
--rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/msx2_mRNA.aln
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/s_1_sequence.txt
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/someORF.fa
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/extdata/someORF.fa.gz
@@ -78,8 +79,6 @@ drwxr-xr-x	root/root	usr/lib/R/library/Biostrings/include/
 drwxr-xr-x	root/root	usr/lib/R/library/Biostrings/libs/
 -rwxr-xr-x	root/root	usr/lib/R/library/Biostrings/libs/Biostrings.so
 drwxr-xr-x	root/root	usr/lib/R/library/Biostrings/unitTests/
--rw-r--r--	root/root	usr/lib/R/library/Biostrings/unitTests/test_MultipleAlignment.R
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/unitTests/test_XString.R
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/unitTests/test_matchDNAPattern.R.FIXME
 -rw-r--r--	root/root	usr/lib/R/library/Biostrings/unitTests/test_seqinfo-methods.R
--rw-r--r--	root/root	usr/lib/R/library/Biostrings/unitTests/test_twoWayAlphabetFrequency.R

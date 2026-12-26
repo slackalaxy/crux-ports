@@ -55,6 +55,9 @@ drwxr-xr-x	root/root	usr/lib/R/library/lava/doc/
 -rw-r--r--	root/root	usr/lib/R/library/lava/doc/partialcorrelation.R
 -rw-r--r--	root/root	usr/lib/R/library/lava/doc/partialcorrelation.html
 -rw-r--r--	root/root	usr/lib/R/library/lava/doc/partialcorrelation.qmd
+-rw-r--r--	root/root	usr/lib/R/library/lava/doc/tikz_lvm.R
+-rw-r--r--	root/root	usr/lib/R/library/lava/doc/tikz_lvm.html
+-rw-r--r--	root/root	usr/lib/R/library/lava/doc/tikz_lvm.qmd
 drwxr-xr-x	root/root	usr/lib/R/library/lava/help/
 -rw-r--r--	root/root	usr/lib/R/library/lava/help/AnIndex
 -rw-r--r--	root/root	usr/lib/R/library/lava/help/aliases.rds

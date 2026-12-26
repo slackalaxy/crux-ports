@@ -6,6 +6,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/glmGamPoi/
 -rw-r--r--	root/root	usr/lib/R/library/glmGamPoi/CITATION
 -rw-r--r--	root/root	usr/lib/R/library/glmGamPoi/DESCRIPTION
 -rw-r--r--	root/root	usr/lib/R/library/glmGamPoi/INDEX
+-rw-r--r--	root/root	usr/lib/R/library/glmGamPoi/LICENSE
 drwxr-xr-x	root/root	usr/lib/R/library/glmGamPoi/Meta/
 -rw-r--r--	root/root	usr/lib/R/library/glmGamPoi/Meta/Rd.rds
 -rw-r--r--	root/root	usr/lib/R/library/glmGamPoi/Meta/features.rds

@@ -1,0 +1,5 @@
+SystemRequirements:
+Package vignettes based on R Markdown v2 or
+reStructuredText require Pandoc (https://pandoc.org). The
+function rst2pdf() requires rst2pdf
+(https://github.com/rst2pdf/rst2pdf).

@@ -32,6 +32,8 @@ drwxr-xr-x	root/root	usr/lib/R/library/openssl/doc/
 -rw-r--r--	root/root	usr/lib/R/library/openssl/doc/keys.R
 -rw-r--r--	root/root	usr/lib/R/library/openssl/doc/keys.Rmd
 -rw-r--r--	root/root	usr/lib/R/library/openssl/doc/keys.html
+-rw-r--r--	root/root	usr/lib/R/library/openssl/doc/post_quantum.Rmd
+-rw-r--r--	root/root	usr/lib/R/library/openssl/doc/post_quantum.html
 -rw-r--r--	root/root	usr/lib/R/library/openssl/doc/secure_rng.R
 -rw-r--r--	root/root	usr/lib/R/library/openssl/doc/secure_rng.Rmd
 -rw-r--r--	root/root	usr/lib/R/library/openssl/doc/secure_rng.html

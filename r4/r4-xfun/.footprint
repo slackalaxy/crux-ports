@@ -13,18 +13,12 @@ drwxr-xr-x	root/root	usr/lib/R/library/xfun/Meta/
 -rw-r--r--	root/root	usr/lib/R/library/xfun/Meta/links.rds
 -rw-r--r--	root/root	usr/lib/R/library/xfun/Meta/nsInfo.rds
 -rw-r--r--	root/root	usr/lib/R/library/xfun/Meta/package.rds
--rw-r--r--	root/root	usr/lib/R/library/xfun/Meta/vignette.rds
 -rw-r--r--	root/root	usr/lib/R/library/xfun/NAMESPACE
 -rw-r--r--	root/root	usr/lib/R/library/xfun/NEWS.Rd
 drwxr-xr-x	root/root	usr/lib/R/library/xfun/R/
 -rw-r--r--	root/root	usr/lib/R/library/xfun/R/xfun
 -rw-r--r--	root/root	usr/lib/R/library/xfun/R/xfun.rdb
 -rw-r--r--	root/root	usr/lib/R/library/xfun/R/xfun.rdx
-drwxr-xr-x	root/root	usr/lib/R/library/xfun/doc/
--rw-r--r--	root/root	usr/lib/R/library/xfun/doc/index.html
--rw-r--r--	root/root	usr/lib/R/library/xfun/doc/xfun.R
--rw-r--r--	root/root	usr/lib/R/library/xfun/doc/xfun.Rmd
--rw-r--r--	root/root	usr/lib/R/library/xfun/doc/xfun.html
 drwxr-xr-x	root/root	usr/lib/R/library/xfun/help/
 -rw-r--r--	root/root	usr/lib/R/library/xfun/help/AnIndex
 -rw-r--r--	root/root	usr/lib/R/library/xfun/help/aliases.rds
@@ -37,6 +31,8 @@ drwxr-xr-x	root/root	usr/lib/R/library/xfun/html/
 drwxr-xr-x	root/root	usr/lib/R/library/xfun/libs/
 -rwxr-xr-x	root/root	usr/lib/R/library/xfun/libs/xfun.so
 drwxr-xr-x	root/root	usr/lib/R/library/xfun/resources/
+-rw-r--r--	root/root	usr/lib/R/library/xfun/resources/html_view.css
+-rw-r--r--	root/root	usr/lib/R/library/xfun/resources/html_view.js
 -rw-r--r--	root/root	usr/lib/R/library/xfun/resources/record.css
 -rw-r--r--	root/root	usr/lib/R/library/xfun/resources/record.html
 drwxr-xr-x	root/root	usr/lib/R/library/xfun/scripts/

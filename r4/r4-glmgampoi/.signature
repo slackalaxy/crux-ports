@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YkRHJsZTalM2vYiK2xAiTYg+64grjdpD6qUhXrruGB9D9ix4dSZxC8ombh6V+ZHRupkk8S9IiTvYKr2cQnmbbQo=
-SHA256 (Pkgfile) = fb704b9edbe5dbaa68b0319d10b0584d89147cfbf24ba35d2cc5c788946685df
-SHA256 (.footprint) = d0a31f1c3f6f115a294822d0ac2b9205b49870c358bf55ae26856bb74810e7d0
-SHA256 (glmGamPoi_1.24.0.tar.gz) = faf17f91e8e84a6cb455c7588df352f24da2f5a07e7d4ab8a3b654889a1e7492
+RWQFYeZQgQH/YmJogvNz3f7TiC2LDaHIkQohK8FExAOfTr2WTn0RBOWqxmHgdvfjsiWlYUINvbkctR+A3p2equIuwNuZlyneuA0=
+SHA256 (Pkgfile) = ca4c5bc6163299910a10117e5012219e8ef7809fb82eb2cdc36fe0a38c65c9a2
+SHA256 (.footprint) = 6576975b3b690abaa666ac519cc9651063d1c8b68fdecaff14fa830c75b3e83b
+SHA256 (glmGamPoi_1.26.0.tar.gz) = bf6cb1f34e5657ffd134f9527765d9a4cf6a24020e1d1a9e8dc16f9dfa036d91

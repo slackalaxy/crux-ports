@@ -1,0 +1,3 @@
+SystemRequirements:
+libcurl (>= 7.73): libcurl-devel (rpm) or
+libcurl4-openssl-dev (deb)

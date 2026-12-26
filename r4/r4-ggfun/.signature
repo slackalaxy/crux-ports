@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YmxiUovnubn9PYFZPKNRmaHDOdT1VJPRib8NmJAU912LuQWDAHZDTgdbhAN1+FoZdt0+I6EUKgR6WFzqH89mQAQ=
-SHA256 (Pkgfile) = 0f577af94e3b6f3707bb6efa7e445e3c4f6b9d3fd268fb5d8b1ec7972b15329d
+RWQFYeZQgQH/YjpbmaP5IR5i4aQ1UKo+lJ3vTHvjjxZzEcZaDLyvwhhW2Nzt4vkGjqZ3GIiOTenH4hZeIOuLOG8CDMJ+txr7igQ=
+SHA256 (Pkgfile) = 1460e2e1cdefe5a8578fa4281f9586a03fd76aef2f9a6dc4e50fa997ac5468eb
 SHA256 (.footprint) = a3a114cb88b30ef221154fd58502e975b97d1ebdf0efcb16b6d011ef3f33cd5b
-SHA256 (ggfun_0.2.2.tar.gz) = 46cc6162ff9683d9d43e495b7f145231e35a7af1602b45884ab7da045e823385
+SHA256 (ggfun_0.2.3.tar.gz) = da556acaf8bbcdd87c4f1eef4f8e94c2eaf524a3ff1f9b0d4ffee2b4b8ff683b

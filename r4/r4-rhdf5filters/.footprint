@@ -44,7 +44,6 @@ drwxr-xr-x	root/root	usr/lib/R/library/rhdf5filters/lib/
 -rwxr-xr-x	root/root	usr/lib/R/library/rhdf5filters/lib/libH5Zblosc.so
 -rwxr-xr-x	root/root	usr/lib/R/library/rhdf5filters/lib/libH5Zbz2.so
 -rwxr-xr-x	root/root	usr/lib/R/library/rhdf5filters/lib/libH5Zlzf.so
--rwxr-xr-x	root/root	usr/lib/R/library/rhdf5filters/lib/libH5Zvbz.so
 -rwxr-xr-x	root/root	usr/lib/R/library/rhdf5filters/lib/libH5Zzstd.so
 drwxr-xr-x	root/root	usr/lib/R/library/rhdf5filters/libs/
 -rwxr-xr-x	root/root	usr/lib/R/library/rhdf5filters/libs/rhdf5filters.so

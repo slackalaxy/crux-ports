@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YoqBawUNOMshjWM9zykz4peodRFZ6ULuY5JJijRBUF62/tLVAK6xX21Owgv0bksQTqiG96SncbP/f3orOfqsnA0=
-SHA256 (Pkgfile) = d91de9e3d9dc3cc04d7afab68852c5e0fe3290d86340f43d32620c12d793111d
-SHA256 (.footprint) = 0d2ca5615c418861c44628df88d62e3d263147db53e3f551a02a44d3b30705f5
-SHA256 (assorthead_1.6.4.tar.gz) = a0ef3e48a205c6e70294dda8c113eda0e349db546946a5581c71e84b0d67444d
+RWQFYeZQgQH/YgG+fWwUcw0BX+9d2xGRr+sTw6fxpUpAWJIryW66ITdQWqudMJRcjTwcsmLwmWEBKfz0IMZG0SUlqxmMbmWVDAc=
+SHA256 (Pkgfile) = 30b763c5129a8fc3e74a191d611439ad6a865a3146f5fbbcd189b16d0a2fbc55
+SHA256 (.footprint) = a73b1a4ace29108a5fa7aabfc1b30af6c9bb24c518f3c4240bdc8e0d4792e87c
+SHA256 (assorthead_1.8.0.tar.gz) = c1a0de27e031e6ff34d02871ec80fbe37ee80deeafeab31b5548468cad1e4fc3

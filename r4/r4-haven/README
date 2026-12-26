@@ -1,0 +1,2 @@
+SystemRequirements:
+GNU make, zlib: zlib1g-dev (deb), zlib-devel (rpm)

@@ -1,13 +1,13 @@
-# Description: R module BiocVersion
+# Description: R-package BiocVersion
 # URL: https://bioconductor.org/packages/BiocVersion
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r 
 # Optional: 
 
 name=r4-biocversion
-version=3.23.1
+version=3.24.0
 release=1
-source=(https://bioconductor.org/packages/${version%.*}/bioc/src/contrib/BiocVersion_${version}.tar.gz)
+source=(https://bioconductor.org/packages/3.24/bioc/src/contrib/BiocVersion_${version}.tar.gz)
 
 build() {
 	cd BiocVersion

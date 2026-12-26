@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Ym8Ob6mshIZ7oOBcchh/YYCtnqAgr9yIt1adhOxwIlHYZO/esQXEUdfrymyMEUSgMhkU3AL3zCqd/ElUZ36JzgE=
-SHA256 (Pkgfile) = 555e57ed55275319b37be3f86f508cc01ae3f092f298d1d407d0d47cfcdde56f
+RWQFYeZQgQH/Yl7cv+rrIjF5/VfjDaprxKcipdarPR4TvnhkMiuAOPA+YQbRg70bkSZIlGRAnVftDjvGRmbChegiajYGTD0U1wk=
+SHA256 (Pkgfile) = 0c2a0dc42dc0942bb52f8189fb0472f14a96055fed4d60685f8035944cf8c467
 SHA256 (.footprint) = 40ce75883ea5b6d4724565578fcdc06e43d702fb8305f287ab05ae687d507912
-SHA256 (XVector_0.52.0.tar.gz) = 80b520c984e9da13fe06a2a6bdf712fffa6275705f3d0fb16af60eb5fb28609d
+SHA256 (XVector_0.54.0.tar.gz) = 06b3a695194c5ea05abe21dfd5ae3fe5b2f4d24fa3cf5c78340ee84d053f49c4

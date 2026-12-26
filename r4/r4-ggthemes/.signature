@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YrxhxQR6NEFV2DXElq63guvlxnC1zxBpYgFEgx1SsJRbO2d0LVuFZwjludn0fdmcVFd4wgymuIBmPOeKawZvCgo=
-SHA256 (Pkgfile) = 50220de348da5ab5665963c64bc8d0ad4bb3f7f93563359cffd7382661564a04
-SHA256 (.footprint) = e6199cfd0bf0e15d4c1aad90fb7fe097cdf57597e2fd7a8d6916574da811a3ba
-SHA256 (ggthemes_7.0.0.tar.gz) = 3027f347541a7cd77d72af688c85d24c863814758e4e3d4dfa0a0642ed0c104f
+RWQFYeZQgQH/Yj17jmqBwcW6GJar+FjEMvctpam0XSXOJrv3j3BNFhbe9Ih5vRpGCe3y4sm8lEkAM2qzC4ucYwto6YiFub6e5wE=
+SHA256 (Pkgfile) = 8e656703b6a391fa5d77a15bd6a10967f436048c64febe375cceac4b55974fa3
+SHA256 (.footprint) = 3257bcd02ace2ac484f5de75a0b9e476b9125a3c732c8b058043410e91f5b94e
+SHA256 (ggthemes_8.0.0.tar.gz) = 38904dac8a2f93a2d51e8248be469d7a4ddc0c25496dcb8d465784d732e857d2

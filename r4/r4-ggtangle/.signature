@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yrw/DyjcduYbvEfootujJ/ak0KEl3aXNz20Jqe/u1lDpldRJYs+6Zp3XZRQrp6I6fkhHyjugMHmXwFVFeo+nsQw=
-SHA256 (Pkgfile) = c3d868c21a0896759c1a7e22dab7e9b53c682519f1083d703ede85a8c4c1d655
+RWQFYeZQgQH/YnerEhy0hOHxyR7djEl77RcbnHbySa3SO3jQE9JH0tMXVcIMIY7X7MRmNRey9rpcAOIQLMOphXbcG7p6Kz8JUwU=
+SHA256 (Pkgfile) = 79c0d01d3d15caf394b3d55893376ef1afa37f53dd97ddae9e11f6a9246cc008
 SHA256 (.footprint) = 071648bfa81612b627d4edea5e1d83409df047c48a2f591205fa65b9f7e26b09
-SHA256 (ggtangle_0.1.5.tar.gz) = d7f9443e99d7a75437f9db2fa53d1d8615dbf5079e6d71849c327f4b05b27a8b
+SHA256 (ggtangle_0.1.7.tar.gz) = 080c34baf02f8c0c74ace108d00a8a1e2e4d7ff548e93e3933512886df5eb196

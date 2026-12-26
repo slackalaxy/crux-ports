@@ -28,10 +28,6 @@ drwxr-xr-x	root/root	usr/lib/R/library/jsonlite/doc/
 -rw-r--r--	root/root	usr/lib/R/library/jsonlite/doc/json-aaquickstart.html
 -rw-r--r--	root/root	usr/lib/R/library/jsonlite/doc/json-apis.Rmd
 -rw-r--r--	root/root	usr/lib/R/library/jsonlite/doc/json-apis.html
--rw-r--r--	root/root	usr/lib/R/library/jsonlite/doc/json-mapping.pdf
--rw-r--r--	root/root	usr/lib/R/library/jsonlite/doc/json-mapping.pdf.asis
--rw-r--r--	root/root	usr/lib/R/library/jsonlite/doc/json-opencpu.pdf
--rw-r--r--	root/root	usr/lib/R/library/jsonlite/doc/json-opencpu.pdf.asis
 -rw-r--r--	root/root	usr/lib/R/library/jsonlite/doc/json-paging.Rmd
 -rw-r--r--	root/root	usr/lib/R/library/jsonlite/doc/json-paging.html
 drwxr-xr-x	root/root	usr/lib/R/library/jsonlite/help/

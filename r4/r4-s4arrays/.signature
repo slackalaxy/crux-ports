@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yvj5gPngtF1stUHpBJ3OPln9F0EEwC1PVkQb5tSkInxWptugooZppgCkaUpHXKGXG82HnrFXAsY+tGC29B6QbQE=
-SHA256 (Pkgfile) = aa59f7f322f6a2f4c171896bc8181285ef25c058db935899d6787a43486f7dc0
+RWQFYeZQgQH/YtyVt843dMK2vmxph+5hBrc159zi6TyoyHBN8bkKwclgdb+NRbRwl6iUOlGGY8WCA73CUI87BiSgCBf34a8pNwY=
+SHA256 (Pkgfile) = 1d0464819cc8b2bd788bb3dcda4bc79e5eb15e2c92a8a188e32e570210313392
 SHA256 (.footprint) = f86ac5d81fe6071b128a48f96dcd6178b72b0eb36ba9c4b7b6e0503db9ec65b0
-SHA256 (S4Arrays_1.12.1.tar.gz) = 7a11bafb0b9f495ae9bf4ed8b10fca2eeddd5e766aa870ad7fdc0ce11604e827
+SHA256 (S4Arrays_1.14.3.tar.gz) = 1c3f549587736bbbd485adf0dc62ad87bdde72efefb22455c209ff7a988a2eab

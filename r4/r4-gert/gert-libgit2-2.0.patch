@@ -1,0 +1,17 @@
+--- a/src/clone.c
++++ b/src/clone.c
+@@ -166,12 +166,13 @@
+-static void checkout_progress(const char *path, size_t cur, size_t tot, void *payload){
++static int checkout_progress(const char *path, size_t cur, size_t tot, void *payload){
+   R_CheckUserInterrupt();
+   static size_t prev = 0;
+   if(prev != cur){
+     prev = cur;
+     if(cur == tot){
+       print_throttled(1, "\rChecked out %zu of %zu commits... done!\n", cur, tot);
+     } else {
+       print_throttled(0, "\rChecked out %zu of %zu commits...", cur, tot);
+     }
+   }
++  return 0;
+ }

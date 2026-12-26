@@ -1,11 +1,11 @@
 # Description: R-package EnvStats
 # URL: https://cran.r-project.org/web/packages/EnvStats
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r r4-ggplot2 r4-mass r4-nortest r4-rcpp
 # Optional: r4-boot r4-covr r4-hmisc r4-knitr r4-lattice r4-qcc r4-rmarkdown r4-sp r4-tinytest
 
 name=r4-envstats
-version=4.0.0
+version=4.0.1
 release=1
 source=(https://cloud.r-project.org/src/contrib/EnvStats_${version}.tar.gz)
 

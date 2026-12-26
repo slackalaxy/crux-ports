@@ -1,0 +1,5 @@
+untrusted comment: verify with /etc/ports/r4.pub
+RWQFYeZQgQH/YjZyv1PaUwHRk2lFOOyX2CTaeGomQFV/IK0MHcL4sGuRietpB6xLLp+hxzdOuIajDyKvUc3rDlew3qzEHpomuQU=
+SHA256 (Pkgfile) = 1a9d850e649b04f65c9f2bdc54e40c7e4202b22bccbdaf877567648e6bb41c55
+SHA256 (.footprint) = b16c8ae5b8d7a488bd0bf80bee754477c3750d28b4997de61bf09e5d4444f531
+SHA256 (lobstr_1.2.2.tar.gz) = 31c094077c4cc3b6e9da14f4e4486fd45f45f5fe91514ed40bd282ccefbf640f

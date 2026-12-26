@@ -1,13 +1,13 @@
-# Description: R module clue
+# Description: R-package clue
 # URL: https://cran.r-project.org/web/packages/clue
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r r4-cluster
 # Optional: r4-e1071 r4-lpsolve r4-quadprog r4-relations
 
 name=r4-clue
-version=0.3.68
+version=0.3.69
 release=1
-source=(https://cloud.r-project.org/src/contrib/clue_0.3-68.tar.gz)
+source=(https://cloud.r-project.org/src/contrib/clue_0.3-69.tar.gz)
 
 build() {
 	cd clue

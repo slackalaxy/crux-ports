@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yppch0pjvuHfIRt1kNBE+hQWLn3vkkAf+ctw01i+RkbLi5q5Gk/qf16AHtO6CpF319YWYYBsp/GUYReRfsnL/A0=
-SHA256 (Pkgfile) = 954d6ab1b265a4c3028bee89252f8da9b48992d6a8c5249854af0503ca14434e
+RWQFYeZQgQH/YmneAuN2fG07PFSLqDuf7mCFLpjAMgrSNjKhs4fzwL0VLPM4oR7Hl8+IxqD1NKwsmfzaaIH2GSEvxfUHUnVi/gE=
+SHA256 (Pkgfile) = 3a336d739dc9e9ba1da738013f27fda2067d7e0eedc054863e18441cb111aabb
 SHA256 (.footprint) = 0876551323ef99830aeaff4b4088eaf8616c5d0353085cdb570f1bbe96b31ae7
-SHA256 (GeoMxWorkflows_1.18.0.tar.gz) = b07f5fe6ef21715a9704570fc1024c2b0e0afbca3ebcc27c849560e052935783
+SHA256 (GeoMxWorkflows_1.20.0.tar.gz) = 32313e544ae0e30110e18e717b68ccb0c5b74bea5a24f13a73322a61a4e0f942

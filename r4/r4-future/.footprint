@@ -80,6 +80,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/future/testme/_prologue/
 -rwxr-xr-x	root/root	usr/lib/R/library/future/testme/run.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-000.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-FutureBackend-factories.R
+-rw-r--r--	root/root	usr/lib/R/library/future/testme/test-FutureCondition,warning.length.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-FutureCondition.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-FutureError.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-FutureGlobals.R
@@ -94,6 +95,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/future/testme/_prologue/
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-cancel.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-capture_journals.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-check_connection_details.R
+-rw-r--r--	root/root	usr/lib/R/library/future/testme/test-cluster,erase-globalenv.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-cluster,worker-termination.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-cluster-connection-clashes.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-cluster-missing-future-pkg.R
@@ -132,6 +134,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/future/testme/_prologue/
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-globals,tricky_recursive.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-globals,where.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-globalsOf,tweaks.R
+-rw-r--r--	root/root	usr/lib/R/library/future/testme/test-immediateCondition,no-handler.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-immediateCondition.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-import_from.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-interrupts-from-worker-itself.R
@@ -145,6 +148,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/future/testme/_prologue/
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-mandelbrot.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-marshalling.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-minifuture.R
+-rw-r--r--	root/root	usr/lib/R/library/future/testme/test-misuse-connections,ignore-error.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-misuse-connections.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-mpi.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-multicore,multithreading.R
@@ -156,11 +160,13 @@ drwxr-xr-x	root/root	usr/lib/R/library/future/testme/_prologue/
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-nested_futures.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-non-exportable,connections.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-objectSize.R
+-rw-r--r--	root/root	usr/lib/R/library/future/testme/test-plan,skip.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-plan.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-protected-classes.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-prune_pkg_code.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-readImmediateConditions.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-registerClusterTypes.R
+-rw-r--r--	root/root	usr/lib/R/library/future/testme/test-relaying,inorder.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-relaying,muffle.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-relaying,split.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-relaying.R
@@ -169,6 +175,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/future/testme/_prologue/
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-reserved-keyword-functions.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-reset-methods.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-reset.R
+-rw-r--r--	root/root	usr/lib/R/library/future/testme/test-resolve,idxs.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-resolve.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-resolved-non-blocking-test.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-result.R
@@ -182,7 +189,6 @@ drwxr-xr-x	root/root	usr/lib/R/library/future/testme/_prologue/
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-startup-onLoad.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-startup-parseCmdArgs.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-stdout.R
--rw-r--r--	root/root	usr/lib/R/library/future/testme/test-stealth_sample.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-sticky_globals.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-timeouts.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-tweak.R
@@ -197,6 +203,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/future/testme/_prologue/
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-value-lazy-launch-error.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-value-list-options.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-value.R
+-rw-r--r--	root/root	usr/lib/R/library/future/testme/test-waitForWorker.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-whichIndex.R
 -rw-r--r--	root/root	usr/lib/R/library/future/testme/test-worker-connection-leak-on-error.R
 drwxr-xr-x	root/root	usr/lib/R/library/future/vignettes-static/

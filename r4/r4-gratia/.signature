@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YjPJW97jxB8sPCdhPvhtujugedCDDhz7dCkSzsetinoQL8G7ZRHKVJKFNFHgSPof44EfHrjlGrKpImudGIEVGg8=
-SHA256 (Pkgfile) = 4bafe1950cbe5a9090890361017e712e2eff4e89568a598b739eb87de78e14e2
+RWQFYeZQgQH/YiAbY5qP7XxzZ/Aymk8mdRuk99+cRm1RJoegsP5wwehpxlVGwJVxCFgUjyeyKX7EP9H3hT8QS8GVNpThdMzw8ww=
+SHA256 (Pkgfile) = 770610b43e3df8d03f204ec101f55b159afa58213189bea66fbf0b3c4afc4d60
 SHA256 (.footprint) = 997eade7bf4ab947631e979365b77bc89c83e98cd95c8eb390d0465459005bb2
-SHA256 (gratia_0.12.1.tar.gz) = 1b00dbda8bb423f992b23a16f82fd81759c9d8fef5b94fb38c6b3b9015ee9b48
+SHA256 (gratia_0.12.2.tar.gz) = cf4fa4eab10c937cb340581e15736344dec09c405ab639f4625405cd76fed0a5

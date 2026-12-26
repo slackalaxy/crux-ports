@@ -1,11 +1,11 @@
 # Description: R-package globals
 # URL: https://cran.r-project.org/web/packages/globals
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r r4-codetools
 # Optional: 
 
 name=r4-globals
-version=0.20.0
+version=0.21.0
 release=1
 source=(https://cloud.r-project.org/src/contrib/globals_${version}.tar.gz)
 

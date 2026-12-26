@@ -1,0 +1,16 @@
+# Description: R-package carrier
+# URL: https://cran.r-project.org/web/packages/carrier
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Depends on: r r4-lobstr r4-rlang
+# Optional: r4-testthat
+
+name=r4-carrier
+version=0.4.0
+release=1
+source=(https://cloud.r-project.org/src/contrib/carrier_${version}.tar.gz)
+
+build() {
+	cd carrier
+	mkdir -p $PKG/usr/lib/R/library
+	R CMD INSTALL . -l $PKG/usr/lib/R/library
+}

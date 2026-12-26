@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yta7YU/swpEj9Qm01dBqF2NKv2tdDm6ntgHCbG1o7zXbxsda79k/bMns3l7JNiSdM39Z3VRua6rNBnGsipfBmwo=
-SHA256 (Pkgfile) = 9bd2a92190f4af6b6e4f9f77f177f4ef404fc26ada08d7769f082f9de55f9cfc
+RWQFYeZQgQH/Yqk4rF+1wUPHpDOF0fmSlRR/9Alqbf1jMMIhAx2x7ln1aYVeX8qKhLzVj27XUjGPB+OelPn9GQuwiuQ848Da7QE=
+SHA256 (Pkgfile) = fd717bd0e92fa69e0e1b885f1fc6c49c3df41490457714ed1aa8476a0a89e434
 SHA256 (.footprint) = cf2f7a15a9318338caee03d87b6bf232417292ccc72ce5cb3ce7d0f53c27ee5d
-SHA256 (tidytree_0.4.9.tar.gz) = f509cb9d78bdcae487a199c30f2edc8865e466501fc89344746c19cdbe7b070e
+SHA256 (tidytree_0.5.0.tar.gz) = d06cf8ce09a9d3253863a3ab1f32b651525651a0feb3921b294d989dac355da5

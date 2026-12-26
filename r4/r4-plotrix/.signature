@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YrhNnbTaabWK4wWb8wwz/iexW29VdbgUUz6QAhfhRfWh+sqmK/DYrgcOg3W6cyUxMhDOK/4ZpwZVMt5NNn7q5gU=
-SHA256 (Pkgfile) = 4a7e11b19883c4a922c4a5a912c530a5872021f2372ff3637b4e323020c69b3a
+RWQFYeZQgQH/YkudBenptcy4yAEaJHdZQ1agbLDZQBeyRT/UzI0Fy21/fTutKJoRHG+M6DJa0Aumgt8E270Iqjb/Xz3RYxiYiA8=
+SHA256 (Pkgfile) = ba2635dbb623b74ebefe322a7c993cf69326bcb0b64722a6e56b0cf3d58378bc
 SHA256 (.footprint) = 89d9fe80a8dddc4fc7fe3fe2cf4fed5d25a4c047b25221fd2fd802d0cf0923bb
-SHA256 (plotrix_3.8-14.tar.gz) = 880bb3c2912962cbc3a5998510f4c450ea697a37b2935b5d8ae08495527d7272
+SHA256 (plotrix_3.8-16.tar.gz) = d3f2144975f9d52593a6ee3d5ee9e555d1435d8a1a0ed521848cbba4c69c990f

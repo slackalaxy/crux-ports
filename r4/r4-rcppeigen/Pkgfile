@@ -1,13 +1,13 @@
-# Description: R module RcppEigen
+# Description: R-package RcppEigen
 # URL: https://cran.r-project.org/web/packages/RcppEigen
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r r4-rcpp
 # Optional: r4-inline r4-matrix r4-microbenchmark r4-pkgkitten r4-tinytest
 
 name=r4-rcppeigen
-version=0.3.4.0.2
+version=0.5.0.1.1
 release=1
-source=(https://cloud.r-project.org/src/contrib/RcppEigen_${version}.tar.gz)
+source=(https://cloud.r-project.org/src/contrib/RcppEigen_0.5.0.1-1.tar.gz)
 
 build() {
 	cd RcppEigen

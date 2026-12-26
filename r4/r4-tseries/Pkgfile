@@ -1,13 +1,13 @@
 # Description: R-package tseries
 # URL: https://cran.r-project.org/web/packages/tseries
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r r4-quadprog r4-quantmod r4-zoo
 # Optional: 
 
 name=r4-tseries
-version=0.10.63
+version=0.10.64
 release=1
-source=(https://cloud.r-project.org/src/contrib/tseries_0.10-63.tar.gz)
+source=(https://cloud.r-project.org/src/contrib/tseries_0.10-64.tar.gz)
 
 build() {
 	cd tseries

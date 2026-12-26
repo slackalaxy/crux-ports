@@ -1,11 +1,11 @@
-# Description: R module jsonlite
+# Description: R-package jsonlite
 # URL: https://cran.r-project.org/web/packages/jsonlite
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r 
-# Optional: r4-httr r4-knitr r4-r-rsp r4-rmarkdown r4-sf r4-testthat r4-vctrs
+# Optional: r4-knitr r4-rmarkdown r4-sf r4-testthat r4-vctrs
 
 name=r4-jsonlite
-version=2.0.0
+version=2.1.0
 release=1
 source=(https://cloud.r-project.org/src/contrib/jsonlite_${version}.tar.gz)
 

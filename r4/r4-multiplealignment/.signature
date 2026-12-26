@@ -1,0 +1,5 @@
+untrusted comment: verify with /etc/ports/r4.pub
+RWQFYeZQgQH/YnzMEKpM6BDcZC2Q1IKIbAV6RdKGQ9GReQBt11yFeHOdsKnF+O62T1vUWFJHsLjT/MdxEzu2I5ZwTybIxKVLaQc=
+SHA256 (Pkgfile) = a062d0f00fdbf91ff6e254fc431ea7190ceb95e22a8d96f5f4a241cf83e0abd7
+SHA256 (.footprint) = e6dc8c513bbc5c82added863ded8de82aa51a28dc8d99e45f8af8ff49945dd2c
+SHA256 (MultipleAlignment_1.0.0.tar.gz) = c37048e8281fbbb53f84ef85696bf170b34b582cedd9d842f4c50fcb1d9cbb6a

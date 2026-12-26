@@ -1,0 +1,3 @@
+SystemRequirements:
+'libnng' >= 1.12 and 'libmbedtls' >= 3.0 (optional,
+bundled sources compiled otherwise)

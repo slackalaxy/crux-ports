@@ -1,0 +1,4 @@
+SystemRequirements:
+libuv: libuv-devel (rpm) or libuv1-dev (deb).
+Alternatively to build the vendored libuv 'cmake' is required.
+GNU make.

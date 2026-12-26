@@ -1,13 +1,13 @@
-# Description: R module jpeg
+# Description: R-package jpeg
 # URL: https://cran.r-project.org/web/packages/jpeg
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r 
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Depends on: r libjpeg-turbo 
 # Optional: 
 
 name=r4-jpeg
-version=0.1.11
+version=0.1.12
 release=1
-source=(https://cloud.r-project.org/src/contrib/jpeg_0.1-11.tar.gz)
+source=(https://cloud.r-project.org/src/contrib/jpeg_0.1-12.tar.gz)
 
 build() {
 	cd jpeg

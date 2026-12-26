@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YjUcNKFjNiz0PDoCpfEk60Ymo0SJBmuCnl8BnfoLX/hgmznAtE4B1zReN9j0686mnaTtg142+LLzPGEQM7HcaQ0=
-SHA256 (Pkgfile) = 508ddf575704ee1a10ba366e6993af99b7886569c31b3bdd87a53290ca59676d
-SHA256 (.footprint) = f502fc92dab0ad4edfc2b1028c63f13e900ef548b59452bcda8d61b068eea6ac
-SHA256 (RcppParallel_6.2.1.tar.gz) = 6d076439020f64f502552ae924e93f62b6fefd2bb5c193987751dc7a48826ebc
+RWQFYeZQgQH/YiDlBJMkH1Fwj67wz1ORB9yeaXKpRovV/FaAgMkjpNt0ScqIW4Cx8mRv7o+GPp72dcvlONmFPcBJi8kgssRN+Qs=
+SHA256 (Pkgfile) = f53c2800b486cba04a561b813de349ad5481fce78c668b3e17c849c2a14a1f79
+SHA256 (.footprint) = 77f2c306a3e85a87381a6b9817802bc2c55b19243dbd1fb0fd25e2b81e39fb85
+SHA256 (RcppParallel_6.2.2.tar.gz) = 652c01fe42bbd796cfd8e9e66cbaf69df08f3081e5d84f393a80d747ef7118bc

@@ -1,0 +1,3 @@
+SystemRequirements:
+libbz2 & liblzma & libcurl (with header files), GNU
+make

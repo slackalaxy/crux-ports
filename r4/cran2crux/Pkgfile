@@ -1,12 +1,12 @@
 # Description: Write CRUX ports for R-packages from CRAN and Bioconductor
 # URL: https://github.com/slackalaxy/cran2crux
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r4-biocmanager
+# Depends on: r4-biocmanager r4-biocversion
 
 name=cran2crux
-version=c718abb
+version=9bd42e7
 release=1
-source=(https://github.com/slackalaxy/cran2crux/archive/$version/$name-c718abbb25b310842b4cea6932877ed7571ecb12.tar.gz)
+source=(https://github.com/slackalaxy/cran2crux/archive/$version/$name-9bd42e7752833132e1eaf7fbb3832b9eebf58137.tar.gz)
 
 build() {
 	cd $name-${version}*

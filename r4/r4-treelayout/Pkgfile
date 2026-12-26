@@ -1,0 +1,16 @@
+# Description: R-package treelayout
+# URL: https://cran.r-project.org/web/packages/treelayout
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Depends on: r r4-ape r4-dplyr r4-rcpp r4-rlang r4-tibble r4-tidytree
+# Optional: r4-igraph r4-testthat
+
+name=r4-treelayout
+version=0.1.2
+release=1
+source=(https://cloud.r-project.org/src/contrib/treelayout_${version}.tar.gz)
+
+build() {
+	cd treelayout
+	mkdir -p $PKG/usr/lib/R/library
+	R CMD INSTALL . -l $PKG/usr/lib/R/library
+}

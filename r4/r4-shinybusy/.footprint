@@ -84,6 +84,7 @@ drwxr-xr-x	root/root	usr/lib/R/library/shinybusy/htmlwidgets/lib/
 drwxr-xr-x	root/root	usr/lib/R/library/shinybusy/packer/
 -rw-r--r--	root/root	usr/lib/R/library/shinybusy/packer/block.js
 -rw-r--r--	root/root	usr/lib/R/library/shinybusy/packer/busy.js
+-rw-r--r--	root/root	usr/lib/R/library/shinybusy/packer/loading-overlay.js
 -rw-r--r--	root/root	usr/lib/R/library/shinybusy/packer/loading.js
 -rw-r--r--	root/root	usr/lib/R/library/shinybusy/packer/notify.js
 -rw-r--r--	root/root	usr/lib/R/library/shinybusy/packer/report.js

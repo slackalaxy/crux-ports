@@ -1,11 +1,11 @@
-# Description: R module shinyWidgets
+# Description: R-package shinyWidgets
 # URL: https://cran.r-project.org/web/packages/shinyWidgets
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r r4-bslib r4-htmltools r4-jsonlite r4-rlang r4-sass r4-shiny
 # Optional: r4-covr r4-dt r4-ggplot2 r4-scales r4-shinydashboard r4-shinydashboardplus r4-testthat
 
 name=r4-shinywidgets
-version=0.9.1
+version=0.9.2
 release=1
 source=(https://cloud.r-project.org/src/contrib/shinyWidgets_${version}.tar.gz)
 

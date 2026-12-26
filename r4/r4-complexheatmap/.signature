@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yl9QbCJJGiyMfisFoyNO06LREEVXjfW/zjY5WR1ugTgJhyMEWyfwLokoJVdug21CDsFJDwh3OESL60Ai1l2oCQ4=
-SHA256 (Pkgfile) = 1996aaa613184af89506f336698e261f667152c751e1906cc4da9b79b15d321c
+RWQFYeZQgQH/Yl50suzP2DJmyyS+HUxBW+UGU8yI6rxGCJPEt8lMS4SG8OEbyG3x4lmvBeuKJBmu1oMjgZdS8kzmM3cKGiVnUQw=
+SHA256 (Pkgfile) = ab6e78059d7a5bb7707cd6adb0b2c7b886a39f06f49eff3f32f15ccc9dffedf9
 SHA256 (.footprint) = a8a22f319cac25ccee2a9b0c48472b85c6f28f617d519d5dfb4a66f7144e95fe
-SHA256 (ComplexHeatmap_2.28.0.tar.gz) = b3435fa51cd45cdfa1078d561e9c87369a2f8818198825217926b8c38ab419c5
+SHA256 (ComplexHeatmap_2.30.0.tar.gz) = 84dd4a5c8fcc188dddad0a9a3e6a642b254dda34467f4f29bc337eee10b92645

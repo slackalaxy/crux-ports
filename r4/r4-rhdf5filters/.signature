@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yolhn36vaYJyjQH3w31EPv2hFy7eXF0+AAqqa/NUVp90NOnkT1PjvBXSkTmQ9sHNmHwN/RVnxks8qgWPwtAUjAE=
-SHA256 (Pkgfile) = 0bdb8261fbe789387da82995a2bb4b5f0d0b35b541cb450c8d56cd8911412251
-SHA256 (.footprint) = af5c08dcee8e6edff69b28e990f093c2f33baad2b929cbd9f843746ea97c322b
-SHA256 (rhdf5filters_1.24.1.tar.gz) = 2c60dfdbe5fe7a0da7ad53f0cb2b26c14130ed9303e35855edff9c7a17f0c9b5
+RWQFYeZQgQH/Yk+jg9SjeuzbdCPvgMELcA0GZ3X25VgWzGLu+sLf1vMQ8o3LQKlLiUm8Od/QV9xBtIU412iGFoS0KxWho+ntkgw=
+SHA256 (Pkgfile) = 09f0829ac4b839973ea6a72053ea8638a63e6fa7ffe59cde8e9b2a9804bc0e84
+SHA256 (.footprint) = d9eb203c2248d6908a77d6462b1112f843ab33c89fcab4b24ed1be667572b942
+SHA256 (rhdf5filters_1.26.0.tar.gz) = 004bae3e6aa0f8d6dd3b4ea95a272def43c7a5c1c544ff347adb358768c2eb38

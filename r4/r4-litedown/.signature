@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YmIkTv36cUbuTI54490TCJZz7Rv+xDwmMCvsQ5Tfo9igIwMz1W1mvOxbO9e74S8i2WmGT5vaeF17/dCWC0bNZgU=
-SHA256 (Pkgfile) = d291b69cace1e46f7b55deaca3eda76ddc60201956e0002399850cb5582795c7
+RWQFYeZQgQH/YsBD7jFRTNcOP+zlCufnqs6RWxRVJIb1HsjUtB1bRRxEv3qFjVykW4XySmSJkO//QWpCGi2jfCsw9eMPisIcLwo=
+SHA256 (Pkgfile) = 1b33c4b2414b5b4bcd9e4437d1572c776ef0a6d144bc59bdbb2ee767a2b68817
 SHA256 (.footprint) = a1a24d00c4f3a9407d63ff35aa78f92416d25807b307ec520c0821a5ed4db8bd
-SHA256 (litedown_1.0.tar.gz) = 9261b3fe6a92adc04aa4c2fa99e240a8981ee4a077ce29deaf00717c7daa32f0
+SHA256 (litedown_1.1.tar.gz) = 902cf0477878e5e1727960638b67bda31b0cf93b85980bb909b1dae46691712c

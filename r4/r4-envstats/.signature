@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YmyoPgXqldnXSnf8QHuqaJe6xBKPdE8JixN+oRoOR9FtkFxnE2iHMzl8Pzi2Nqez7CIZGQ3XZs98BlzjmRc7HgU=
-SHA256 (Pkgfile) = 858788b7da1c53f2b7accf9bd165539e6d95b547b509cc8bc3e3de2293f1d6c4
+RWQFYeZQgQH/Yo9DcciXcbdwaJUOMvbMbadgGcJT2c4TsH/k5f7Zt8OAgpiikfTjbZIrBzIrd8gNMKpR9ABh86vOtYD6HVaHngQ=
+SHA256 (Pkgfile) = 95ab8e7e895ee120efe94d0aeabd1ef4e921eb0b3f44b95572b86742b6e7c434
 SHA256 (.footprint) = f15d2baeb65b4c4f16649f344365892fcc2d74444666473554f07f54852624fe
-SHA256 (EnvStats_4.0.0.tar.gz) = 4554094d70c3fb80facb26a689ffa30ed563f41ccdfd2e83e02171ad310e2660
+SHA256 (EnvStats_4.0.1.tar.gz) = 4b7eddc27357cdc0411b49cca7945cf1daf131a24089eaacd565fee3f98a17f5

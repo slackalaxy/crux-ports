@@ -1,11 +1,11 @@
 # Description: R-package statmod
 # URL: https://cran.r-project.org/web/packages/statmod
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r 
 # Optional: r4-mass r4-tweedie
 
 name=r4-statmod
-version=1.5.2
+version=1.5.3
 release=1
 source=(https://cloud.r-project.org/src/contrib/statmod_${version}.tar.gz)
 

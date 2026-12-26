@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YhxZFqeXLyekSo0QB8DlOqkuBEuLEUTaJ6a/3AnNdiiN5fuiGBEpYw7zZ/4iUl+HJbRmrGqvRY8hYucf/LCIHQ4=
-SHA256 (Pkgfile) = a7a2f6dcbed825644fbf45bf00885d2a9b897a2d59b381526c077bad4080c504
-SHA256 (.footprint) = d7533a98a6ed9812223fa28db55e64f53dec8f0bd92a1e1d5b64263d3701b120
-SHA256 (progressr_1.1.0.tar.gz) = 55d287b046162f04087308640b03a53160fa92dab7824f0e15efc5f7cb20dd0b
+RWQFYeZQgQH/YhNwGfMum2Xz77WJ9uKN5PrCGyCBn9yxCYTzDGdNkDfesuq+i8YfRy4apDOd2yajzuRLzT2bt3ibuEybrBpAlwA=
+SHA256 (Pkgfile) = 783447ab859d3c599a1d76016943ccb8f29b94ca7d747037dbab752934ee1c43
+SHA256 (.footprint) = 11954ef4e13d93771af1ce2924bef9402a04a0fae1fb1c50749fa8cfe208ff3e
+SHA256 (progressr_1.2.0.tar.gz) = 9c39bfa9bed566f943f9d6c706bedb14a3c8f838a42803a6daaa30cbb9916994

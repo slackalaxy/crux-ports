@@ -1,0 +1,3 @@
+SystemRequirements:
+freetype2, libpng, libtiff, libjpeg, libwebp,
+libwebpmux

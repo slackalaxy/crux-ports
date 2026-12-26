@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yjx3QrSOkliVrjbEvS4bAMR3H+OZsAQW7ss9XnK9YNIuYoJgjQJZShfKO/wHl2uo9ydbU6jemUQzgjscKSlcUwI=
-SHA256 (Pkgfile) = 64c5fc04066562e4c351f9c789f6095242041c4ec7a3591ebdcbd87b11477626
+RWQFYeZQgQH/YuP4ownT18S7tG47tpWEHuqH+TbjT+OzKBjVYxJGqs0CG4AgEkTF8p4wU38wbFsx+aZLZgUhndEmi8xJi98Yug8=
+SHA256 (Pkgfile) = 09408277fa571224ee4ce8eaad790be7a211926db6a83e04bd95d0b1f922d120
 SHA256 (.footprint) = 301ddc1babbfbedefc9ebbc98789c1df91b504fe91bd5335a9733feb7dbf0718
-SHA256 (clusterProfiler_4.20.3.tar.gz) = 4c0ac2ff598446fe05d82665c32c5548dbf525aff1e70dde24e46dced162e414
+SHA256 (clusterProfiler_4.22.1.tar.gz) = c559afc9ef4882b94e626d4dff0a85bbfaa4c73de2f5b5a9ae0dde9f57ddfa77

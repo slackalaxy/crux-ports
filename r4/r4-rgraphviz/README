@@ -1,0 +1,2 @@
+SystemRequirements:
+optionally Graphviz (>= 2.16), USE_C17

@@ -1,13 +1,13 @@
 # Description: R-package nlme
 # URL: https://cran.r-project.org/web/packages/nlme
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r r4-lattice
 # Optional: r4-mass
 
 name=r4-nlme
-version=3.1.172
+version=3.1.173
 release=1
-source=(https://cloud.r-project.org/src/contrib/nlme_3.1-172.tar.gz)
+source=(https://cloud.r-project.org/src/contrib/nlme_3.1-173.tar.gz)
 
 build() {
 	cd nlme

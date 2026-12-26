@@ -1,13 +1,13 @@
-# Description: R module BiocIO
+# Description: R-package BiocIO
 # URL: https://bioconductor.org/packages/BiocIO
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r r4-biocgenerics r4-s4vectors
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Depends on: r r4-biocbaseutils r4-biocgenerics r4-s4vectors
 # Optional: r4-biocstyle r4-knitr r4-rmarkdown r4-testthat
 
 name=r4-biocio
-version=1.22.0
+version=1.24.0
 release=1
-source=(https://bioconductor.org/packages/3.23/bioc/src/contrib/BiocIO_${version}.tar.gz)
+source=(https://bioconductor.org/packages/3.24/bioc/src/contrib/BiocIO_${version}.tar.gz)
 
 build() {
 	cd BiocIO

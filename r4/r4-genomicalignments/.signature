@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yj1CarHinw+SB180dSwePKB6aoFLvasmonDheMSr3Rwjuw6qzNW7+4EuH9JzOC+x0UOoyC7NqCRZjupAtf+iFQA=
-SHA256 (Pkgfile) = 1c85f287dfe342270f5f515cc5fc5f1d88d9bc759643b4a089aef24f3aaf5be9
+RWQFYeZQgQH/YqGgYmj+NkUkLidQ+obQgJd+TuIT2pddteLpWow5InWFhihoaV7+vY92Nsh+gs6ZCCfa0+08Y58w+GSvvRHBBw8=
+SHA256 (Pkgfile) = c6971c9b421845f0ecc4dbeaa7eaf40f73d855b96dfe5a907ec672f067bdd93d
 SHA256 (.footprint) = 82a0a5dc9a860290430f61f0fd0f854cbcd0dc7f8f507a4d442525d80f348867
-SHA256 (GenomicAlignments_1.48.0.tar.gz) = a8c0f7c4aaef1c907b887ba95dd678b3400f5a564bf654fff868a745d43c503e
+SHA256 (GenomicAlignments_1.50.0.tar.gz) = ba6d63b5752423d5ff0ffb709b4fadfe4cda7a6b9f6e8c6f3a16883c671f5088

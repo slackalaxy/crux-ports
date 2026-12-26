@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yns9ToXVXkdHB/v7/2cn0RTHO0NAgHOgNfZHYeg+BMua5FhbrBRRE3FGRMOYBv/bjiMxBa5VavNu5Zo852J+LgY=
-SHA256 (Pkgfile) = d0985ee8a5a4a4b253dbe8030e0ebaa1b15eb0fbcc6aaad20131582966925cd9
+RWQFYeZQgQH/Yr5lPacX+Gv2yWNb0lwGsT6lk3iDfrpF0xL9Tt57Npb5jxDHPP8FTaC9eMvWNoEfLsN+3IR/Yf6CMppXXC4ELA0=
+SHA256 (Pkgfile) = 6c40851d15ba2b627a8a63b2e75e7b260c52d820e854a9857e298cf2a4ad3caf
 SHA256 (.footprint) = efd4830500a503a4a2a4e51688f6ab4ccab66d9e98910899f635c486a9ba66a3
-SHA256 (paletteer_1.7.0.tar.gz) = 2b467fb0750e6e02d1340844286dd0271f9caa07084252d88a2a5b5ee2e43b8b
+SHA256 (paletteer_1.7.1.tar.gz) = efcea0d5551eaf2125bf04dfb02d5a7d35d889b8369a7b9117eb5b849ab348df

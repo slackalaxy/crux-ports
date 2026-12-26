@@ -1,13 +1,13 @@
-# Description: R module qvalue
+# Description: R-package qvalue
 # URL: https://bioconductor.org/packages/qvalue
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r r4-ggplot2 r4-reshape2
 # Optional: r4-knitr
 
 name=r4-qvalue
-version=2.44.0
+version=2.46.0
 release=1
-source=(https://bioconductor.org/packages/3.23/bioc/src/contrib/qvalue_${version}.tar.gz)
+source=(https://bioconductor.org/packages/3.24/bioc/src/contrib/qvalue_${version}.tar.gz)
 
 build() {
 	cd qvalue

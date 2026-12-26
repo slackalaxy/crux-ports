@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yn0GNuN3OedO7GaeXjX9mhyzQepMHbWk0asyruNpv2yeyIEe3O+LamIBPhDmstvafQD/pfuFfEvTe3Iotx7XIgw=
-SHA256 (Pkgfile) = 57888eac5c6c0226c5bac81ec8d8d8443f54a6e81901178d538edb99c4f15c0a
+RWQFYeZQgQH/YrPqjO0I6PElaj16nGvy+Yucb20Bk7Kk5lU9vJkyMVMY7zg0e3bCSUrycJVNvFAJpWBHjZgxByfuC7auQTutlwM=
+SHA256 (Pkgfile) = 7e182b28a41869a29689e7cc6242b381c00aaf8ee23c3a9cb41d33441d37afed
 SHA256 (.footprint) = 48d8929bf6911828f8db7f4d1d5fc78d79ffd18981e6ff217457e6e45f447d7b
-SHA256 (alakazam_1.5.0.tar.gz) = 10d3acbafe6908d2af33aa45f98f6aa98a1d1aa513fbfd2854791a31ea9b94ec
+SHA256 (alakazam_1.6.0.tar.gz) = a371f682e73c7c9d9d099b493e2a32b20ed85e982d904959aac0b2d7ee42192e

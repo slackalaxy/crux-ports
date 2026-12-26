@@ -1,11 +1,11 @@
 # Description: R-package listenv
 # URL: https://cran.r-project.org/web/packages/listenv
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r 
 # Optional: r4-markdown r4-r-rsp r4-r-utils
 
 name=r4-listenv
-version=1.1.0
+version=1.2.0
 release=1
 source=(https://cloud.r-project.org/src/contrib/listenv_${version}.tar.gz)
 

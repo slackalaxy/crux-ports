@@ -32,9 +32,11 @@ drwxr-xr-x	root/root	usr/lib/R/library/BiocGenerics/html/
 drwxr-xr-x	root/root	usr/lib/R/library/BiocGenerics/unitTests/
 -rw-r--r--	root/root	usr/lib/R/library/BiocGenerics/unitTests/test_Extremes.R
 -rw-r--r--	root/root	usr/lib/R/library/BiocGenerics/unitTests/test_combine.R
+-rw-r--r--	root/root	usr/lib/R/library/BiocGenerics/unitTests/test_data.R
 -rw-r--r--	root/root	usr/lib/R/library/BiocGenerics/unitTests/test_format.R
 -rw-r--r--	root/root	usr/lib/R/library/BiocGenerics/unitTests/test_mapply.R
 -rw-r--r--	root/root	usr/lib/R/library/BiocGenerics/unitTests/test_order.R
 -rw-r--r--	root/root	usr/lib/R/library/BiocGenerics/unitTests/test_paste.R
 -rw-r--r--	root/root	usr/lib/R/library/BiocGenerics/unitTests/test_paste2.R
+-rw-r--r--	root/root	usr/lib/R/library/BiocGenerics/unitTests/test_table.R
 -rw-r--r--	root/root	usr/lib/R/library/BiocGenerics/unitTests/test_updateObject.R

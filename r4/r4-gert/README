@@ -1,0 +1,3 @@
+SystemRequirements:
+libgit2 (>= 1.0): libgit2-devel (rpm) or
+libgit2-dev (deb)

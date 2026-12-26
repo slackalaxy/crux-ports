@@ -1,13 +1,13 @@
 # Description: R-package mlbench
 # URL: https://cran.r-project.org/web/packages/mlbench
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r 
 # Optional: r4-lattice
 
 name=r4-mlbench
-version=2.1.11
+version=2.1.12
 release=1
-source=(https://cloud.r-project.org/src/contrib/mlbench_2.1-11.tar.gz)
+source=(https://cloud.r-project.org/src/contrib/mlbench_2.1-12.tar.gz)
 
 build() {
 	cd mlbench

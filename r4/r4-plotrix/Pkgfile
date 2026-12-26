@@ -1,13 +1,13 @@
-# Description: R module plotrix
+# Description: R-package plotrix
 # URL: https://cran.r-project.org/web/packages/plotrix
-# Maintainer: Petar Petrov, slackalaxy at gmail dot com
+# Maintainer: Petar Petrov, slackalaxy@gmail.com
 # Depends on: r 
 # Optional: 
 
 name=r4-plotrix
-version=3.8.14
+version=3.8.16
 release=1
-source=(https://cloud.r-project.org/src/contrib/plotrix_3.8-14.tar.gz)
+source=(https://cloud.r-project.org/src/contrib/plotrix_3.8-16.tar.gz)
 
 build() {
 	cd plotrix
