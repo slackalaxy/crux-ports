@@ -650,8 +650,6 @@ d:r4-waldo
 d:r4-watcher
 d:r4-webr
 d:r4-whisker
-d:r4-wikidataqueryservicer
-d:r4-wikidatar
 d:r4-wikipedir
 d:r4-wikitaxa
 d:r4-withr
@@ -681,7 +679,7 @@ d:r4-multiplealignment
 f:18ceb6a7ace3d8e6a2671969990cde4d:cran2crux/.footprint
 f:c1403b02e98b5a96367b6cd60e8460b0:cran2crux/.signature
 f:6b9c291623f7f2d4ba5f9b4715e9fc46:cran2crux/Pkgfile
-f:3d65fcec7833b646d5dba12801c1dc5a:index.html
+f:b99cb62b57c09e971b33cfa1549f8a62:index.html
 f:fa274ab1da02ce0b55db4770e3934cc5:r4-abind/.footprint
 f:6f5e227e235b676f40aae158ed94bb0b:r4-abind/.signature
 f:ae436a83878c1178959134c68e6f3e8a:r4-abind/Pkgfile
@@ -2679,12 +2677,6 @@ f:e17634bdb8ed9789530b2d5f24470a0d:r4-webr/Pkgfile
 f:41693ed42292c30f83c461f8f4c0748f:r4-whisker/.footprint
 f:dee7c35cf0fa954aab10b99d6905a341:r4-whisker/.signature
 f:61c4e7252741c612eccfe51371ddecb3:r4-whisker/Pkgfile
-f:86ff367b200619a3b7a37b18c62259a9:r4-wikidataqueryservicer/.footprint
-f:fcb14a07a8345b72663930e1fe83718b:r4-wikidataqueryservicer/.signature
-f:31ad85b41cc29b3cfa01d37d7b38d231:r4-wikidataqueryservicer/Pkgfile
-f:bb03293bb2131744c8b33dbea00cc85a:r4-wikidatar/.footprint
-f:1940ed43ce4ad4a38a5a0bbf5b33e21b:r4-wikidatar/.signature
-f:51225035fa4f6c2fcfd8c68ecff0cef6:r4-wikidatar/Pkgfile
 f:377a8f568764a78964a39eea818afd07:r4-wikipedir/.footprint
 f:a9e192712eed3a70770f84cd6692d289:r4-wikipedir/.signature
 f:06243fe87f8e9fdd16222d68cb43164e:r4-wikipedir/Pkgfile
