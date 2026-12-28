@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yuw0AA9+7okUs24Lst2OGW4QdCNMFTzKpzdBoFs6Yavu40TRP0azIPH1kBNhHS32UfUX/p4fIYeiASi82crOYAA=
-SHA256 (Pkgfile) = 01d10dce4b516350fc510db4baf4db382725ed1fdc2427c1654d3354b23d6357
+RWQFYeZQgQH/YqrBBdpjXBcNLCqxpvxO2ZmriTNIyn7LeBHnazPKJaJ4AZkswREWN2Ge4H+dzCrRpVaAKNUbfHsndKrCkg6uoAg=
+SHA256 (Pkgfile) = 1a0016f9f27ab3df2a32b2c25eed619c2a94eaefdc8df335b83b7a19541f23fd
 SHA256 (.footprint) = dbf0916d6dfe83b1835ec1a245cd48fe36ca90b6233fd6262b8ae7169929ec92
-SHA256 (TSP_1.3.0.tar.gz) = a92ee21bceddde2bfcebebf6858bc899d2bc2ef6ff0d830b209b996c4b1bfdd4
+SHA256 (TSP_1.3.1.tar.gz) = f84d9deb939ffcf66d9a7b905c7eb41a83067d2e408c6107336fba06c8bf0deb
