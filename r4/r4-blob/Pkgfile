@@ -1,4 +1,4 @@
-# Description: R module blob
+# Description: R-package blob
 # URL: https://cran.r-project.org/web/packages/blob
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-rlang r4-vctrs

@@ -1,4 +1,4 @@
-# Description: R module sjmisc
+# Description: R-package sjmisc
 # URL: https://cran.r-project.org/web/packages/sjmisc
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-datawizard r4-dplyr r4-insight r4-magrittr r4-purrr r4-rlang r4-sjlabelled r4-tidyselect

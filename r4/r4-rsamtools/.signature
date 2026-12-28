@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YjzB6jPvAqV7ykNTFGBhu7yfiKJkRnmRIYvonL+mJn5T6fPUnVvIaOswY+7uc5vHqi7P2+xeAvpC/ToKtrEaIQ8=
-SHA256 (Pkgfile) = a8a420e1e7b8e383af1cd4f88a10e69fc9065352e9bb5e3eda8ad319f0702ca4
+RWQFYeZQgQH/Yoggd2dKk3hsYb4GBRnEfhOqjPm2DCF/OyuGKeKV+6uPnvqspF4e5gzAA7tO4QTn5QYpUtOvaAkeh0HSykYx5wA=
+SHA256 (Pkgfile) = cc7ad179184f37d5e79b359b2216e506afede4119cf863e974bd09defcdba185
 SHA256 (.footprint) = bcb8c4a3f4d1842ae3d3cb94eb73301022d7ae2cfa39e98e8b3ef81177f62cb9
 SHA256 (Rsamtools_2.30.1.tar.gz) = d586f2ac9703ff1a452344de796570eefbaaf36e7957216659ae27be6c5d2aca

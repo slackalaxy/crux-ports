@@ -1,4 +1,4 @@
-# Description: R module viridis
+# Description: R-package viridis
 # URL: https://cran.r-project.org/web/packages/viridis
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ggplot2 r4-gridextra r4-viridislite

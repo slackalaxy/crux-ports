@@ -1,4 +1,4 @@
-# Description: R module reshape2
+# Description: R-package reshape2
 # URL: https://cran.r-project.org/web/packages/reshape2
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-plyr r4-rcpp r4-stringr

@@ -1,4 +1,4 @@
-# Description: R module ROCR
+# Description: R-package ROCR
 # URL: https://cran.r-project.org/web/packages/ROCR
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-gplots

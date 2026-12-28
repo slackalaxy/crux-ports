@@ -1,4 +1,4 @@
-# Description: R module patchwork
+# Description: R-package patchwork
 # URL: https://cran.r-project.org/web/packages/patchwork
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-farver r4-ggplot2 r4-gtable r4-rlang

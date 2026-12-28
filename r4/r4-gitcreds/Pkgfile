@@ -1,7 +1,7 @@
-# Description: R module gitcreds
+# Description: R-package gitcreds
 # URL: https://cran.r-project.org/web/packages/gitcreds
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r
+# Depends on: r git 
 # Optional: r4-codetools r4-covr r4-knitr r4-mockery r4-oskeyring r4-rmarkdown r4-testthat r4-withr
 
 name=r4-gitcreds

@@ -1,4 +1,4 @@
-# Description: R module ggrepel
+# Description: R-package ggrepel
 # URL: https://cran.r-project.org/web/packages/ggrepel
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ggplot2 r4-rcpp r4-rlang r4-s7 r4-scales r4-withr

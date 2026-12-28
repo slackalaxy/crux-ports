@@ -1,6 +1,6 @@
 # Description: R-package BiocGenerics
 # URL: https://bioconductor.org/packages/BiocGenerics
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-generics
 # Optional: r4-affy r4-affyplm r4-annotate r4-annotationdbi r4-biobase r4-delayedarray r4-deseq2 r4-flowclust r4-genomicranges r4-hdf5array r4-iranges r4-msa r4-msnbase r4-multiassayexperiment r4-multiplealignment r4-pwalign r4-rsamtools r4-runit r4-s4arrays r4-s4vectors r4-sparsearray r4-zarrarray
 

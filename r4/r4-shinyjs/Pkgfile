@@ -1,4 +1,4 @@
-# Description: R module shinyjs
+# Description: R-package shinyjs
 # URL: https://cran.r-project.org/web/packages/shinyjs
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-digest r4-jsonlite r4-shiny

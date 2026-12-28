@@ -1,4 +1,4 @@
-# Description: R module rcmdcheck
+# Description: R-package rcmdcheck
 # URL: https://cran.r-project.org/web/packages/rcmdcheck
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-callr r4-cli r4-curl r4-desc r4-digest r4-pkgbuild r4-prettyunits r4-r6 r4-rprojroot r4-sessioninfo r4-withr r4-xopen

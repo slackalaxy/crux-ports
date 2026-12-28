@@ -1,4 +1,4 @@
-# Description: R module urltools
+# Description: R-package urltools
 # URL: https://cran.r-project.org/web/packages/urltools
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-rcpp r4-triebeard

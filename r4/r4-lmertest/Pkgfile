@@ -1,4 +1,4 @@
-# Description: R module lmerTest
+# Description: R-package lmerTest
 # URL: https://cran.r-project.org/web/packages/lmerTest
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ggplot2 r4-lme4 r4-mass r4-numderiv r4-reformulas

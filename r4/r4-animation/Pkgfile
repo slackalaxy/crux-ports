@@ -1,8 +1,8 @@
-# Description: R module animation
+# Description: R-package animation
 # URL: https://cran.r-project.org/web/packages/animation
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-magick
-# Optional: r4-cairo r4-class r4-fimport r4-mass r4-rgl r4-testit r4-zoo
+# Optional: latex swftools r4-cairo r4-class r4-fimport r4-mass r4-rgl r4-testit r4-zoo
 
 name=r4-animation
 version=2.8

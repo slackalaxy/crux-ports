@@ -1,4 +1,4 @@
-# Description: R module tibble
+# Description: R-package tibble
 # URL: https://cran.r-project.org/web/packages/tibble
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-lifecycle r4-magrittr r4-pillar r4-pkgconfig r4-rlang r4-vctrs

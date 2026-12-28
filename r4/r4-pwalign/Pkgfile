@@ -1,6 +1,6 @@
 # Description: R-package pwalign
 # URL: https://bioconductor.org/packages/pwalign
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-biocgenerics r4-biostrings r4-iranges r4-s4vectors r4-xvector
 # Optional: r4-runit
 

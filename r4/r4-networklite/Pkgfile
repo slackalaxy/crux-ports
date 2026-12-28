@@ -1,4 +1,4 @@
-# Description: R module networkLite
+# Description: R-package networkLite
 # URL: https://cran.r-project.org/web/packages/networkLite
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-dplyr r4-network r4-statnet-common r4-tibble

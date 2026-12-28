@@ -1,4 +1,4 @@
-# Description: R module BioVenn
+# Description: R-package BioVenn
 # URL: https://cran.r-project.org/web/packages/BioVenn
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-biomart r4-plotrix r4-svglite

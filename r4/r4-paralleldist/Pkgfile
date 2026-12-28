@@ -1,4 +1,4 @@
-# Description: R module parallelDist
+# Description: R-package parallelDist
 # URL: https://cran.r-project.org/web/packages/parallelDist
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-rcpp r4-rcpparmadillo r4-rcppparallel

@@ -1,4 +1,4 @@
-# Description: R module shinyBS
+# Description: R-package shinyBS
 # URL: https://cran.r-project.org/web/packages/shinyBS
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-htmltools r4-jsonlite r4-shiny

@@ -1,7 +1,7 @@
-# Description: R module minqa
+# Description: R-package minqa
 # URL: https://cran.r-project.org/web/packages/minqa
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r r4-rcpp
+# Depends on: r make r4-rcpp
 # Optional: 
 
 name=r4-minqa

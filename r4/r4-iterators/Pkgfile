@@ -1,7 +1,7 @@
-# Description: R module iterators
+# Description: R-package iterators
 # URL: https://cran.r-project.org/web/packages/iterators
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r
+# Depends on: r 
 # Optional: r4-foreach r4-runit
 
 name=r4-iterators

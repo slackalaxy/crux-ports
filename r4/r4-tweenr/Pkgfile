@@ -1,4 +1,4 @@
-# Description: R module tweenr
+# Description: R-package tweenr
 # URL: https://cran.r-project.org/web/packages/tweenr
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cpp11 r4-farver r4-magrittr r4-rlang r4-vctrs

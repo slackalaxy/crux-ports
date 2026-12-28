@@ -1,7 +1,7 @@
-# Description: R module quadprog
+# Description: R-package quadprog
 # URL: https://cran.r-project.org/web/packages/quadprog
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: gcc-fortran r
+# Depends on: r 
 # Optional: 
 
 name=r4-quadprog

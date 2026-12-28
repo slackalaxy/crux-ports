@@ -1,6 +1,6 @@
 # Description: R-package lobstr
 # URL: https://cran.r-project.org/web/packages/lobstr
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cpp11 r4-crayon r4-prettyunits r4-rlang
 # Optional: r4-covr r4-pillar r4-pkgdown r4-testthat
 

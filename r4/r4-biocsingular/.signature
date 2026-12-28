@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YnN9JxD/1wrQ9oIB2cyDKivNjA3UtnhrKXISfOUu6/3iWzYgNWC+7Rh6tJ+X6ANx/W8Ozdn7iIvnTizKB3w/jA4=
-SHA256 (Pkgfile) = 019abea4b2301db8265a0ab934de2ecaf1af7f322690e611332790369e02f5f2
+RWQFYeZQgQH/YqbnWzzF6M51YXpXisoHlx77FhuL6DZC3Hh1yooh6Tpmejt9G2xX1J6juqgUjvyMCEW0x398/f0syJnB/nGpIw4=
+SHA256 (Pkgfile) = 060dcd0b8398ef9e13547275571fad364a298783de6001cf8fdc0b5aa7eb4699
 SHA256 (.footprint) = 5b2de7bf0e79a63e3a22cb7e52beb39b17b3d205ad315cf8e562131ca8183eed
 SHA256 (BiocSingular_1.30.0.tar.gz) = 75bc71c51a32b434225824855c63ca76ba00acd15c51ae25decf7e844faf81be

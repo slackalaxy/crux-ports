@@ -1,7 +1,7 @@
-# Description: R module polynom
+# Description: R-package polynom
 # URL: https://cran.r-project.org/web/packages/polynom
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r
+# Depends on: r 
 # Optional: r4-knitr r4-rmarkdown
 
 name=r4-polynom

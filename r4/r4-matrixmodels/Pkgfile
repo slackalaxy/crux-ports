@@ -1,4 +1,4 @@
-# Description: R module MatrixModels
+# Description: R-package MatrixModels
 # URL: https://cran.r-project.org/web/packages/MatrixModels
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-matrix

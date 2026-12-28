@@ -1,4 +1,4 @@
-# Description: R module randomForest
+# Description: R-package randomForest
 # URL: https://cran.r-project.org/web/packages/randomForest
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r 

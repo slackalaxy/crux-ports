@@ -1,6 +1,6 @@
 # Description: R-package litedown
 # URL: https://cran.r-project.org/web/packages/litedown
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-xfun
 # Optional: r4-rbibutils r4-rstudioapi r4-testit r4-tinyimg r4-tinytex
 

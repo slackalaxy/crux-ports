@@ -1,6 +1,6 @@
 # Description: R-package ggiraph
 # URL: https://cran.r-project.org/web/packages/ggiraph
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r libpng r4-cli r4-gdtools r4-ggplot2 r4-htmltools r4-htmlwidgets r4-mass r4-purrr r4-rcpp r4-rlang r4-s7 r4-systemfonts r4-vctrs
 # Optional: r4-dplyr r4-ggbeeswarm r4-ggrepel r4-hexbin r4-knitr r4-maps r4-quantreg r4-sf r4-shiny r4-testthat r4-withr r4-xml2
 

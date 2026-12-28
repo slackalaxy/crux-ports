@@ -1,7 +1,7 @@
-# Description: R module triebeard
+# Description: R-package triebeard
 # URL: https://cran.r-project.org/web/packages/triebeard
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: gcc-fortran r r4-rcpp
+# Depends on: r r4-rcpp
 # Optional: r4-knitr r4-rmarkdown r4-testthat
 
 name=r4-triebeard

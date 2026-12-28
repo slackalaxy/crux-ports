@@ -1,4 +1,4 @@
-# Description: R module ggokabeito
+# Description: R-package ggokabeito
 # URL: https://cran.r-project.org/web/packages/ggokabeito
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ggplot2

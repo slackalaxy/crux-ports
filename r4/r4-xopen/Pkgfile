@@ -1,4 +1,4 @@
-# Description: R module xopen
+# Description: R-package xopen
 # URL: https://cran.r-project.org/web/packages/xopen
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-processx

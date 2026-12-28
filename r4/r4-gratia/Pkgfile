@@ -1,6 +1,6 @@
 # Description: R-package gratia
 # URL: https://cran.r-project.org/web/packages/gratia
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-dplyr r4-ggplot2 r4-kernsmooth r4-lifecycle r4-mgcv r4-mvnfast r4-patchwork r4-pillar r4-purrr r4-rcpp r4-rlang r4-scales r4-stringr r4-tibble r4-tidyr r4-tidyselect r4-vctrs r4-withr
 # Optional: r4-bayesplot r4-carrier r4-coda r4-forcats r4-gamair r4-gamm4 r4-geometry r4-geomtextpath r4-ggcube r4-gjrm r4-glmmtmb r4-knitr r4-lme4 r4-loo r4-marginaleffects r4-mass r4-matrix r4-mirai r4-nlme r4-pkgload r4-posterior r4-qgam r4-r6 r4-readr r4-rmarkdown r4-rtmb r4-scam r4-sdmtmb r4-sf r4-testthat r4-tmb r4-tweedie r4-vdiffr
 

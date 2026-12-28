@@ -1,4 +1,4 @@
-# Description: R module repmis
+# Description: R-package repmis
 # URL: https://cran.r-project.org/web/packages/repmis
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-data-table r4-digest r4-httr r4-plyr r4-r-cache

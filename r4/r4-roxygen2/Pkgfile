@@ -1,6 +1,6 @@
 # Description: R-package roxygen2
 # URL: https://cran.r-project.org/web/packages/roxygen2
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-brew r4-cli r4-commonmark r4-cpp11 r4-desc r4-knitr r4-lifecycle r4-pkgload r4-r6 r4-rdtools r4-rlang r4-withr r4-xml2
 # Optional: r4-covr r4-r-methodss3 r4-r-oo r4-rmarkdown r4-s7 r4-testthat r4-yaml
 

@@ -1,6 +1,6 @@
 # Description: R-package DirichletMultinomial
 # URL: https://bioconductor.org/packages/DirichletMultinomial
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r gsl r4-biocgenerics r4-iranges r4-s4vectors
 # Optional: r4-biocstyle r4-dt r4-knitr r4-lattice r4-mass r4-rcolorbrewer r4-rmarkdown
 

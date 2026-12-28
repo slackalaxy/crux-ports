@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YtWqN2GzeSc1gJGvWyTfl3Yud76ManVyM6BHpXALk6u1FLRZGAn+bbIBaRtxKBYkxdPQ9iYRXFBoc/40E7vMhwc=
-SHA256 (Pkgfile) = 6a28aeb8f85a354c5edaa8617649c62ca6b29d12a0eb494266a626cb9dab43fb
+RWQFYeZQgQH/YjgDvLLyDkxuwyOzAI7Ez9wy3wv6NdPbpjPpRcbccdbB1Kf0lbixZMckZGb05lhtd7gBLKr/psPJi84qSSeIFQI=
+SHA256 (Pkgfile) = 6443e460fede8a7e5ef3b6e0ce2d5e03025287d6695b7c7a5363b7145c22cf5f
 SHA256 (.footprint) = 2ed2ffb32d539766bdf1a03b7356087a470c08a417b7ba667b51391e12837d8d
 SHA256 (cigarillo_1.4.0.tar.gz) = ce0f557b6685b51308c218e9634adf4d3443d5f80cb0b4bb575da02c969c2297

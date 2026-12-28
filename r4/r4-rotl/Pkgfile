@@ -1,4 +1,4 @@
-# Description: R module rotl
+# Description: R-package rotl
 # URL: https://cran.r-project.org/web/packages/rotl
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ape r4-curl r4-httr r4-jsonlite r4-rentrez r4-rlang r4-rncl

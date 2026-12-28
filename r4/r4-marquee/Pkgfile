@@ -1,6 +1,6 @@
 # Description: R-package marquee
 # URL: https://cran.r-project.org/web/packages/marquee
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-cpp11 r4-glue r4-jpeg r4-lifecycle r4-png r4-rlang r4-s7 r4-systemfonts r4-textshaping r4-vctrs
 # Optional: r4-ggplot2 r4-gt r4-gtable r4-knitr r4-patchwork r4-ragg r4-rmarkdown r4-rsvg r4-testthat
 

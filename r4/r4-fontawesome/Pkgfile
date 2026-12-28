@@ -1,4 +1,4 @@
-# Description: R module fontawesome
+# Description: R-package fontawesome
 # URL: https://cran.r-project.org/web/packages/fontawesome
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-htmltools r4-rlang

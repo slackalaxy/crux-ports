@@ -1,6 +1,6 @@
 # Description: R-package clue
 # URL: https://cran.r-project.org/web/packages/clue
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cluster
 # Optional: r4-e1071 r4-lpsolve r4-quadprog r4-relations
 

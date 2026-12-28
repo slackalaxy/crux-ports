@@ -1,4 +1,4 @@
-# Description: R module ggalluvial
+# Description: R-package ggalluvial
 # URL: https://cran.r-project.org/web/packages/ggalluvial
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-dplyr r4-ggplot2 r4-lazyeval r4-rlang r4-tidyr r4-tidyselect

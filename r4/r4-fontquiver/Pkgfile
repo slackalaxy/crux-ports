@@ -1,4 +1,4 @@
-# Description: R module fontquiver
+# Description: R-package fontquiver
 # URL: https://cran.r-project.org/web/packages/fontquiver
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-fontbitstreamvera r4-fontliberation

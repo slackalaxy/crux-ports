@@ -1,4 +1,4 @@
-# Description: R module downlit
+# Description: R-package downlit
 # URL: https://cran.r-project.org/web/packages/downlit
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-brio r4-desc r4-digest r4-evaluate r4-fansi r4-memoise r4-rlang r4-vctrs r4-withr r4-yaml

@@ -1,4 +1,4 @@
-# Description: R module cicerone
+# Description: R-package cicerone
 # URL: https://cran.r-project.org/web/packages/cicerone
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-assertthat r4-r6 r4-shiny

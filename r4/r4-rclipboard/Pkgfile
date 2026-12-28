@@ -1,4 +1,4 @@
-# Description: R module rclipboard
+# Description: R-package rclipboard
 # URL: https://cran.r-project.org/web/packages/rclipboard
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-bslib r4-shiny

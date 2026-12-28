@@ -1,4 +1,4 @@
-# Description: R module here
+# Description: R-package here
 # URL: https://cran.r-project.org/web/packages/here
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-rprojroot

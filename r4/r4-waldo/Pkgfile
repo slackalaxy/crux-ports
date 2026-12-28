@@ -1,4 +1,4 @@
-# Description: R module waldo
+# Description: R-package waldo
 # URL: https://cran.r-project.org/web/packages/waldo
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-diffobj r4-glue r4-rlang

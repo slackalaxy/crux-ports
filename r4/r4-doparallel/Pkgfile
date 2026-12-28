@@ -1,4 +1,4 @@
-# Description: R module doParallel
+# Description: R-package doParallel
 # URL: https://cran.r-project.org/web/packages/doParallel
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-foreach r4-iterators

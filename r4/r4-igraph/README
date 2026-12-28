@@ -1,0 +1,2 @@
+SystemRequirements:
+libxml2 (optional), glpk (>= 4.57, optional)

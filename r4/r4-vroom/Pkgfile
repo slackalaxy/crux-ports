@@ -1,4 +1,4 @@
-# Description: R module vroom
+# Description: R-package vroom
 # URL: https://cran.r-project.org/web/packages/vroom
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-bit64 r4-cli r4-cpp11 r4-crayon r4-glue r4-hms r4-lifecycle r4-progress r4-rlang r4-tibble r4-tidyselect r4-tzdb r4-vctrs r4-withr

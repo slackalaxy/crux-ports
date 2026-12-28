@@ -1,7 +1,7 @@
-# Description: R module praise
+# Description: R-package praise
 # URL: https://cran.r-project.org/web/packages/praise
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r
+# Depends on: r 
 # Optional: r4-testthat
 
 name=r4-praise

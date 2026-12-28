@@ -1,4 +1,4 @@
-# Description: R module fitdistrplus
+# Description: R-package fitdistrplus
 # URL: https://cran.r-project.org/web/packages/fitdistrplus
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-mass r4-rlang r4-survival

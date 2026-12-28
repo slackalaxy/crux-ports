@@ -1,4 +1,4 @@
-# Description: R module foreach
+# Description: R-package foreach
 # URL: https://cran.r-project.org/web/packages/foreach
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-codetools r4-iterators

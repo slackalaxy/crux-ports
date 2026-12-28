@@ -1,4 +1,4 @@
-# Description: R module smoof
+# Description: R-package smoof
 # URL: https://cran.r-project.org/web/packages/smoof
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-bbmisc r4-checkmate r4-ggplot2 r4-paramhelpers r4-rcpp r4-rcpparmadillo

@@ -1,4 +1,4 @@
-# Description: R module msaR
+# Description: R-package msaR
 # URL: https://cran.r-project.org/web/packages/msaR
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ape r4-htmlwidgets

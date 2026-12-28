@@ -1,4 +1,4 @@
-# Description: R module umap
+# Description: R-package umap
 # URL: https://cran.r-project.org/web/packages/umap
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-matrix r4-openssl r4-rcpp r4-reticulate r4-rspectra

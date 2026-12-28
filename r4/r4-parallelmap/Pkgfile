@@ -1,4 +1,4 @@
-# Description: R module parallelMap
+# Description: R-package parallelMap
 # URL: https://cran.r-project.org/web/packages/parallelMap
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-bbmisc r4-checkmate

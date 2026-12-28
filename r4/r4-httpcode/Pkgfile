@@ -1,7 +1,7 @@
-# Description: R module httpcode
+# Description: R-package httpcode
 # URL: https://cran.r-project.org/web/packages/httpcode
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r
+# Depends on: r 
 # Optional: r4-testthat
 
 name=r4-httpcode

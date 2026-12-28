@@ -1,4 +1,4 @@
-# Description: R module ParamHelpers
+# Description: R-package ParamHelpers
 # URL: https://cran.r-project.org/web/packages/ParamHelpers
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-backports r4-bbmisc r4-checkmate r4-fastmatch

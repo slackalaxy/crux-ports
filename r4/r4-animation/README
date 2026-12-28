@@ -1,0 +1,7 @@
+SystemRequirements:
+ImageMagick (http://imagemagick.org) or
+GraphicsMagick (http://www.graphicsmagick.org) or LyX
+(http://www.lyx.org) for saveGIF(); (PDF)LaTeX for saveLatex();
+SWF Tools (http://swftools.org) for saveSWF(); FFmpeg
+(http://ffmpeg.org) or avconv (https://libav.org/avconv.html)
+for saveVideo()

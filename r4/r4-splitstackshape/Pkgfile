@@ -1,4 +1,4 @@
-# Description: R module splitstackshape
+# Description: R-package splitstackshape
 # URL: https://cran.r-project.org/web/packages/splitstackshape
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-data-table

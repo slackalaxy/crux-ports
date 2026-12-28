@@ -1,4 +1,4 @@
-# Description: R module scatterpie
+# Description: R-package scatterpie
 # URL: https://cran.r-project.org/web/packages/scatterpie
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-dplyr r4-ggforce r4-ggfun r4-ggplot2 r4-rlang r4-tidyr r4-yulab-utils

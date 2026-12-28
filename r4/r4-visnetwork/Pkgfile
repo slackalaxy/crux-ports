@@ -1,4 +1,4 @@
-# Description: R module visNetwork
+# Description: R-package visNetwork
 # URL: https://cran.r-project.org/web/packages/visNetwork
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-htmltools r4-htmlwidgets r4-jsonlite r4-magrittr

@@ -1,4 +1,4 @@
-# Description: R module natserv
+# Description: R-package natserv
 # URL: https://cran.r-project.org/web/packages/natserv
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-crul r4-jsonlite r4-tibble

@@ -1,4 +1,4 @@
-# Description: R module data.tree
+# Description: R-package data.tree
 # URL: https://cran.r-project.org/web/packages/data.tree
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-r6 r4-stringi

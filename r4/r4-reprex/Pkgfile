@@ -1,7 +1,7 @@
-# Description: R module reprex
+# Description: R-package reprex
 # URL: https://cran.r-project.org/web/packages/reprex
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r r4-callr r4-cli r4-clipr r4-fs r4-glue r4-knitr r4-lifecycle r4-rlang r4-rmarkdown r4-rstudioapi r4-withr
+# Depends on: r pandoc-bin r4-callr r4-cli r4-clipr r4-fs r4-glue r4-knitr r4-lifecycle r4-rlang r4-rmarkdown r4-rstudioapi r4-withr
 # Optional: r4-covr r4-fortunes r4-miniui r4-rprojroot r4-sessioninfo r4-shiny r4-spelling r4-styler r4-testthat
 
 name=r4-reprex

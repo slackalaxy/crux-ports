@@ -1,6 +1,6 @@
 # Description: R-package graphlayouts
 # URL: https://cran.r-project.org/web/packages/graphlayouts
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-igraph r4-rcpp
 # Optional: r4-ggplot2 r4-oaqc r4-testthat r4-uwot
 

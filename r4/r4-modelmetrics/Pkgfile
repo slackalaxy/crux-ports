@@ -1,7 +1,7 @@
-# Description: R module ModelMetrics
+# Description: R-package ModelMetrics
 # URL: https://cran.r-project.org/web/packages/ModelMetrics
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: gcc-fortran r r4-data-table r4-rcpp
+# Depends on: r r4-data-table r4-rcpp
 # Optional: r4-testthat
 
 name=r4-modelmetrics

@@ -1,4 +1,4 @@
-# Description: R module fastDummies
+# Description: R-package fastDummies
 # URL: https://cran.r-project.org/web/packages/fastDummies
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-data-table r4-stringr r4-tibble

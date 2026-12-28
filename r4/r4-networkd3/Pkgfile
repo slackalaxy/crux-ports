@@ -1,4 +1,4 @@
-# Description: R module networkD3
+# Description: R-package networkD3
 # URL: https://cran.r-project.org/web/packages/networkD3
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-data-tree r4-htmlwidgets r4-igraph r4-jsonlite r4-magrittr

@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yk9C9UNbHm9AzPyDKxk8hmjRXL+ICmC0aR2GAn8i/oosD/gRtzHwVFXnvfcUHQKzlfKxsDIEfpPSeaoqlSxPEgQ=
-SHA256 (Pkgfile) = cf19d26cf34302ac355f4b08af9e9fc44d7efeffc847e292acd467a21ffa0546
+RWQFYeZQgQH/YqmzhT9hRI8zxzUASHdnPW2n/r5pBISNrWeQ/h+F4tMP1486rHUk6P8syFVjMJZ6GWCCpQKWhTw8OxNFotM5xw8=
+SHA256 (Pkgfile) = 3a3e968e3a49b683ffcdf3401a85a2863380ac35ec1037177821f1125f79acff
 SHA256 (.footprint) = 73521f0c9be2f68297d6555221cdf7c8b915bcfd12548a28abdb2596ee3a88c6
 SHA256 (stringfish_0.19.2.tar.gz) = 424e9b2c69f5b7af74753e401cfaf9e9be08729dda99bdf0946ea53849e9aad0

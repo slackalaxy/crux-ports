@@ -1,4 +1,4 @@
-# Description: R module snakecase
+# Description: R-package snakecase
 # URL: https://cran.r-project.org/web/packages/snakecase
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-stringi r4-stringr

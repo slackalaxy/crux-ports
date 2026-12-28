@@ -1,6 +1,6 @@
 # Description: R-package pathview
 # URL: https://bioconductor.org/packages/pathview
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-annotationdbi r4-graph r4-kegggraph r4-keggrest r4-org-hs-eg-db r4-png r4-rgraphviz r4-xml
 # Optional: r4-biocgenerics r4-gage r4-org-mm-eg-db r4-runit
 

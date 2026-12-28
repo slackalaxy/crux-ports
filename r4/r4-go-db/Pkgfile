@@ -1,6 +1,6 @@
 # Description: R-package GO.db
 # URL: https://bioconductor.org/packages/GO.db
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-annotationdbi
 # Optional: r4-dbi
 

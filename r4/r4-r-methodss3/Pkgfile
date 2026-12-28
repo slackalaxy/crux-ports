@@ -1,7 +1,7 @@
-# Description: R module R.methodsS3
+# Description: R-package R.methodsS3
 # URL: https://cran.r-project.org/web/packages/R.methodsS3
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r
+# Depends on: r 
 # Optional: r4-codetools
 
 name=r4-r-methodss3

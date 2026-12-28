@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YqlkHm+dcPE6fqBSWiNfoye4kCJLK87G2B+yP/uRQJ8JhzjRH+a0PpHSVdZefooIvVkDr8XekOYOw5wsl2QIww8=
-SHA256 (Pkgfile) = ae83339c5e8058ebec0ae8193bd45cf0a9d12327536f6bc01cb937f811feb3ad
+RWQFYeZQgQH/YruoRbUPfEc9u47DgB4H7k4k9PLcRl9sGPOmEzfFyc18eUmIR6RW4SJ6i8C1CyPVtj4SpssUmO2xDEE1HtRkYQA=
+SHA256 (Pkgfile) = 9fdcfb6ae351e0e32a5c2a12459b42bf1ba968f80ddd091dccd0f6a7328ef2a6
 SHA256 (.footprint) = e45287b737e47be61fde74d078736c30f05dd43de30cb98c7f88dbe477c6a0b6
 SHA256 (biocViews_1.82.0.tar.gz) = 2bbb8cb639a855bf0a433f0c4f594fe8e0c58d3543528aaed626f59b8552af47

@@ -1,4 +1,4 @@
-# Description: R module miniUI
+# Description: R-package miniUI
 # URL: https://cran.r-project.org/web/packages/miniUI
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-htmltools r4-shiny

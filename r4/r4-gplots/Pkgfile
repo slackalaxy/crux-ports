@@ -1,4 +1,4 @@
-# Description: R module gplots
+# Description: R-package gplots
 # URL: https://cran.r-project.org/web/packages/gplots
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-catools r4-gtools r4-kernsmooth

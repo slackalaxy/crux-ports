@@ -1,0 +1,4 @@
+SystemRequirements:
+A system with zoneinfo data (e.g.
+/usr/share/zoneinfo). On Windows the zoneinfo included with R
+is used.

@@ -1,4 +1,4 @@
-# Description: R module readr
+# Description: R-package readr
 # URL: https://cran.r-project.org/web/packages/readr
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-clipr r4-cpp11 r4-crayon r4-glue r4-hms r4-lifecycle r4-r6 r4-rlang r4-tibble r4-tzdb r4-vroom r4-withr

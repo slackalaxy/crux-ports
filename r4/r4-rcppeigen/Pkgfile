@@ -1,6 +1,6 @@
 # Description: R-package RcppEigen
 # URL: https://cran.r-project.org/web/packages/RcppEigen
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-rcpp
 # Optional: r4-inline r4-matrix r4-microbenchmark r4-pkgkitten r4-tinytest
 

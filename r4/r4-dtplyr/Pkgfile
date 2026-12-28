@@ -1,4 +1,4 @@
-# Description: R module dtplyr
+# Description: R-package dtplyr
 # URL: https://cran.r-project.org/web/packages/dtplyr
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-data-table r4-dplyr r4-glue r4-lifecycle r4-rlang r4-tibble r4-tidyselect r4-vctrs

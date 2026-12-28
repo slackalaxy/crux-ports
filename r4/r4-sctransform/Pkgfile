@@ -1,4 +1,4 @@
-# Description: R module sctransform
+# Description: R-package sctransform
 # URL: https://cran.r-project.org/web/packages/sctransform
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-dplyr r4-future r4-future-apply r4-ggplot2 r4-gridextra r4-magrittr r4-mass r4-matrix r4-matrixstats r4-parallelly r4-rcpp r4-rcpparmadillo r4-reshape2 r4-rlang

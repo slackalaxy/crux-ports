@@ -1,4 +1,4 @@
-# Description: R module collapsibleTree
+# Description: R-package collapsibleTree
 # URL: https://cran.r-project.org/web/packages/collapsibleTree
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-data-tree r4-htmlwidgets

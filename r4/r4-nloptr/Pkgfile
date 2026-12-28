@@ -1,8 +1,8 @@
-# Description: R module nloptr
+# Description: R-package nloptr
 # URL: https://cran.r-project.org/web/packages/nloptr
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r 
-# Optional: r4-covr r4-knitr r4-rmarkdown r4-tinytest
+# Depends on: r cmake 
+# Optional: nlopt r4-covr r4-knitr r4-rmarkdown r4-tinytest
 
 name=r4-nloptr
 version=2.2.1

@@ -1,6 +1,6 @@
 # Description: R-package KEGGgraph
 # URL: https://bioconductor.org/packages/KEGGgraph
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-graph r4-rcurl r4-rgraphviz r4-xml
 # Optional: r4-hgu133plus2-db r4-org-hs-eg-db r4-rbgl r4-rcolorbrewer r4-spia r4-testthat
 

@@ -1,4 +1,4 @@
-# Description: R module RcppML
+# Description: R-package RcppML
 # URL: https://cran.r-project.org/web/packages/RcppML
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-matrix r4-rcpp r4-rcppeigen

@@ -1,4 +1,4 @@
-# Description: R module phylobase
+# Description: R-package phylobase
 # URL: https://cran.r-project.org/web/packages/phylobase
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ade4 r4-ape r4-rcpp r4-rncl r4-rnexml

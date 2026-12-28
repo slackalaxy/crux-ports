@@ -1,4 +1,4 @@
-# Description: R module editData
+# Description: R-package editData
 # URL: https://cran.r-project.org/web/packages/editData
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-dplyr r4-dt r4-magrittr r4-miniui r4-openxlsx r4-rio r4-rstudioapi r4-shiny r4-shinywidgets r4-tibble

@@ -1,4 +1,4 @@
-# Description: R module statnet.common
+# Description: R-package statnet.common
 # URL: https://cran.r-project.org/web/packages/statnet.common
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-coda r4-matrix

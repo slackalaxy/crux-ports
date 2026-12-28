@@ -1,6 +1,6 @@
 # Description: R-package RcppArmadillo
 # URL: https://cran.r-project.org/web/packages/RcppArmadillo
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-rcpp
 # Optional: r4-matrix r4-pkgkitten r4-reticulate r4-slam r4-tinytest
 

@@ -1,4 +1,4 @@
-# Description: R module tidyverse
+# Description: R-package tidyverse
 # URL: https://cran.r-project.org/web/packages/tidyverse
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-broom r4-cli r4-conflicted r4-dbplyr r4-dplyr r4-dtplyr r4-forcats r4-ggplot2 r4-googledrive r4-googlesheets4 r4-haven r4-hms r4-httr r4-jsonlite r4-lubridate r4-magrittr r4-modelr r4-pillar r4-purrr r4-ragg r4-readr r4-readxl r4-reprex r4-rlang r4-rstudioapi r4-rvest r4-stringr r4-tibble r4-tidyr r4-xml2

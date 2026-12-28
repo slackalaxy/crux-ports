@@ -1,4 +1,4 @@
-# Description: R module ggsignif
+# Description: R-package ggsignif
 # URL: https://cran.r-project.org/web/packages/ggsignif
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ggplot2

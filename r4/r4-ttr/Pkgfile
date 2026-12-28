@@ -1,4 +1,4 @@
-# Description: R module TTR
+# Description: R-package TTR
 # URL: https://cran.r-project.org/web/packages/TTR
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-curl r4-xts r4-zoo

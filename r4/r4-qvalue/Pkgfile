@@ -1,6 +1,6 @@
 # Description: R-package qvalue
 # URL: https://bioconductor.org/packages/qvalue
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ggplot2 r4-reshape2
 # Optional: r4-knitr
 

@@ -1,0 +1,3 @@
+SystemRequirements:
+fontconfig or zlib (only needed for platforms other
+than modern macOS and Windows)

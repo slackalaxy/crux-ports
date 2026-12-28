@@ -1,6 +1,6 @@
 # Description: R-package conflicted
 # URL: https://cran.r-project.org/web/packages/conflicted
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-memoise r4-rlang
 # Optional: r4-callr r4-covr r4-dplyr r4-matrix r4-pkgload r4-testthat
 

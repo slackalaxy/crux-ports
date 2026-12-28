@@ -1,4 +1,4 @@
-# Description: R module promises
+# Description: R-package promises
 # URL: https://cran.r-project.org/web/packages/promises
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-fastmap r4-later r4-lifecycle r4-magrittr r4-otel r4-r6 r4-rlang

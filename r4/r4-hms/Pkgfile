@@ -1,4 +1,4 @@
-# Description: R module hms
+# Description: R-package hms
 # URL: https://cran.r-project.org/web/packages/hms
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-lifecycle r4-pkgconfig r4-rlang r4-vctrs

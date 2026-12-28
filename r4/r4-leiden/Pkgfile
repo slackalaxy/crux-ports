@@ -1,4 +1,4 @@
-# Description: R module leiden
+# Description: R-package leiden
 # URL: https://cran.r-project.org/web/packages/leiden
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-igraph r4-matrix r4-reticulate

@@ -1,4 +1,4 @@
-# Description: R module microbenchmark
+# Description: R-package microbenchmark
 # URL: https://cran.r-project.org/web/packages/microbenchmark
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r 

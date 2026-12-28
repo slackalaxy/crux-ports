@@ -1,6 +1,6 @@
 # Description: R-package future
 # URL: https://cran.r-project.org/web/packages/future
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-globals r4-listenv r4-parallelly
 # Optional: r4-digest r4-markdown r4-r-rsp r4-rhpcblasctl
 

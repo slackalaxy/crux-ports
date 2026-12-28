@@ -1,4 +1,4 @@
-# Description: R module pkgbuild
+# Description: R-package pkgbuild
 # URL: https://cran.r-project.org/web/packages/pkgbuild
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-callr r4-cli r4-desc r4-processx r4-r6

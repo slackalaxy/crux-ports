@@ -1,6 +1,6 @@
 # Description: R-package treelayout
 # URL: https://cran.r-project.org/web/packages/treelayout
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ape r4-dplyr r4-rcpp r4-rlang r4-tibble r4-tidytree
 # Optional: r4-igraph r4-testthat
 

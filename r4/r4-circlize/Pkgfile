@@ -1,4 +1,4 @@
-# Description: R module circlize
+# Description: R-package circlize
 # URL: https://cran.r-project.org/web/packages/circlize
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-colorspace r4-globaloptions r4-shape

@@ -1,4 +1,4 @@
-# Description: R module DiagrammeR
+# Description: R-package DiagrammeR
 # URL: https://cran.r-project.org/web/packages/DiagrammeR
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-dplyr r4-glue r4-htmltools r4-htmlwidgets r4-igraph r4-magrittr r4-purrr r4-rcolorbrewer r4-readr r4-rlang r4-rstudioapi r4-scales r4-stringr r4-tibble r4-tidyr r4-viridislite r4-visnetwork

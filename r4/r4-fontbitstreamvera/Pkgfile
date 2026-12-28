@@ -1,7 +1,7 @@
-# Description: R module fontBitstreamVera
+# Description: R-package fontBitstreamVera
 # URL: https://cran.r-project.org/web/packages/fontBitstreamVera
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r
+# Depends on: r 
 # Optional: 
 
 name=r4-fontbitstreamvera

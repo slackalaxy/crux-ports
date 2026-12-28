@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yqq7tETmPkuoPK2Dudx8sDXT9yRngekkIkaJbAff4sq5Bphw/N4lVQTjcx+eKgv8hYi76oftAirVNNwNAgf+dQo=
-SHA256 (Pkgfile) = fb29ab88a46a1a77edfe86e88192996bbdbdf1256c3e7c68e00a48eb2f2ccfa0
+RWQFYeZQgQH/YrRWQn2xTFJ715r8vUsZJLH5Px35Kw8C/iRtz3eJnWNvGtHB8pw9ou9JqjRS9+igvBDhUdlr/L4cdswRIZ+iYQE=
+SHA256 (Pkgfile) = b876e52d5028cb40456ec3ff9b5a2994946f2b03b905244059d2f864844e60a9
 SHA256 (.footprint) = a821eda06f9cc51bb5f668236e9ad3110dbbb5c416bc041acc5a6bbcce8d830c
 SHA256 (SingleCellExperiment_1.36.0.tar.gz) = bfc275891ef45ab8185e0a9e63994470a7119336d9e0cc4836a292b7f187ad54

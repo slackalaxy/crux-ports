@@ -1,4 +1,4 @@
-# Description: R module moonBook
+# Description: R-package moonBook
 # URL: https://cran.r-project.org/web/packages/moonBook
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-crayon r4-magrittr r4-nortest r4-sjmisc r4-stringr r4-survival

@@ -1,6 +1,6 @@
 # Description: R-package org.Hs.eg.db
 # URL: https://bioconductor.org/packages/org.Hs.eg.db
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-annotationdbi
 # Optional: r4-annotate r4-dbi r4-runit
 

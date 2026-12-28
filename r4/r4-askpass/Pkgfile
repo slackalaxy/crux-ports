@@ -1,4 +1,4 @@
-# Description: R module askpass
+# Description: R-package askpass
 # URL: https://cran.r-project.org/web/packages/askpass
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-sys

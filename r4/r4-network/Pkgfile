@@ -1,4 +1,4 @@
-# Description: R module network
+# Description: R-package network
 # URL: https://cran.r-project.org/web/packages/network
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-magrittr r4-statnet-common r4-tibble

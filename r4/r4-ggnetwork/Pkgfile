@@ -1,4 +1,4 @@
-# Description: R module ggnetwork
+# Description: R-package ggnetwork
 # URL: https://cran.r-project.org/web/packages/ggnetwork
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ggplot2 r4-ggrepel r4-igraph r4-network r4-sna

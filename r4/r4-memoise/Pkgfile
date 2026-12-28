@@ -1,4 +1,4 @@
-# Description: R module memoise
+# Description: R-package memoise
 # URL: https://cran.r-project.org/web/packages/memoise
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cachem r4-rlang

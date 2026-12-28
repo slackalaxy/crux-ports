@@ -1,4 +1,4 @@
-# Description: R module config
+# Description: R-package config
 # URL: https://cran.r-project.org/web/packages/config
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-yaml

@@ -1,4 +1,4 @@
-# Description: R module lazyeval
+# Description: R-package lazyeval
 # URL: https://cran.r-project.org/web/packages/lazyeval
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-rlang

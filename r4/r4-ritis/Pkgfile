@@ -1,4 +1,4 @@
-# Description: R module ritis
+# Description: R-package ritis
 # URL: https://cran.r-project.org/web/packages/ritis
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-crul r4-data-table r4-jsonlite r4-solrium r4-tibble

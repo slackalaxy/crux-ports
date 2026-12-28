@@ -1,6 +1,6 @@
 # Description: R-package MatrixGenerics
 # URL: https://bioconductor.org/packages/MatrixGenerics
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-matrixstats
 # Optional: r4-delayedarray r4-delayedmatrixstats r4-matrix r4-sparsearray r4-sparsematrixstats r4-summarizedexperiment r4-testthat
 

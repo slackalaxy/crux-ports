@@ -1,4 +1,4 @@
-# Description: R module ggraph
+# Description: R-package ggraph
 # URL: https://cran.r-project.org/web/packages/ggraph
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-cpp11 r4-dplyr r4-ggforce r4-ggplot2 r4-ggrepel r4-graphlayouts r4-igraph r4-lifecycle r4-mass r4-memoise r4-rlang r4-scales r4-tidygraph r4-vctrs r4-viridis r4-withr

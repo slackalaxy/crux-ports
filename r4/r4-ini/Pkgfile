@@ -1,7 +1,7 @@
-# Description: R module ini
+# Description: R-package ini
 # URL: https://cran.r-project.org/web/packages/ini
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r
+# Depends on: r 
 # Optional: r4-testthat
 
 name=r4-ini

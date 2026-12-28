@@ -1,4 +1,4 @@
-# Description: R module htmltools
+# Description: R-package htmltools
 # URL: https://cran.r-project.org/web/packages/htmltools
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-base64enc r4-digest r4-fastmap r4-rlang

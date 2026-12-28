@@ -1,4 +1,4 @@
-# Description: R module ids
+# Description: R-package ids
 # URL: https://cran.r-project.org/web/packages/ids
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-openssl r4-uuid

@@ -1,4 +1,4 @@
-# Description: R module Rdpack
+# Description: R-package Rdpack
 # URL: https://cran.r-project.org/web/packages/Rdpack
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-rbibutils

@@ -1,0 +1,5 @@
+SystemRequirements:
+On a Unix-alike, one of the C functions
+mach_absolute_time (macOS), clock_gettime or gethrtime. If none
+of these is found, the obsolescent POSIX function gettimeofday
+will be tried.

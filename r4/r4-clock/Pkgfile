@@ -1,4 +1,4 @@
-# Description: R module clock
+# Description: R-package clock
 # URL: https://cran.r-project.org/web/packages/clock
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-cpp11 r4-lifecycle r4-rlang r4-tzdb r4-vctrs

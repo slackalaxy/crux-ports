@@ -1,6 +1,6 @@
 # Description: R-package ragg
 # URL: https://cran.r-project.org/web/packages/ragg
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r freetype libjpeg-turbo libpng libtiff libwebp r4-systemfonts r4-textshaping
 # Optional: r4-covr r4-testthat
 

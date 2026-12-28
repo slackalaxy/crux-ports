@@ -1,6 +1,6 @@
 # Description: R-package shadowtext
 # URL: https://cran.r-project.org/web/packages/shadowtext
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ggiraph r4-ggplot2 r4-rlang r4-s7 r4-scales
 # Optional: r4-knitr r4-png r4-quarto r4-rmarkdown r4-testthat
 

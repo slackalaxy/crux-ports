@@ -1,4 +1,4 @@
-# Description: R module progress
+# Description: R-package progress
 # URL: https://cran.r-project.org/web/packages/progress
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-crayon r4-hms r4-prettyunits r4-r6

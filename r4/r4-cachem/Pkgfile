@@ -1,4 +1,4 @@
-# Description: R module cachem
+# Description: R-package cachem
 # URL: https://cran.r-project.org/web/packages/cachem
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-fastmap r4-rlang

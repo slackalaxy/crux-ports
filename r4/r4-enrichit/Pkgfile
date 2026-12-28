@@ -1,6 +1,6 @@
 # Description: R-package enrichit
 # URL: https://cran.r-project.org/web/packages/enrichit
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-matrix r4-rcpp r4-rcppeigen r4-rlang r4-s4vectors r4-summarizedexperiment r4-yulab-utils
 # Optional: r4-annotationdbi r4-biasedurn r4-clusterprofiler r4-deseq2 r4-dose r4-fgsea r4-gson r4-jsonlite r4-qvalue r4-testthat
 

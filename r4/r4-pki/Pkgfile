@@ -1,7 +1,7 @@
-# Description: R module PKI
+# Description: R-package PKI
 # URL: https://cran.r-project.org/web/packages/PKI
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r r4-base64enc
+# Depends on: r openssl r4-base64enc
 # Optional: 
 
 name=r4-pki

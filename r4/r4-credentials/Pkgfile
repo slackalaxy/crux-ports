@@ -1,7 +1,7 @@
-# Description: R module credentials
+# Description: R-package credentials
 # URL: https://cran.r-project.org/web/packages/credentials
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r r4-askpass r4-curl r4-jsonlite r4-openssl r4-sys
+# Depends on: r git r4-askpass r4-curl r4-jsonlite r4-openssl r4-sys
 # Optional: r4-knitr r4-rmarkdown r4-testthat
 
 name=r4-credentials

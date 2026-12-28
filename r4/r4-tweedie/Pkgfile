@@ -1,6 +1,6 @@
 # Description: R-package tweedie
 # URL: https://cran.r-project.org/web/packages/tweedie
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-lifecycle r4-statmod
 # Optional: r4-glm2 r4-knitr r4-rmarkdown r4-testthat
 

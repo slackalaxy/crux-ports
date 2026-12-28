@@ -1,8 +1,8 @@
-# Description: R module WikipediR
+# Description: R-package WikipediR
 # URL: https://cran.r-project.org/web/packages/WikipediR
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-httr r4-jsonlite r4-magrittr
-# Optional: r4-knitr r4-testthat r4-wikidatar
+# Optional: r4-knitr r4-testthat
 
 name=r4-wikipedir
 version=1.7.1

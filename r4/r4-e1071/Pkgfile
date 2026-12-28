@@ -1,4 +1,4 @@
-# Description: R module e1071
+# Description: R-package e1071
 # URL: https://cran.r-project.org/web/packages/e1071
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-class r4-proxy

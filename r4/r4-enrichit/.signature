@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YpwoaD3v9rSPaaAkBKAprttOn+SqyT45xuWWSxoiuXYx/lDukylPjHYXHeSVlTSWrzLfFHsfaZ/z5kwSfJMzrAA=
-SHA256 (Pkgfile) = 6d2da9d130be65c47843e73fba57ad479991b86e8a9631aa89c16b5847f252ca
+RWQFYeZQgQH/YgMcg1cXeO9uvRaMVKKwtMuVoAXXa0eommHNYKrMTzS1IxwvO8TzhfLJ/yfmOmRZn+VJ5woHj8KGCmene82guwY=
+SHA256 (Pkgfile) = 4ea341f5dbd5f2673402931d0b18e23f030b164b4b031006b655a4cb875c983e
 SHA256 (.footprint) = 61577165dc907896cf6198e90d4d0aee8d86cf01441b7a7f314a874709a5d155
 SHA256 (enrichit_0.2.8.tar.gz) = b32cdfba2a0a7b203b4ee89226a832c65d4194e277bfec9670eb55d4114a8373

@@ -1,4 +1,4 @@
-# Description: R module car
+# Description: R-package car
 # URL: https://cran.r-project.org/web/packages/car
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-abind r4-cardata r4-formula r4-lme4 r4-mass r4-mgcv r4-nlme r4-nnet r4-pbkrtest r4-quantreg r4-scales

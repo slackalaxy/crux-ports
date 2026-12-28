@@ -1,7 +1,7 @@
 # Description: R-package RCurl
 # URL: https://cran.r-project.org/web/packages/RCurl
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r r4-bitops
+# Depends on: r curl make r4-bitops
 # Optional: r4-xml
 
 name=r4-rcurl

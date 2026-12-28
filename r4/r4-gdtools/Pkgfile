@@ -1,6 +1,6 @@
 # Description: R-package gdtools
 # URL: https://cran.r-project.org/web/packages/gdtools
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r freetype r4-cli r4-fontquiver r4-htmltools r4-rcpp r4-systemfonts
 # Optional: r4-curl r4-gfonts r4-testthat
 

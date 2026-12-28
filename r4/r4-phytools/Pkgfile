@@ -1,4 +1,4 @@
-# Description: R module phytools
+# Description: R-package phytools
 # URL: https://cran.r-project.org/web/packages/phytools
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ape r4-clustergeneration r4-coda r4-combinat r4-deoptim r4-doparallel r4-expm r4-foreach r4-maps r4-mass r4-mnormt r4-nlme r4-numderiv r4-optimparallel r4-phangorn r4-scatterplot3d

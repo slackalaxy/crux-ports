@@ -1,6 +1,6 @@
 # Description: R-package SingleCellExperiment
 # URL: https://bioconductor.org/packages/SingleCellExperiment
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-biocgenerics r4-delayedarray r4-genomicranges r4-s4vectors r4-summarizedexperiment
 # Optional: r4-biocstyle r4-knitr r4-matrix r4-rmarkdown r4-rtsne r4-scrnaseq r4-testthat
 

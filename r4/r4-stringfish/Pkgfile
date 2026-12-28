@@ -1,7 +1,7 @@
 # Description: R-package stringfish
 # URL: https://cran.r-project.org/web/packages/stringfish
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r r4-rcpp r4-rcppparallel
+# Depends on: r make r4-rcpp r4-rcppparallel
 # Optional: r4-knitr r4-rmarkdown
 
 name=r4-stringfish

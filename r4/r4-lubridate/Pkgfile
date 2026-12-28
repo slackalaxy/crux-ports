@@ -1,4 +1,4 @@
-# Description: R module lubridate
+# Description: R-package lubridate
 # URL: https://cran.r-project.org/web/packages/lubridate
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-generics r4-timechange

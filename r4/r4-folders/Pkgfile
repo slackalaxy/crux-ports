@@ -1,4 +1,4 @@
-# Description: R module folders
+# Description: R-package folders
 # URL: https://cran.r-project.org/web/packages/folders
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-config r4-here r4-yaml

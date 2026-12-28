@@ -1,6 +1,6 @@
 # Description: R-package TSP
 # URL: https://cran.r-project.org/web/packages/TSP
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-foreach
 # Optional: r4-doparallel r4-maps r4-testthat
 

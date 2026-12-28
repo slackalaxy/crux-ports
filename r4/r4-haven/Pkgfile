@@ -1,6 +1,6 @@
 # Description: R-package haven
 # URL: https://cran.r-project.org/web/packages/haven
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r make zlib r4-cli r4-cpp11 r4-forcats r4-hms r4-lifecycle r4-rlang r4-s7 r4-tibble r4-tidyselect r4-vctrs
 # Optional: r4-covr r4-fs r4-knitr r4-pillar r4-rmarkdown r4-testthat r4-utf8 r4-withr
 

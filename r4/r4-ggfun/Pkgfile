@@ -1,6 +1,6 @@
 # Description: R-package ggfun
 # URL: https://cran.r-project.org/web/packages/ggfun
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-dplyr r4-ggplot2 r4-rlang r4-scales r4-yulab-utils
 # Optional: r4-ggnewscale r4-ggplotify r4-knitr r4-pkgload r4-quarto r4-testthat r4-tidyr
 

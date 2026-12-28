@@ -1,4 +1,4 @@
-# Description: R module crul
+# Description: R-package crul
 # URL: https://cran.r-project.org/web/packages/crul
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-curl r4-httpcode r4-jsonlite r4-lifecycle r4-mime r4-r6 r4-rlang r4-urltools

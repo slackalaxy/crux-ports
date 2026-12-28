@@ -1,4 +1,4 @@
-# Description: R module htmlTable
+# Description: R-package htmlTable
 # URL: https://cran.r-project.org/web/packages/htmlTable
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-checkmate r4-htmltools r4-htmlwidgets r4-knitr r4-magrittr r4-rstudioapi r4-stringr

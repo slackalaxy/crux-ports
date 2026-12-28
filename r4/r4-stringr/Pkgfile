@@ -1,4 +1,4 @@
-# Description: R module stringr
+# Description: R-package stringr
 # URL: https://cran.r-project.org/web/packages/stringr
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-glue r4-lifecycle r4-magrittr r4-rlang r4-stringi r4-vctrs

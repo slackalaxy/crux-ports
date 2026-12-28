@@ -1,4 +1,4 @@
-# Description: R module mlrMBO
+# Description: R-package mlrMBO
 # URL: https://cran.r-project.org/web/packages/mlrMBO
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-backports r4-bbmisc r4-checkmate r4-data-table r4-lhs r4-mlr r4-parallelmap r4-paramhelpers r4-smoof

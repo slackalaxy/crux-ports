@@ -1,6 +1,6 @@
 # Description: R-package Rsamtools
 # URL: https://bioconductor.org/packages/Rsamtools
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r make r4-biocgenerics r4-biocparallel r4-biostrings r4-bitops r4-genomicranges r4-iranges r4-rhtslib r4-s4vectors r4-seqinfo r4-xvector
 # Optional: r4-biocstyle r4-bsgenome-hsapiens-ucsc-hg19 r4-genomicalignments r4-genomicfeatures r4-knitr r4-rnaseqdata-hnrnpc-bam-chr14 r4-runit r4-shortread r4-txdb-dmelanogaster-ucsc-dm3-ensgene r4-txdb-hsapiens-ucsc-hg18-knowngene r4-variantannotation
 

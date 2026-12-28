@@ -1,7 +1,7 @@
 # Description: R-package XML
 # URL: https://cran.r-project.org/web/packages/XML
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: gcc-fortran icu libdeflate libxml2 r 
+# Depends on: r libxml2 
 # Optional: r4-bitops r4-rcurl
 
 name=r4-xml

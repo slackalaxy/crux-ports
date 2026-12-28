@@ -1,4 +1,4 @@
-# Description: R module gnumeric
+# Description: R-package gnumeric
 # URL: https://cran.r-project.org/web/packages/gnumeric
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-xml

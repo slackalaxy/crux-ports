@@ -1,6 +1,6 @@
 # Description: R-package openssl
 # URL: https://cran.r-project.org/web/packages/openssl
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r openssl r4-askpass
 # Optional: r4-curl r4-digest r4-jose r4-jsonlite r4-knitr r4-rmarkdown r4-sodium r4-testthat
 

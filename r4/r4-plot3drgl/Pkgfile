@@ -1,4 +1,4 @@
-# Description: R module plot3Drgl
+# Description: R-package plot3Drgl
 # URL: https://cran.r-project.org/web/packages/plot3Drgl
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-plot3d r4-rgl

@@ -1,7 +1,7 @@
-# Description: R module SnowballC
+# Description: R-package SnowballC
 # URL: https://cran.r-project.org/web/packages/SnowballC
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: gcc-fortran r
+# Depends on: r 
 # Optional: 
 
 name=r4-snowballc

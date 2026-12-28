@@ -1,4 +1,4 @@
-# Description: R module shinyhelper
+# Description: R-package shinyhelper
 # URL: https://cran.r-project.org/web/packages/shinyhelper
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-markdown r4-shiny

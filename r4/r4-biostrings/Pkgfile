@@ -1,6 +1,6 @@
 # Description: R-package Biostrings
 # URL: https://bioconductor.org/packages/Biostrings
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-biocgenerics r4-crayon r4-iranges r4-s4vectors r4-seqinfo r4-xvector
 # Optional: r4-affy r4-affydata r4-biocstyle r4-bsgenome r4-bsgenome-celegans-ucsc-ce2 r4-bsgenome-dmelanogaster-ucsc-dm3 r4-bsgenome-hsapiens-ucsc-hg18 r4-covr r4-drosophila2probe r4-genomicfeatures r4-hgu133aprobe r4-hgu95av2cdf r4-hgu95av2probe r4-knitr r4-multiplealignment r4-pwalign r4-runit r4-testthat
 

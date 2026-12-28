@@ -1,4 +1,4 @@
-# Description: R module futile.logger
+# Description: R-package futile.logger
 # URL: https://cran.r-project.org/web/packages/futile.logger
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-futile-options r4-lambda-r

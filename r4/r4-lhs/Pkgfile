@@ -1,4 +1,4 @@
-# Description: R module lhs
+# Description: R-package lhs
 # URL: https://cran.r-project.org/web/packages/lhs
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-rcpp

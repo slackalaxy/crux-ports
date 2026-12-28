@@ -15,7 +15,7 @@ build() {
 	cd torch
 	mkdir -p $PKG/usr/lib/R/library
 	R CMD INSTALL . -l $PKG/usr/lib/R/library
-	
+
 	# The code below will automatically fetch and install libtorch and lantern at build time.
 	# Bake libtorch + lantern into the package itself at build time,
 	# so end users never hit the runtime download/permission issue.

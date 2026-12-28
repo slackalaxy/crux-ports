@@ -1,4 +1,4 @@
-# Description: R module jquerylib
+# Description: R-package jquerylib
 # URL: https://cran.r-project.org/web/packages/jquerylib
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-htmltools

@@ -1,4 +1,4 @@
-# Description: R module tsna
+# Description: R-package tsna
 # URL: https://cran.r-project.org/web/packages/tsna
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-network r4-networkdynamic r4-statnet-common

@@ -1,6 +1,6 @@
 # Description: R-package XVector
 # URL: https://bioconductor.org/packages/XVector
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-biocgenerics r4-iranges r4-s4vectors
 # Optional: r4-biostrings r4-drosophila2probe r4-runit
 

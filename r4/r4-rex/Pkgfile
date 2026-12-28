@@ -1,4 +1,4 @@
-# Description: R module rex
+# Description: R-package rex
 # URL: https://cran.r-project.org/web/packages/rex
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-withr

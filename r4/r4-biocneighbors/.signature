@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yjl0gcCTnjSsVqyDARPuqwqdSHJ3qxWcYg9y+7M2Bx7daWa5asIIfvxHWIkphtSfTGS4MB94FNHo5JzhmirObwc=
-SHA256 (Pkgfile) = 841569000823b533d633c93a772be7090d5a85396ac12b9426ae4ac439db9350
+RWQFYeZQgQH/Yt/IxLBg0DHV7w2V9xsfdVfhzJyt+dYEzQQ1TsPnH60ZvOJseNvhaQGC4zU/zt/XYq/IHeUwd3GvO1ItSghCIgc=
+SHA256 (Pkgfile) = 4750af3d84668da8a03a8a4a6df8a268e385398fdbc16f763b3ca7cdbd9e0bdc
 SHA256 (.footprint) = 943394f6c021c54053d4ec277f1e65de6436a44f05e714f2dbbc533c6b131c75
 SHA256 (BiocNeighbors_2.8.0.tar.gz) = e8b050479d0c2ab95e94045a90ff87ff85cc339dc85fcc7406419da72215bc3d

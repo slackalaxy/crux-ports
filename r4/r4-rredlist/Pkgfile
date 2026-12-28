@@ -1,4 +1,4 @@
-# Description: R module rredlist
+# Description: R-package rredlist
 # URL: https://cran.r-project.org/web/packages/rredlist
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-crul r4-curl r4-jsonlite r4-lifecycle r4-rlang

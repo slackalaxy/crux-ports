@@ -1,7 +1,7 @@
 # Description: R-package devEMF
 # URL: https://cran.r-project.org/web/packages/devEMF
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r 
+# Depends on: r fontconfig zlib 
 # Optional: 
 
 name=r4-devemf

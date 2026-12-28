@@ -1,4 +1,4 @@
-# Description: R module gridtext
+# Description: R-package gridtext
 # URL: https://cran.r-project.org/web/packages/gridtext
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-curl r4-jpeg r4-markdown r4-png r4-rcpp r4-rlang r4-stringr r4-xml2

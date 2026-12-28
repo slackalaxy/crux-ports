@@ -1,6 +1,6 @@
 # Description: R-package systemfonts
 # URL: https://cran.r-project.org/web/packages/systemfonts
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r fontconfig freetype r4-base64enc r4-cpp11 r4-jsonlite r4-lifecycle
 # Optional: r4-covr r4-farver r4-ggplot2 r4-knitr r4-ragg r4-rmarkdown r4-svglite r4-testthat r4-withr
 

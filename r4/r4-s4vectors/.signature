@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/Yn2BXLszwbhk8YICoa7xID9ohJs+UBGyYe4j9RXCRmoyE8sXqAgOPQAo3eUUBMSCrDG/1XA059rgNhhhKZ1vCQA=
-SHA256 (Pkgfile) = 898bd55b00168c19efe92cfc836fbaa5fe8e27a7075f3f76ac50be0e4d60053a
+RWQFYeZQgQH/YudD07qru/l8AETTs0rS1NtfhDEfnw7HltOz5Ft2kuUNRm37iceyCdovkI8oQdRzbvALkcb82UViCtvG4eoiUws=
+SHA256 (Pkgfile) = 60798e8087ab70cdf97c8e3e5fd8996477e6a4940674013578124593f316c676
 SHA256 (.footprint) = b99a542d91b4b1c467d3bb2f8f6a735ff3e569b6834a60fc8c6c1e773a0415fc
 SHA256 (S4Vectors_0.52.2.tar.gz) = 1a7ce6f7a7c0298d10647daff1df335d3c267f55d533342a73bfc65d6fcc4aa3

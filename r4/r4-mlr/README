@@ -1,0 +1,5 @@
+SystemRequirements:
+gdal (optional), geos (optional), proj (optional),
+udunits (optional), gsl (optional), gmp (optional), glu
+(optional), jags (optional), mpfr (optional), openmpi
+(optional)

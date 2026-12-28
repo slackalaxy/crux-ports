@@ -1,4 +1,4 @@
-# Description: R module solrium
+# Description: R-package solrium
 # URL: https://cran.r-project.org/web/packages/solrium
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-crul r4-dplyr r4-jsonlite r4-plyr r4-r6 r4-tibble r4-xml2

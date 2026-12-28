@@ -1,4 +1,4 @@
-# Description: R module pheatmap
+# Description: R-package pheatmap
 # URL: https://cran.r-project.org/web/packages/pheatmap
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-gtable r4-rcolorbrewer r4-scales

@@ -1,4 +1,4 @@
-# Description: R module ggnewscale
+# Description: R-package ggnewscale
 # URL: https://cran.r-project.org/web/packages/ggnewscale
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ggplot2

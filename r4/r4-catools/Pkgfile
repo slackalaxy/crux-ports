@@ -1,6 +1,6 @@
 # Description: R-package caTools
 # URL: https://cran.r-project.org/web/packages/caTools
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-bitops
 # Optional: r4-mass r4-rpart
 

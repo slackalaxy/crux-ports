@@ -1,4 +1,4 @@
-# Description: R module isoband
+# Description: R-package isoband
 # URL: https://cran.r-project.org/web/packages/isoband
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-cli r4-cpp11 r4-rlang

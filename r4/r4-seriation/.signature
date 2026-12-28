@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/r4.pub
-RWQFYeZQgQH/YnO7owlB0zYoeVPEu+O3BOqMYjXZ9Woh9a4qMap/JUhgJxOtDmaffVcXYjAY4l73QlhVVCN4ciB7KDhNgWWrFwE=
-SHA256 (Pkgfile) = 69c7109869988e666d022cbdfda2eeacf1589f153e8ed98744895ed27c1f8f30
+RWQFYeZQgQH/YhLzMwu88qg7nbvJ6XlJCdj0RpsdCP+8YbzTXOza0yPC2yTS8oLP/vdfLlEB9EskqyLD61wMvl6z+2E/6PTLAAg=
+SHA256 (Pkgfile) = e8b65fc8f4f4c05e7a132406feb742fa889b9da962d1467ae2074af88d5589d3
 SHA256 (.footprint) = 4b53880f750ceab5e56179cf2b5012547789ad43098b926a294be600b347c0d6
 SHA256 (seriation_1.6.1.tar.gz) = ab0ba292e73f8e0327f238d5d5d15e4120b16de8ce536f4fb58fbed0902afc40

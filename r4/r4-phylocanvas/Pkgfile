@@ -1,4 +1,4 @@
-# Description: R module phylocanvas
+# Description: R-package phylocanvas
 # URL: https://cran.r-project.org/web/packages/phylocanvas
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-ape r4-htmlwidgets r4-phylobase

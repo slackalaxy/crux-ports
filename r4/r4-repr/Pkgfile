@@ -1,4 +1,4 @@
-# Description: R module repr
+# Description: R-package repr
 # URL: https://cran.r-project.org/web/packages/repr
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-base64enc r4-htmltools r4-jsonlite r4-pillar

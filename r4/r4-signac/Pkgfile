@@ -1,4 +1,4 @@
-# Description: R module Signac
+# Description: R-package Signac
 # URL: https://cran.r-project.org/web/packages/Signac
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-biocgenerics r4-data-table r4-dplyr r4-fastmatch r4-future r4-future-apply r4-genomeinfodb r4-genomicranges r4-ggplot2 r4-iranges r4-lifecycle r4-matrix r4-patchwork r4-pbapply r4-rcpp r4-rcpproll r4-rlang r4-rsamtools r4-rspectra r4-s4vectors r4-scales r4-seuratobject r4-sparsematrixstats r4-stringi r4-tidyr r4-tidyselect r4-vctrs

@@ -1,6 +1,6 @@
 # Description: R-package BiocStyle
 # URL: https://bioconductor.org/packages/BiocStyle
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-biocmanager r4-bookdown r4-knitr r4-rmarkdown r4-yaml
 # Optional: r4-biocgenerics r4-htmltools r4-runit
 

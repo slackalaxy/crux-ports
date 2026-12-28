@@ -1,4 +1,4 @@
-# Description: R module GenomeInfoDbData
+# Description: R-package GenomeInfoDbData
 # URL: https://bioconductor.org/packages/GenomeInfoDbData
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r 
@@ -7,7 +7,7 @@
 name=r4-genomeinfodbdata
 version=1.2.15
 release=1
-source=(https://bioconductor.org/packages/3.22/data/annotation/src/contrib/GenomeInfoDbData_${version}.tar.gz)
+source=(https://bioconductor.org/packages/3.24/data/annotation/src/contrib/GenomeInfoDbData_${version}.tar.gz)
 
 build() {
 	cd GenomeInfoDbData

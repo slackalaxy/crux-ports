@@ -1,4 +1,4 @@
-# Description: R module worrms
+# Description: R-package worrms
 # URL: https://cran.r-project.org/web/packages/worrms
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-crul r4-data-table r4-jsonlite r4-tibble

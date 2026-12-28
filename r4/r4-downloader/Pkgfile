@@ -1,4 +1,4 @@
-# Description: R module downloader
+# Description: R-package downloader
 # URL: https://cran.r-project.org/web/packages/downloader
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-digest

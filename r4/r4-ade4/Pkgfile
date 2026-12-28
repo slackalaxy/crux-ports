@@ -1,4 +1,4 @@
-# Description: R module ade4
+# Description: R-package ade4
 # URL: https://cran.r-project.org/web/packages/ade4
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-mass r4-pixmap r4-rcpp r4-rcpparmadillo r4-sp

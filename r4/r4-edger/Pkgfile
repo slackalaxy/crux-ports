@@ -1,6 +1,6 @@
 # Description: R-package edgeR
 # URL: https://bioconductor.org/packages/edgeR
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-limma
 # Optional: r4-annotationdbi r4-biobase r4-biocstyle r4-jsonlite r4-knitr r4-matrix r4-nanoparquet r4-org-hs-eg-db r4-readr r4-rhdf5 r4-s4vectors r4-seuratobject r4-summarizedexperiment
 

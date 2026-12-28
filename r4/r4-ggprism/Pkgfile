@@ -1,4 +1,4 @@
-# Description: R module ggprism
+# Description: R-package ggprism
 # URL: https://cran.r-project.org/web/packages/ggprism
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-digest r4-ggplot2 r4-glue r4-gtable r4-rlang r4-scales r4-tibble

@@ -1,6 +1,6 @@
 # Description: R-package RcppParallel
 # URL: https://cran.r-project.org/web/packages/RcppParallel
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r cmake 
 # Optional: r4-knitr r4-rcpp r4-rmarkdown
 

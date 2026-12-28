@@ -1,6 +1,6 @@
 # Description: R-package bluster
 # URL: https://bioconductor.org/packages/bluster
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-assorthead r4-biocneighbors r4-biocparallel r4-cluster r4-igraph r4-matrix r4-rcpp r4-s4vectors
 # Optional: r4-apcluster r4-biocstyle r4-dirichletmultinomial r4-dynamictreecut r4-fastcluster r4-knitr r4-kohonen r4-mbkmeans r4-pheatmap r4-rmarkdown r4-scater r4-scrapper r4-scrnaseq r4-testthat r4-vegan r4-viridis
 

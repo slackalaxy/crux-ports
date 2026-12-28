@@ -1,4 +1,4 @@
-# Description: R module dqrng
+# Description: R-package dqrng
 # URL: https://cran.r-project.org/web/packages/dqrng
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-bh r4-rcpp r4-sitmo

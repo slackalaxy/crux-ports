@@ -1,4 +1,4 @@
-# Description: R module R.cache
+# Description: R-package R.cache
 # URL: https://cran.r-project.org/web/packages/R.cache
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-digest r4-r-methodss3 r4-r-oo r4-r-utils

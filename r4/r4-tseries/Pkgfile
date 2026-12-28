@@ -1,6 +1,6 @@
 # Description: R-package tseries
 # URL: https://cran.r-project.org/web/packages/tseries
-# Maintainer: Petar Petrov, slackalaxy@gmail.com
+# Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-quadprog r4-quantmod r4-zoo
 # Optional: 
 

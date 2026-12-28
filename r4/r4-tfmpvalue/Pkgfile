@@ -1,4 +1,4 @@
-# Description: R module TFMPvalue
+# Description: R-package TFMPvalue
 # URL: https://cran.r-project.org/web/packages/TFMPvalue
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-rcpp

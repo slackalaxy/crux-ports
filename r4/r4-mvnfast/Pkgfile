@@ -1,4 +1,4 @@
-# Description: R module mvnfast
+# Description: R-package mvnfast
 # URL: https://cran.r-project.org/web/packages/mvnfast
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-bh r4-rcpp r4-rcpparmadillo

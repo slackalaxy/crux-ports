@@ -1,4 +1,4 @@
-# Description: R module networkDynamic
+# Description: R-package networkDynamic
 # URL: https://cran.r-project.org/web/packages/networkDynamic
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-network r4-networklite r4-statnet-common

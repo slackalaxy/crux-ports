@@ -1,4 +1,4 @@
-# Description: R module plot3D
+# Description: R-package plot3D
 # URL: https://cran.r-project.org/web/packages/plot3D
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-misc3d

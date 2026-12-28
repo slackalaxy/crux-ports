@@ -1,7 +1,7 @@
-# Description: R module rvg
+# Description: R-package rvg
 # URL: https://cran.r-project.org/web/packages/rvg
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
-# Depends on: r r4-gdtools r4-officer r4-rcpp r4-rlang r4-systemfonts r4-xml2
+# Depends on: r libpng r4-gdtools r4-officer r4-rcpp r4-rlang r4-systemfonts r4-xml2
 # Optional: r4-testthat
 
 name=r4-rvg

@@ -1,4 +1,4 @@
-# Description: R module spatstat.data
+# Description: R-package spatstat.data
 # URL: https://cran.r-project.org/web/packages/spatstat.data
 # Maintainer: Petar Petrov, slackalaxy at gmail dot com
 # Depends on: r r4-matrix r4-spatstat-utils
