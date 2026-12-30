@@ -4,9 +4,9 @@
 # Depends on: r4-biocmanager r4-biocversion
 
 name=cran2crux
-version=9bd42e7
+version=cc10d56
 release=1
-source=(https://github.com/slackalaxy/cran2crux/archive/$version/$name-9bd42e7752833132e1eaf7fbb3832b9eebf58137.tar.gz)
+source=(https://github.com/slackalaxy/cran2crux/archive/$version/$name-cc10d5653e2a498d331c528126e499bd233e2d00.tar.gz)
 
 build() {
 	cd $name-${version}*

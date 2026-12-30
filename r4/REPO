@@ -678,9 +678,9 @@ d:r4-animation
 d:r4-mlr
 d:r4
 f:18ceb6a7ace3d8e6a2671969990cde4d:cran2crux/.footprint
-f:c1403b02e98b5a96367b6cd60e8460b0:cran2crux/.signature
-f:6b9c291623f7f2d4ba5f9b4715e9fc46:cran2crux/Pkgfile
-f:f8724b188d8f9f850be230463245e660:index.html
+f:e81c372d0be1aac75850054a22de4b9f:cran2crux/.signature
+f:767a2c8053a82d0acc8fd28c9550809f:cran2crux/Pkgfile
+f:9d49bad191a6ef2092c868c98226c4c4:index.html
 f:fa274ab1da02ce0b55db4770e3934cc5:r4-abind/.footprint
 f:c921080389449694d58061c329fdf820:r4-abind/.signature
 f:15329320a92a3d2fea5366c329bdb9ac:r4-abind/Pkgfile
